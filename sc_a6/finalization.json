@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "scientific_runs_added": 0,
+  "scientific_parameters_changed": false,
+  "scientific_non_reporting_fields_unchanged": true,
+  "original_lock_unchanged": true,
+  "production_archive_sha256": "816817824f6099fd9fff0156efddb5065c0795f3d74ae65bc926ead16ea287e4",
+  "tables": {
+    "b1_comparisons.csv": {
+      "rows": 2880,
+      "stable_difference_updates": 0
+    },
+    "b1_regime_alpha0.7.csv": {
+      "rows": 120,
+      "stable_difference_updates": 0
+    },
+    "b1_regime_alpha1.5.csv": {
+      "rows": 120,
+      "stable_difference_updates": 0
+    },
+    "b2_logistic_absolute.csv": {
+      "rows": 36,
+      "stable_difference_updates": 0
+    },
+    "b3_reach_capability_law.csv": {
+      "rows": 8,
+      "stable_difference_updates": 0
+    },
+    "c1_profiles.csv": {
+      "rows": 20160,
+      "stable_difference_updates": 0
+    },
+    "c1_figure_data.csv": {
+      "rows": 1920,
+      "stable_difference_updates": 0
+    },
+    "c2_binary_sensitivity.csv": {
+      "rows": 756,
+      "stable_difference_updates": 0
+    },
+    "c2_graded.csv": {
+      "rows": 168,
+      "stable_difference_updates": 0
+    }
+  },
+  "stable_probability_checks": 26168,
+  "summary": {
+    "max_stock": 1137918367311135744,
+    "probability_rounding_nulls_P10": 8,
+    "predictions": {
+      "P1": "supported",
+      "P2": "partly supported",
+      "P3": "supported",
+      "P4": "partly supported",
+      "P5": "supported",
+      "P6": "supported",
+      "P7": "supported",
+      "P8": "supported",
+      "P9": "partly supported",
+      "P10": "supported",
+      "P11": "partly supported",
+      "P12": "supported"
+    }
+  },
+  "implementation": {
+    "sc_a6/finalize.py": "055e98b366d23efd84b4695f1891b5bf76effc73f9ae0e518f9641482d546823",
+    "sc_a6/REPORTING_NOTES.md": "085d1d97a0412707e142b93110ad67db1ba1ee789d5a0a5c23e19f644bc3b4a7"
+  }
+}

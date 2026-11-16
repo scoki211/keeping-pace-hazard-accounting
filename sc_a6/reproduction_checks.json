@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 17:06:14) [Clang 19.1.7 ]",
+  "executable": "/Users/scoki64p/PycharmProjects/ExRisk-replication/.venv/bin/python",
+  "checks": [
+    {
+      "check": "B1 retained finite recovery",
+      "status": "PASS",
+      "sc_a1_rows": 288,
+      "sc_a2_rows": 792,
+      "max_absolute_Lambda_error": 0.0
+    },
+    {
+      "check": "B1 review terminal bounds",
+      "status": "PASS",
+      "max_absolute_error": 0.0,
+      "headlines": [
+        {
+          "g": "0.01",
+          "law": "independent",
+          "probability_lower": 0.05705367934331349,
+          "probability_upper": 0.05705367934528644
+        },
+        {
+          "g": "0.01",
+          "law": "perfect_common",
+          "probability_lower": 0.00402381904089743,
+          "probability_upper": 0.004023819041985354
+        },
+        {
+          "g": "0.03",
+          "law": "independent",
+          "probability_lower": 0.09179920651359043,
+          "probability_upper": 0.0917992065154069
+        },
+        {
+          "g": "0.03",
+          "law": "perfect_common",
+          "probability_lower": 0.0031200650139478173,
+          "probability_upper": 0.003120065014944762
+        }
+      ]
+    },
+    {
+      "check": "C1 no-op and V0 baseline",
+      "status": "PASS",
+      "identity_arms": 480,
+      "exposure_steps": 1000
+    },
+    {
+      "check": "C2 all base binary decompositions and closure steps",
+      "status": "PASS",
+      "comparisons": 72,
+      "max_absolute_error": 3.400058012914542e-16
+    },
+    {
+      "check": "C2 graded one-unit no-creation limit",
+      "status": "PASS",
+      "architectures": 2
+    }
+  ]
+}

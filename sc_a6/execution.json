@@ -1,0 +1,77 @@
+{
+  "B": {
+    "B1": {
+      "trajectories": 720,
+      "endpoints": 2880,
+      "comparisons": 2880
+    },
+    "B2": {
+      "rows": 36
+    },
+    "B3": {
+      "rows": 8
+    },
+    "B4": {
+      "retained_records": 504,
+      "comparison_groups": 168,
+      "strict_reversals": 0,
+      "null_to_benefit": 12
+    }
+  },
+  "C1": {
+    "path_rows": 5040,
+    "profile_endpoint_rows": 20160,
+    "delay_rows": 432,
+    "figure_rows": 1920,
+    "phase_changes": 0,
+    "delay_censored_rows": 72
+  },
+  "C2": {
+    "binary_rows": 756,
+    "graded_rows": 168,
+    "delay_rows": 528,
+    "max_stock": 1137918367311135744,
+    "guard_active": false,
+    "guard_limited_delay_rows": 48
+  },
+  "report": {
+    "unresolved": 54,
+    "endpoint_label_changes": 1073,
+    "strict_reversals": 229,
+    "prediction_rows": 12
+  },
+  "validation": {
+    "status": "PASS",
+    "checks": 115046,
+    "counts": {
+      "b1_endpoints.csv": 2880,
+      "b1_comparisons.csv": 2880,
+      "b1_regime_alpha0.7.csv": 120,
+      "b1_regime_alpha1.5.csv": 120,
+      "b2_logistic_absolute.csv": 36,
+      "b3_reach_capability_law.csv": 8,
+      "b4_endpoint_sign_summary.csv": 12,
+      "b4_endpoint_transitions.csv": 12,
+      "c1_profiles.csv": 20160,
+      "c2_binary_sensitivity.csv": 756,
+      "c2_graded.csv": 168,
+      "c2_delay.csv": 528
+    },
+    "max_allocation_closure_error": 3.410605131648481e-13,
+    "preservation": {
+      "protected_inputs": 679,
+      "implementation_files": 13,
+      "status": "PASS"
+    }
+  },
+  "status": "PASS",
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 17:06:14) [Clang 19.1.7 ]",
+  "executable": "/Users/scoki64p/PycharmProjects/ExRisk-replication/.venv/bin/python",
+  "implementation_commit": "6964d0884fc9b0463df89c37e6622834041a58f8",
+  "elapsed_seconds": 213.63954333297443,
+  "peak_RSS_MiB": 268.984375,
+  "scientific_randomness": false,
+  "exploratory_runs": 0,
+  "reporting_finalization": "finalization.json; first execution retained in PRODUCTION_RECORD.zip",
+  "numerical_correction": "correction.json; original production preserved"
+}

@@ -1,0 +1,13 @@
+theta,psi,law,g_low,g_high,T400,T1000,destination
+1,0,independent,0.01,0.02,numerical_zero,numerical_zero,decrease
+1,0,independent,0.02,0.03,numerical_zero,numerical_zero,decrease
+1,0,fixed_half,0.01,0.02,numerical_zero,numerical_zero,decrease
+1,0,fixed_half,0.02,0.03,numerical_zero,numerical_zero,decrease
+1,0,perfect_common,0.01,0.02,numerical_zero,numerical_zero,decrease
+1,0,perfect_common,0.02,0.03,numerical_zero,numerical_zero,decrease
+1,0,declining_half,0.01,0.02,numerical_zero,numerical_zero,decrease
+1,0,declining_half,0.02,0.03,numerical_zero,numerical_zero,decrease
+1,0.35,perfect_common,0.01,0.02,numerical_zero,numerical_zero,decrease
+1,0.35,perfect_common,0.02,0.03,numerical_zero,numerical_zero,decrease
+1,0.7,perfect_common,0.01,0.02,numerical_zero,numerical_zero,decrease
+1,0.7,perfect_common,0.02,0.03,numerical_zero,numerical_zero,decrease

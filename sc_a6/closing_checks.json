@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "focused_tests": 14,
+  "test_command": "python -m unittest sc_a6.test_numerics sc_a6.test_correction -v",
+  "focused_tests_elapsed_seconds": 2.235,
+  "C1_independent_exact_decimal_phase_checks": 20160,
+  "corrected_phase_endpoint_rows": 448,
+  "manifest_files": 51,
+  "preservation": {
+    "protected_inputs": 679,
+    "implementation_files": 13,
+    "status": "PASS"
+  },
+  "C1_delay_status_counts": {
+    "observed": 360,
+    "right_censored_horizon_limit": 72
+  }
+}

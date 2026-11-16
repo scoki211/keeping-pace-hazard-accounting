@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "prespecified_parameters_changed": false,
+  "exploratory_runs_added": 0,
+  "corrected_family": "C1",
+  "reason": "Compile prescribed V1/V2 decimal rates before exact phase classification",
+  "corrected_C1": {
+    "path_rows": 5040,
+    "profile_endpoint_rows": 20160,
+    "delay_rows": 432,
+    "figure_rows": 1920,
+    "phase_changes": 0,
+    "delay_censored_rows": 72
+  },
+  "baseline_equality_steps": 5000,
+  "independent_equality_cases_checked": 6,
+  "reproduction_gate": "PASS",
+  "unaffected_B_C2_scientific_fields": "PASS",
+  "validation": {
+    "status": "PASS",
+    "checks": 115046,
+    "counts": {
+      "b1_endpoints.csv": 2880,
+      "b1_comparisons.csv": 2880,
+      "b1_regime_alpha0.7.csv": 120,
+      "b1_regime_alpha1.5.csv": 120,
+      "b2_logistic_absolute.csv": 36,
+      "b3_reach_capability_law.csv": 8,
+      "b4_endpoint_sign_summary.csv": 12,
+      "b4_endpoint_transitions.csv": 12,
+      "c1_profiles.csv": 20160,
+      "c2_binary_sensitivity.csv": 756,
+      "c2_graded.csv": 168,
+      "c2_delay.csv": 528
+    },
+    "max_allocation_closure_error": 3.410605131648481e-13,
+    "preservation": {
+      "protected_inputs": 679,
+      "implementation_files": 13,
+      "status": "PASS"
+    }
+  },
+  "corrected_seconds": 187.74391029198887,
+  "preservation": {
+    "protected_inputs": 679,
+    "implementation_files": 13,
+    "status": "PASS"
+  },
+  "implementation": {
+    "sc_a6/c1_corrected.py": "7082be4005441887e452d60e109297e4300f543ce1727036afae0fff8fc09fb9",
+    "sc_a6/correct.py": "608a1b8b90f846e5cf30cf5f8233454f3c3d7608add401dbf87aa971a8bef969",
+    "sc_a6/NUMERICAL_CORRECTION.md": "748af7b06ad94c8346fc7e1b74167bd6b0a3cb723e44dc4b597cf99d0f78be2f"
+  }
+}

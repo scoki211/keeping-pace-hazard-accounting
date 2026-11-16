@@ -1,0 +1,13 @@
+law,psi,comparison_groups,endpoint_records,strict_reversals,fixed_time_null_to_destination_benefit
+declining_half,0,14,42,0,2
+declining_half,0.35,14,42,0,0
+declining_half,0.7,14,42,0,0
+fixed_half,0,14,42,0,2
+fixed_half,0.35,14,42,0,0
+fixed_half,0.7,14,42,0,0
+independent,0,14,42,0,2
+independent,0.35,14,42,0,0
+independent,0.7,14,42,0,0
+perfect_common,0,14,42,0,2
+perfect_common,0.35,14,42,0,2
+perfect_common,0.7,14,42,0,2
