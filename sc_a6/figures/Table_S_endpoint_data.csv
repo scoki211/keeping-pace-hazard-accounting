@@ -1,0 +1,23 @@
+variant,onset,arm,transition,cases
+V0,100,capability_only_s0,destination increase -> terminal decrease,2
+V0,100,capability_only_s0.75,destination increase -> terminal decrease,1
+V0,200,capability_only_s0,destination increase -> terminal decrease,13
+V0,200,capability_only_s0.5,destination increase -> terminal decrease,14
+V0,200,capability_only_s0.75,destination increase -> terminal decrease,28
+V0,200,combined_s0,destination increase -> terminal decrease,11
+V0,200,combined_s0.5,destination increase -> terminal decrease,15
+V0,200,combined_s0.75,destination increase -> terminal decrease,15
+V1,200,capability_only_s0,destination increase -> terminal decrease,6
+V1,200,capability_only_s0.5,destination increase -> terminal decrease,10
+V1,200,capability_only_s0.75,destination increase -> terminal decrease,16
+V1,200,combined_s0,destination increase -> terminal decrease,8
+V1,200,combined_s0.5,destination increase -> terminal decrease,8
+V1,200,combined_s0.75,destination increase -> terminal decrease,12
+V2,100,capability_only_s0.5,destination increase -> terminal decrease,2
+V2,100,capability_only_s0.75,destination increase -> terminal decrease,2
+V2,200,capability_only_s0,destination increase -> terminal decrease,7
+V2,200,capability_only_s0.5,destination increase -> terminal decrease,10
+V2,200,capability_only_s0.75,destination increase -> terminal decrease,13
+V2,200,combined_s0,destination increase -> terminal decrease,9
+V2,200,combined_s0.5,destination increase -> terminal decrease,12
+V2,200,combined_s0.75,destination increase -> terminal decrease,15

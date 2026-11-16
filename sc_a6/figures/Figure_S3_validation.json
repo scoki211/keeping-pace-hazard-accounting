@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "figure": "Figure_S3",
+  "width_mm": 178,
+  "plotted_rows": 240,
+  "png_pixels": [
+    2102,
+    2952
+  ],
+  "png_dpi": [
+    299.9994,
+    299.9994
+  ],
+  "pdf_has_raster_images": false,
+  "geometry": {
+    "outside_text": [],
+    "overlapping_text": []
+  },
+  "map_scale": {
+    "transform": "symlog_base10",
+    "linthresh_pp": 0.05,
+    "vmin_pp": -99.67217211371579,
+    "vmax_pp": 99.67217211371579,
+    "neutral": "#FFFFFF",
+    "decrease": "#3B6F73",
+    "increase": "#A64B3E"
+  },
+  "map_cells": 240,
+  "rows": "encounter_law",
+  "columns": "alpha"
+}

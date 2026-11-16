@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "headline_checks": [
+    {
+      "quantity": "C1 terminal change pp",
+      "variant": "V0",
+      "arm": "combined_s0",
+      "actual": -0.3294583888211261,
+      "rounded": -0.329,
+      "status": "PASS"
+    },
+    {
+      "quantity": "C1 terminal change pp",
+      "variant": "V0",
+      "arm": "capability_only_s0",
+      "actual": -0.1936184450382873,
+      "rounded": -0.194,
+      "status": "PASS"
+    },
+    {
+      "quantity": "C1 terminal change pp",
+      "variant": "V1",
+      "arm": "capability_only_s0",
+      "actual": 0.0010045990998896119,
+      "rounded": 0.001,
+      "status": "PASS"
+    },
+    {
+      "quantity": "C1 terminal change pp",
+      "variant": "V2",
+      "arm": "capability_only_s0",
+      "actual": 0.21798259542506146,
+      "rounded": 0.218,
+      "status": "PASS"
+    },
+    {
+      "quantity": "Graded gate combined pause change pp",
+      "actual": "-12.435167681012468",
+      "rounded": -12.4,
+      "status": "PASS"
+    },
+    {
+      "quantity": "Reach absolute probability pp",
+      "capability": "fixed_at_creation",
+      "uptake": 0,
+      "actual": "2.6316232640266914",
+      "rounded": 2.63,
+      "status": "PASS"
+    },
+    {
+      "quantity": "Reach absolute probability pp",
+      "capability": "global",
+      "uptake": 0,
+      "actual": "61.6826210921243",
+      "rounded": 61.68,
+      "status": "PASS"
+    },
+    {
+      "quantity": "Reach absolute probability pp",
+      "capability": "fixed_at_creation",
+      "uptake": 1,
+      "actual": "0.8882608281137436",
+      "rounded": 0.89,
+      "status": "PASS"
+    }
+  ],
+  "C1_memo_value_bindings": 48,
+  "allocations": {
+    "6": {
+      "cells": 60,
+      "max_residual": 0.0
+    },
+    "S1": {
+      "cells": 24,
+      "max_residual": 1.3877787807814457e-17
+    },
+    "S2": {
+      "cells": 48,
+      "max_residual": 2.8421709430404007e-13
+    }
+  },
+  "S1_retained_SC_A4_SC_A5_bindings": 48,
+  "plotted_row_counts": {
+    "5": 108,
+    "6": 180,
+    "S1": 72,
+    "S2": 144,
+    "S3": 240,
+    "S4": 8
+  },
+  "map_hatching": {
+    "null": 12
+  },
+  "maximum_Figure5C_probability_interval_width_pp": 8.950809293750694e-08,
+  "C1_strict_endpoint_comparisons": 229,
+  "B1_strict_reversals": 0,
+  "vector_pdfs": [
+    "Figure_5.pdf",
+    "Figure_6.pdf",
+    "Figure_S1.pdf",
+    "Figure_S2.pdf",
+    "Figure_S3.pdf",
+    "Figure_S4.pdf"
+  ],
+  "all_scripts_ascii": true,
+  "new_trajectories": 0,
+  "new_parameters": 0,
+  "new_bounds": 0
+}

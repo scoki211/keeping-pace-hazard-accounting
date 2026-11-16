@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "figure": "Figure_6",
+  "width_mm": 178,
+  "plotted_rows": 180,
+  "png_pixels": [
+    2102,
+    2102
+  ],
+  "png_dpi": [
+    299.9994,
+    299.9994
+  ],
+  "pdf_has_raster_images": false,
+  "geometry": {
+    "outside_text": [],
+    "overlapping_text": []
+  },
+  "axis_transform": "symlog_base10",
+  "linthresh": 0.0001,
+  "shared_y": "within_pause_row",
+  "max_allocation_closure_error": 0.0,
+  "plotted_cells": 60,
+  "terminal_companion_rows": 160
+}

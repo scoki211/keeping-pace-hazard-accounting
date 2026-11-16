@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "figure": "Figure_S1",
+  "width_mm": 178,
+  "plotted_rows": 72,
+  "png_pixels": [
+    2102,
+    1889
+  ],
+  "png_dpi": [
+    299.9994,
+    299.9994
+  ],
+  "pdf_has_raster_images": false,
+  "geometry": {
+    "outside_text": [],
+    "overlapping_text": []
+  },
+  "axis_transform": "symlog_base10",
+  "linthresh": 0.0001,
+  "shared_y": "same_pause_across_architectures_and_onsets",
+  "max_allocation_closure_error": 1.3877787807814457e-17,
+  "plotted_cells": 24
+}

@@ -1,0 +1,9 @@
+capability_law,uptake_a_tr,selection,theta,T,profile,Lambda_400,S_400,catastrophe_probability_pp,source_csv,source_line
+global,0.0,maintained,1,400,baseline,0.9592666353324536,0.3831737890787574,61.6826210921243,sc_a6/b3_reach_capability_law.csv,2
+global,0.0,uniform,1,400,baseline,0.02083219565721921,0.9793832955515871,2.0616704448411727,sc_a6/b3_reach_capability_law.csv,3
+fixed_at_creation,0.0,maintained,1,400,baseline,0.026668702226322814,0.973683767359732,2.6316232640266914,sc_a6/b3_reach_capability_law.csv,4
+fixed_at_creation,0.0,uniform,1,400,baseline,0.014636279942500866,0.9854703097436308,1.4529690256368564,sc_a6/b3_reach_capability_law.csv,5
+global,1.0,maintained,1,400,baseline,0.013370447747470964,0.9867185396470776,1.3281460352922827,sc_a6/b3_reach_capability_law.csv,6
+global,1.0,uniform,1,400,baseline,0.013370447747470964,0.9867185396470776,1.3281460352922827,sc_a6/b3_reach_capability_law.csv,7
+fixed_at_creation,1.0,maintained,1,400,baseline,0.008922293828307575,0.9911173917188626,0.8882608281137436,sc_a6/b3_reach_capability_law.csv,8
+fixed_at_creation,1.0,uniform,1,400,baseline,0.012049847015662947,0.9880224616633059,1.1977538336693772,sc_a6/b3_reach_capability_law.csv,9

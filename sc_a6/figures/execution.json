@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "new_trajectories": 0,
+  "parameters_changed": false,
+  "bounds_recomputed": false,
+  "source_files_unchanged": 731,
+  "figures": {
+    "5": {
+      "status": "PASS",
+      "figure": "Figure_5",
+      "width_mm": 178,
+      "plotted_rows": 108,
+      "png_pixels": [
+        2102,
+        2102
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_has_raster_images": false,
+      "geometry": {
+        "outside_text": [],
+        "overlapping_text": []
+      },
+      "map_scale": {
+        "transform": "symlog_base10",
+        "linthresh_pp": 0.05,
+        "vmin_pp": -99.67217211371579,
+        "vmax_pp": 99.67217211371579,
+        "neutral": "#FFFFFF",
+        "decrease": "#3B6F73",
+        "increase": "#A64B3E"
+      },
+      "comparison_axis": {
+        "transform": "linear",
+        "ymin": -0.43,
+        "ymax": 3.8
+      },
+      "map_cells": 60,
+      "comparison_points": 48,
+      "bounds_drawn": false
+    },
+    "6": {
+      "status": "PASS",
+      "figure": "Figure_6",
+      "width_mm": 178,
+      "plotted_rows": 180,
+      "png_pixels": [
+        2102,
+        2102
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_has_raster_images": false,
+      "geometry": {
+        "outside_text": [],
+        "overlapping_text": []
+      },
+      "axis_transform": "symlog_base10",
+      "linthresh": 0.0001,
+      "shared_y": "within_pause_row",
+      "max_allocation_closure_error": 0.0,
+      "plotted_cells": 60,
+      "terminal_companion_rows": 160
+    },
+    "S1": {
+      "status": "PASS",
+      "figure": "Figure_S1",
+      "width_mm": 178,
+      "plotted_rows": 72,
+      "png_pixels": [
+        2102,
+        1889
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_has_raster_images": false,
+      "geometry": {
+        "outside_text": [],
+        "overlapping_text": []
+      },
+      "axis_transform": "symlog_base10",
+      "linthresh": 0.0001,
+      "shared_y": "same_pause_across_architectures_and_onsets",
+      "max_allocation_closure_error": 1.3877787807814457e-17,
+      "plotted_cells": 24
+    },
+    "S2": {
+      "status": "PASS",
+      "figure": "Figure_S2",
+      "width_mm": 178,
+      "plotted_rows": 144,
+      "png_pixels": [
+        2102,
+        3070
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_has_raster_images": false,
+      "geometry": {
+        "outside_text": [],
+        "overlapping_text": []
+      },
+      "axis_transform": "symlog_base10",
+      "linthresh": 0.0001,
+      "shared_y": "same_pause_across_architectures_and_onsets",
+      "max_allocation_closure_error": 2.8421709430404007e-13,
+      "plotted_cells": 48
+    },
+    "S3": {
+      "status": "PASS",
+      "figure": "Figure_S3",
+      "width_mm": 178,
+      "plotted_rows": 240,
+      "png_pixels": [
+        2102,
+        2952
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_has_raster_images": false,
+      "geometry": {
+        "outside_text": [],
+        "overlapping_text": []
+      },
+      "map_scale": {
+        "transform": "symlog_base10",
+        "linthresh_pp": 0.05,
+        "vmin_pp": -99.67217211371579,
+        "vmax_pp": 99.67217211371579,
+        "neutral": "#FFFFFF",
+        "decrease": "#3B6F73",
+        "increase": "#A64B3E"
+      },
+      "map_cells": 240,
+      "rows": "encounter_law",
+      "columns": "alpha"
+    },
+    "S4": {
+      "status": "PASS",
+      "figure": "Figure_S4",
+      "width_mm": 178,
+      "plotted_rows": 8,
+      "png_pixels": [
+        2102,
+        1240
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_has_raster_images": false,
+      "geometry": {
+        "outside_text": [],
+        "overlapping_text": []
+      },
+      "axis_transform": "log_base10",
+      "ymin": 0.1,
+      "ymax": 100,
+      "retained_values_identical": true,
+      "plotted_points": 8
+    }
+  },
+  "tables": {
+    "Table5": 8,
+    "sensitivity": 192,
+    "delay": 480,
+    "endpoint": {
+      "grouped_rows": 22,
+      "strict_C1_reversals": 229,
+      "strict_B1_reversals": 0
+    }
+  },
+  "checks": {
+    "status": "PASS",
+    "headline_checks": [
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V0",
+        "arm": "combined_s0",
+        "actual": -0.3294583888211261,
+        "rounded": -0.329,
+        "status": "PASS"
+      },
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V0",
+        "arm": "capability_only_s0",
+        "actual": -0.1936184450382873,
+        "rounded": -0.194,
+        "status": "PASS"
+      },
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V1",
+        "arm": "capability_only_s0",
+        "actual": 0.0010045990998896119,
+        "rounded": 0.001,
+        "status": "PASS"
+      },
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V2",
+        "arm": "capability_only_s0",
+        "actual": 0.21798259542506146,
+        "rounded": 0.218,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Graded gate combined pause change pp",
+        "actual": "-12.435167681012468",
+        "rounded": -12.4,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Reach absolute probability pp",
+        "capability": "fixed_at_creation",
+        "uptake": 0,
+        "actual": "2.6316232640266914",
+        "rounded": 2.63,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Reach absolute probability pp",
+        "capability": "global",
+        "uptake": 0,
+        "actual": "61.6826210921243",
+        "rounded": 61.68,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Reach absolute probability pp",
+        "capability": "fixed_at_creation",
+        "uptake": 1,
+        "actual": "0.8882608281137436",
+        "rounded": 0.89,
+        "status": "PASS"
+      }
+    ],
+    "C1_memo_value_bindings": 48,
+    "allocations": {
+      "6": {
+        "cells": 60,
+        "max_residual": 0.0
+      },
+      "S1": {
+        "cells": 24,
+        "max_residual": 1.3877787807814457e-17
+      },
+      "S2": {
+        "cells": 48,
+        "max_residual": 2.8421709430404007e-13
+      }
+    },
+    "S1_retained_SC_A4_SC_A5_bindings": 48,
+    "plotted_row_counts": {
+      "5": 108,
+      "6": 180,
+      "S1": 72,
+      "S2": 144,
+      "S3": 240,
+      "S4": 8
+    },
+    "map_hatching": {
+      "null": 12
+    },
+    "maximum_Figure5C_probability_interval_width_pp": 8.950809293750694e-08,
+    "C1_strict_endpoint_comparisons": 229,
+    "B1_strict_reversals": 0,
+    "vector_pdfs": [
+      "Figure_5.pdf",
+      "Figure_6.pdf",
+      "Figure_S1.pdf",
+      "Figure_S2.pdf",
+      "Figure_S3.pdf",
+      "Figure_S4.pdf"
+    ],
+    "all_scripts_ascii": true,
+    "new_trajectories": 0,
+    "new_parameters": 0,
+    "new_bounds": 0
+  },
+  "elapsed_seconds": 5.286616790981498
+}
