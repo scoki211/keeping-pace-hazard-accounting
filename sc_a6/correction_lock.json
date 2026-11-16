@@ -1,0 +1,7 @@
+{
+  "c1_corrected_sha256": "7082be4005441887e452d60e109297e4300f543ce1727036afae0fff8fc09fb9",
+  "correct_sha256": "608a1b8b90f846e5cf30cf5f8233454f3c3d7608add401dbf87aa971a8bef969",
+  "parameters_sha256": "1cf30ee7e61e3b6b182a1d542ba20f717aef486d696b67580b28923b4285a291",
+  "original_lock_sha256": "e5827be8016c25c6a057aadeae3695d3b1fc1492065956f582683c8993cddf1e",
+  "reason": "Correct prescribed decimal split compilation; no parameter changes"
+}
