@@ -34,11 +34,11 @@ Regime fills are linear RGB interpolation of the existing teal, existing white b
 
 ## Axis transforms, limits and data fields
 
-Every *_data.csv contains axis_transform and axis_linthresh columns. Regime rows additionally contain colour_transform, colour_linthresh_pp, colour_vmin_pp and colour_vmax_pp. Axis limits for allocation panels are included on each plotted channel record. The symlog base is10 and linscale is1 throughout.
+Every *_data.csv contains axis_transform and axis_linthresh columns. Regime rows additionally contain colour_transform, colour_linthresh_pp, colour_vmin_pp and colour_vmax_pp. Axis limits for allocation panels are included on each plotted channel record. Figure6 also records its explicit tick list in axis_yticks. The symlog base is10 and linscale is1 throughout.
 
 | Figure | Axes / colour transform | Linear threshold | Limits |
 |---|---|---|---|
-| 5 A-B | Evenly spaced categorical theta and psi; symlog colour | 0.05 percentage points | Colour [-99.6721721137, 99.6721721137] pp |
+| 5 A-B | Evenly spaced categorical theta and psi; symlog colour | 0.05 percentage points | Colour [-100, 100] pp |
 | 5 C | Linear growth and linear change in probability | None | g:0.0085--0.0315; y:-0.43--3.8 pp |
 | 6 | Categorical theta; symlog absolute DeltaLambda | 0.0001 | Shared within pause row; per-panel limits in CSV |
 | S1 | Categorical theta; symlog absolute DeltaLambda | 0.0001 | Shared across architectures within pause row |
@@ -46,7 +46,11 @@ Every *_data.csv contains axis_transform and axis_linthresh columns. Regime rows
 | S3 | Categorical theta and psi; same symlog colour as5 | 0.05 percentage points | Same colour limits as5 A-B |
 | S4 | Linear growth; log10 absolute catastrophe probability | None | g:0.037--0.083; y:0.1--100 absolute probability points |
 
-Full width is178 mm for all figures. Heights: Figure5=178 mm, Figure6=178 mm, S1=160 mm, S2=260 mm, S3=250 mm, S4=105 mm. Each PDF is vector, with no embedded raster image; colour-bar meshes are explicitly kept vector. Every PNG is300 dpi.
+Full width is178 mm for all figures. Heights: Figure5=178 mm, Figure6=178 mm, S1=160 mm, S2=260 mm, S3=250 mm, S4=105 mm. Each PDF is vector, with no embedded raster image; colour-bar meshes are explicitly kept vector. Every PNG is300 dpi. Each figure also has a native SVG with editable text, vector marks and no embedded raster image.
+
+Safety axes use "Safety elasticity, theta" and exposure axes use "Exposure coupling, psi", with Greek symbols rendered in the artwork. Leading zeros are retained in all signed decimal cell annotations, for example +0.38 and -0.065.
+
+Figures5 and S3 share a fixed colour domain of -100 to +100 percentage points, with mirrored ticks at +/-0.05, +/-1, +/-10 and +/-100, plus zero. Values between10 and100 retain distinct colours; no observed value is clipped. Figure6 shows both signs of0.0001 and0.001, zero, and negative decades0.01,0.1,1,10 and100.
 
 Figure5C keeps the four capacity facets, their titles, growth ticks, law colours, markers, line styles and two-column legend of retained Figure5A. Bounds are much narrower than the markers, so no error bars are drawn. The largest interval width is recorded in validation.json.
 

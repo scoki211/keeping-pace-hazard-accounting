@@ -53,7 +53,8 @@ def main():
     limits={};residuals=[]
     for ri,arm in enumerate(c.ARMS):
         rowcells=[r for r in cells if r['arm']==arm]
-        bounds=c.set_symlog_row(list(axes[ri]),[r[k] for r in rowcells for k in ['danger','exposure','net']])
+        bounds=c.set_symlog_row(list(axes[ri]),[r[k] for r in rowcells for k in ['danger','exposure','net']],
+                                ticks=c.C1_HAZARD_TICKS)
         for ci,variant in enumerate(('V0','V1','V2')):
             ax=axes[ri,ci];selected=[r for r in rowcells if r['variant']==variant]
             residuals.append(c.plot_allocation(ax,selected,c.THETA,True,selected[0]['threshold_theta']))
@@ -66,9 +67,14 @@ def main():
     fig.text(.55,.915,'* Terminal: delay only     |     Light rule: post-window threshold',
              ha='center',fontsize=7.5,color=s.MUTED)
     rows=c.allocation_data(cells,axes,limits)
+    y_ticks_by_row=[list(axes[ri,0].get_yticks()) for ri in range(2)]
+    for row in rows:
+        ri=0 if row['arm']=='combined_s0' else 1
+        row['axis_yticks']=';'.join(c.sci(t) for t in y_ticks_by_row[ri])
     terminal_table()
     return c.save(fig,'Figure_6',rows,dict(axis_transform='symlog_base10',linthresh=c.BAR_LINTHRESH,
-                  shared_y='within_pause_row',max_allocation_closure_error=max(residuals),
+                  shared_y='within_pause_row',y_ticks_by_row=y_ticks_by_row,
+                  max_allocation_closure_error=max(residuals),
                   plotted_cells=60,terminal_companion_rows=160))
 
 

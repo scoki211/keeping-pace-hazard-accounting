@@ -12,6 +12,8 @@
     299.9994
   ],
   "pdf_has_raster_images": false,
+  "svg_has_raster_images": false,
+  "svg_editable_text_objects": 109,
   "geometry": {
     "outside_text": [],
     "overlapping_text": []
@@ -19,6 +21,32 @@
   "axis_transform": "symlog_base10",
   "linthresh": 0.0001,
   "shared_y": "within_pause_row",
+  "y_ticks_by_row": [
+    [
+      -100.0,
+      -10.0,
+      -1.0,
+      -0.1,
+      -0.01,
+      -0.001,
+      -0.0001,
+      0.0,
+      0.0001,
+      0.001
+    ],
+    [
+      -100.0,
+      -10.0,
+      -1.0,
+      -0.1,
+      -0.01,
+      -0.001,
+      -0.0001,
+      0.0,
+      0.0001,
+      0.001
+    ]
+  ],
   "max_allocation_closure_error": 0.0,
   "plotted_cells": 60,
   "terminal_companion_rows": 160

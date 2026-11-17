@@ -12,6 +12,8 @@
     299.9994
   ],
   "pdf_has_raster_images": false,
+  "svg_has_raster_images": false,
+  "svg_editable_text_objects": 15,
   "geometry": {
     "outside_text": [],
     "overlapping_text": []

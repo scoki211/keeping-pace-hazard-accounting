@@ -102,6 +102,36 @@
     "Figure_S3.pdf",
     "Figure_S4.pdf"
   ],
+  "presentation": {
+    "vector_svgs": [
+      "Figure_5.svg",
+      "Figure_6.svg",
+      "Figure_S1.svg",
+      "Figure_S2.svg",
+      "Figure_S3.svg",
+      "Figure_S4.svg"
+    ],
+    "corrected_safety_axis_counts": {
+      "5": 2,
+      "6": 6,
+      "S3": 8
+    },
+    "colour_ticks_pp": [
+      -100,
+      -10,
+      -1,
+      -0.05,
+      0,
+      0.05,
+      1,
+      10,
+      100
+    ],
+    "colour_norm_symmetric": true,
+    "high_probability_changes_not_clipped": true,
+    "small_hazard_ticks_symmetric": true,
+    "leading_zeros_retained": true
+  },
   "all_scripts_ascii": true,
   "new_trajectories": 0,
   "new_parameters": 0,

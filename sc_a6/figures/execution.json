@@ -19,6 +19,8 @@
         299.9994
       ],
       "pdf_has_raster_images": false,
+      "svg_has_raster_images": false,
+      "svg_editable_text_objects": 140,
       "geometry": {
         "outside_text": [],
         "overlapping_text": []
@@ -26,8 +28,19 @@
       "map_scale": {
         "transform": "symlog_base10",
         "linthresh_pp": 0.05,
-        "vmin_pp": -99.67217211371579,
-        "vmax_pp": 99.67217211371579,
+        "vmin_pp": -100.0,
+        "vmax_pp": 100.0,
+        "ticks_pp": [
+          -100,
+          -10,
+          -1,
+          -0.05,
+          0,
+          0.05,
+          1,
+          10,
+          100
+        ],
         "neutral": "#FFFFFF",
         "decrease": "#3B6F73",
         "increase": "#A64B3E"
@@ -55,6 +68,8 @@
         299.9994
       ],
       "pdf_has_raster_images": false,
+      "svg_has_raster_images": false,
+      "svg_editable_text_objects": 109,
       "geometry": {
         "outside_text": [],
         "overlapping_text": []
@@ -62,6 +77,32 @@
       "axis_transform": "symlog_base10",
       "linthresh": 0.0001,
       "shared_y": "within_pause_row",
+      "y_ticks_by_row": [
+        [
+          -100.0,
+          -10.0,
+          -1.0,
+          -0.1,
+          -0.01,
+          -0.001,
+          -0.0001,
+          0.0,
+          0.0001,
+          0.001
+        ],
+        [
+          -100.0,
+          -10.0,
+          -1.0,
+          -0.1,
+          -0.01,
+          -0.001,
+          -0.0001,
+          0.0,
+          0.0001,
+          0.001
+        ]
+      ],
       "max_allocation_closure_error": 0.0,
       "plotted_cells": 60,
       "terminal_companion_rows": 160
@@ -80,6 +121,8 @@
         299.9994
       ],
       "pdf_has_raster_images": false,
+      "svg_has_raster_images": false,
+      "svg_editable_text_objects": 52,
       "geometry": {
         "outside_text": [],
         "overlapping_text": []
@@ -104,6 +147,8 @@
         299.9994
       ],
       "pdf_has_raster_images": false,
+      "svg_has_raster_images": false,
+      "svg_editable_text_objects": 112,
       "geometry": {
         "outside_text": [],
         "overlapping_text": []
@@ -128,6 +173,8 @@
         299.9994
       ],
       "pdf_has_raster_images": false,
+      "svg_has_raster_images": false,
+      "svg_editable_text_objects": 389,
       "geometry": {
         "outside_text": [],
         "overlapping_text": []
@@ -135,8 +182,19 @@
       "map_scale": {
         "transform": "symlog_base10",
         "linthresh_pp": 0.05,
-        "vmin_pp": -99.67217211371579,
-        "vmax_pp": 99.67217211371579,
+        "vmin_pp": -100.0,
+        "vmax_pp": 100.0,
+        "ticks_pp": [
+          -100,
+          -10,
+          -1,
+          -0.05,
+          0,
+          0.05,
+          1,
+          10,
+          100
+        ],
         "neutral": "#FFFFFF",
         "decrease": "#3B6F73",
         "increase": "#A64B3E"
@@ -159,6 +217,8 @@
         299.9994
       ],
       "pdf_has_raster_images": false,
+      "svg_has_raster_images": false,
+      "svg_editable_text_objects": 15,
       "geometry": {
         "outside_text": [],
         "overlapping_text": []
@@ -284,10 +344,40 @@
       "Figure_S3.pdf",
       "Figure_S4.pdf"
     ],
+    "presentation": {
+      "vector_svgs": [
+        "Figure_5.svg",
+        "Figure_6.svg",
+        "Figure_S1.svg",
+        "Figure_S2.svg",
+        "Figure_S3.svg",
+        "Figure_S4.svg"
+      ],
+      "corrected_safety_axis_counts": {
+        "5": 2,
+        "6": 6,
+        "S3": 8
+      },
+      "colour_ticks_pp": [
+        -100,
+        -10,
+        -1,
+        -0.05,
+        0,
+        0.05,
+        1,
+        10,
+        100
+      ],
+      "colour_norm_symmetric": true,
+      "high_probability_changes_not_clipped": true,
+      "small_hazard_ticks_symmetric": true,
+      "leading_zeros_retained": true
+    },
     "all_scripts_ascii": true,
     "new_trajectories": 0,
     "new_parameters": 0,
     "new_bounds": 0
   },
-  "elapsed_seconds": 5.286616790981498
+  "elapsed_seconds": 8.84592958301073
 }

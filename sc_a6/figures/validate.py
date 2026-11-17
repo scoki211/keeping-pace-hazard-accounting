@@ -5,6 +5,7 @@ import csv
 import json
 import math
 import re
+import xml.etree.ElementTree as ET
 from . import common as c, style as s, maps
 
 
@@ -74,6 +75,48 @@ def allocations():
     return result
 
 
+def presentation_checks(figures):
+    expected_ticks=[-100,-10,-1,-.05,0,.05,1,10,100]
+    _,norm,limit=maps.scale()
+    close(limit,100)
+    c.require(norm(10)<norm(50)<norm(99)<norm(100), 'High map values are saturated')
+    for value in (.05,1,10,100):
+        close(float(norm(value))+float(norm(-value)),1)
+    for figure in ['5','S3']:
+        c.require(figures[figure]['map_scale']['ticks_pp']==expected_ticks,
+                  'Colour-bar ticks must be mirrored through zero')
+    for ticks in figures['6']['y_ticks_by_row']:
+        c.require(all(value in ticks for value in [-.001,-.0001,0,.0001,.001]),
+                  'Small hazard ticks must appear on both sides of zero')
+        c.require(all(value in ticks for value in [-100,-10,-1,-.1,-.01]),
+                  'Large negative hazard decades are missing')
+    svg_files=[];label_counts={}
+    ns={'svg':'http://www.w3.org/2000/svg'}
+    for figure in ['5','6','S1','S2','S3','S4']:
+        path=c.HERE/('Figure_'+figure+'.svg')
+        root=ET.parse(path).getroot()
+        texts=[''.join(item.itertext()) for item in root.findall('.//svg:text',ns)]
+        c.require(texts and not root.findall('.//svg:image',ns), 'SVG is not editable vector artwork')
+        c.require('Safety coupling, \u03b8' not in texts and 'Exposure elasticity, \u03c8' not in texts,
+                  'Outdated terminology remains in artwork')
+        if figure in ['5','6','S3']:
+            expected=2 if figure=='5' else 6 if figure=='6' else 8
+            c.require(texts.count('Safety elasticity, \u03b8')==expected, 'Safety axis label count')
+            if figure!='6':
+                c.require(texts.count('Exposure coupling, \u03c8')==expected, 'Exposure axis label count')
+            label_counts[figure]=expected
+        svg_files.append(path.name)
+    for filename in ['Figure_5_data.csv','Figure_S3_data.csv']:
+        for row in exported(filename):
+            if row.get('mark')=='regime_cell' and row['plotted_value']!='':
+                c.require(not re.match(r'^[+-]\.',row['annotation']), 'Missing leading decimal zero')
+                close(row['colour_vmin_pp'],-100);close(row['colour_vmax_pp'],100)
+    return dict(vector_svgs=svg_files,corrected_safety_axis_counts=label_counts,
+                colour_ticks_pp=expected_ticks,colour_norm_symmetric=True,
+                high_probability_changes_not_clipped=True,
+                small_hazard_ticks_symmetric=True,leading_zeros_retained=True)
+
+
 def notes(figures):
     colour=figures['5']['map_scale']
     lines=['# SC-A6 figure notes - 17 November 2026','',
@@ -103,6 +146,7 @@ def notes(figures):
         'Every *_data.csv contains axis_transform and axis_linthresh columns. Regime rows additionally '+
         'contain colour_transform, colour_linthresh_pp, colour_vmin_pp and colour_vmax_pp. '+
         'Axis limits for allocation panels are included on each plotted channel record. '+
+        'Figure6 also records its explicit tick list in axis_yticks. '+
         'The symlog base is10 and linscale is1 throughout.','',
         '| Figure | Axes / colour transform | Linear threshold | Limits |','|---|---|---|---|',
         '| 5 A-B | Evenly spaced categorical theta and psi; symlog colour | 0.05 percentage points | '+
@@ -115,7 +159,15 @@ def notes(figures):
         '| S4 | Linear growth; log10 absolute catastrophe probability | None | g:0.037--0.083; y:0.1--100 absolute probability points |','',
         'Full width is178 mm for all figures. Heights: Figure5=178 mm, Figure6=178 mm, '+
         'S1=160 mm, S2=260 mm, S3=250 mm, S4=105 mm. Each PDF is vector, with no embedded '+
-        'raster image; colour-bar meshes are explicitly kept vector. Every PNG is300 dpi.','',
+        'raster image; colour-bar meshes are explicitly kept vector. Every PNG is300 dpi. '+
+        'Each figure also has a native SVG with editable text, vector marks and no embedded raster image.','',
+        'Safety axes use "Safety elasticity, theta" and exposure axes use "Exposure coupling, psi", '+
+        'with Greek symbols rendered in the artwork. Leading zeros are retained in all signed '+
+        'decimal cell annotations, for example +0.38 and -0.065.','',
+        'Figures5 and S3 share a fixed colour domain of -100 to +100 percentage points, '+
+        'with mirrored ticks at +/-0.05, +/-1, +/-10 and +/-100, plus zero. Values between10 '+
+        'and100 retain distinct colours; no observed value is clipped. Figure6 shows both signs '+
+        'of0.0001 and0.001, zero, and negative decades0.01,0.1,1,10 and100.','',
         'Figure5C keeps the four capacity facets, their titles, growth ticks, law colours, markers, line '+
         'styles and two-column legend of retained Figure5A. Bounds are much narrower than the markers, '+
         'so no error bars are drawn. The largest interval width is recorded in validation.json.','',
@@ -156,6 +208,7 @@ def notes(figures):
 
 def main(figures):
     checks,memo_checks=spot_checks();closure=allocations()
+    presentation=presentation_checks(figures)
     expected={'5':108,'6':180,'S1':72,'S2':144,'S3':240,'S4':8}
     for number,count in expected.items():
         rows=exported('Figure_'+number+'_data.csv')
@@ -215,7 +268,7 @@ def main(figures):
         allocations=closure,S1_retained_SC_A4_SC_A5_bindings=native_bindings,plotted_row_counts=expected,map_hatching=dict(hatch_counts),
         maximum_Figure5C_probability_interval_width_pp=widest,
         C1_strict_endpoint_comparisons=229,B1_strict_reversals=0,
-        vector_pdfs=all_pdf,all_scripts_ascii=True,new_trajectories=0,
+        vector_pdfs=all_pdf,presentation=presentation,all_scripts_ascii=True,new_trajectories=0,
         new_parameters=0,new_bounds=0)
     (c.HERE/'validation.json').write_text(json.dumps(result,indent=2)+'\n')
     return result

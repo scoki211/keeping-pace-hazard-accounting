@@ -6,6 +6,7 @@ import math
 from functools import lru_cache
 from pathlib import Path
 import sys
+import xml.etree.ElementTree as ET
 import numpy as np
 import matplotlib
 import matplotlib.pyplot as plt
@@ -22,6 +23,7 @@ ARM_LABELS = dict(combined_s0='Combined pause', capability_only_s0='Capability-o
 VARIANT_LABELS = dict(V0='V0: capability-linked exposure', V1='V1: half-linked exposure', V2='V2: time-linked exposure')
 BAR_LINTHRESH = .0001
 MAP_LINTHRESH = .05
+C1_HAZARD_TICKS = (-100., -10., -1., -.1, -.01, -.001, -.0001, 0., .0001, .001)
 
 
 def require(ok, message):
@@ -78,18 +80,19 @@ def sci(x):
 
 def compact(x):
     result = f'{x:+#.2g}'.rstrip('.')
-    return result.replace('+0.', '+.').replace('-0.', '-.').replace('e+0','e').replace('e-0','e-')
+    return result.replace('e+0','e').replace('e-0','e-')
 
 
-def set_symlog_row(axes, values, linthresh=BAR_LINTHRESH):
+def set_symlog_row(axes, values, linthresh=BAR_LINTHRESH, ticks=None):
     lo, hi = min(values), max(values)
     lo, hi = min(lo*1.8, -linthresh*2), max(hi*1.8, linthresh*2)
-    ticks = [0.]
-    for sign, maximum in ((-1, -lo), (1, hi)):
-        last = int(math.floor(math.log10(maximum)))
-        first = int(math.ceil(math.log10(linthresh)))
-        candidates = list(range(last, first-1, -2))
-        ticks.extend(sign*10.**k for k in candidates)
+    if ticks is None:
+        ticks = [0.]
+        for sign, maximum in ((-1, -lo), (1, hi)):
+            last = int(math.floor(math.log10(maximum)))
+            first = int(math.ceil(math.log10(linthresh)))
+            candidates = list(range(last, first-1, -2))
+            ticks.extend(sign*10.**k for k in candidates)
     ticks = sorted(t for t in ticks if lo <= t <= hi)
     for ax in axes:
         ax.set_yscale('symlog', linthresh=linthresh, linscale=1, base=10)
@@ -126,6 +129,7 @@ def save(fig, stem, rows, details):
     require(not qa['outside_text'], stem+' text outside canvas: '+repr(qa))
     require(not qa['overlapping_text'], stem+' text overlaps: '+repr(qa['overlapping_text'][:20]))
     write(stem+'_data.csv', rows)
+    fig.savefig(HERE/(stem+'.svg'), metadata={'Date': None}, facecolor=s.WHITE)
     fig.savefig(HERE/(stem+'.pdf'), metadata={'CreationDate': None, 'ModDate': None}, facecolor=s.WHITE)
     fig.savefig(HERE/(stem+'.png'), dpi=300, facecolor=s.WHITE)
     plt.close(fig)
@@ -134,8 +138,14 @@ def save(fig, stem, rows, details):
         size, dpi = list(im.size), list(im.info['dpi'])
     raw = (HERE/(stem+'.pdf')).read_bytes()
     require(b'/Subtype /Image' not in raw, 'Raster image embedded in vector PDF '+stem)
+    svg = ET.parse(HERE/(stem+'.svg')).getroot()
+    ns = {'svg': 'http://www.w3.org/2000/svg'}
+    svg_text = svg.findall('.//svg:text', ns)
+    require(svg_text, 'SVG text is not editable: '+stem)
+    require(not svg.findall('.//svg:image', ns), 'Raster image embedded in SVG '+stem)
     result = dict(status='PASS',figure=stem,width_mm=s.WIDTH_MM,plotted_rows=len(rows),
-                  png_pixels=size,png_dpi=dpi,pdf_has_raster_images=False,geometry=qa,**details)
+                  png_pixels=size,png_dpi=dpi,pdf_has_raster_images=False,
+                  svg_has_raster_images=False,svg_editable_text_objects=len(svg_text),geometry=qa,**details)
     (HERE/(stem+'_validation.json')).write_text(json.dumps(result, indent=2)+'\n')
     return result
 
@@ -161,7 +171,7 @@ def plot_allocation(ax, cells, grid, phase_marks=False, threshold=None):
     ax.axhline(0, color=s.MUTED, linewidth=.9, zorder=4)
     ax.set_xlim(-.6, len(grid)-.4)
     ax.set_xticks(x, [sci(v) for v in grid])
-    ax.set_xlabel('Safety coupling, \u03b8')
+    ax.set_xlabel('Safety elasticity, \u03b8')
     if len(grid)==10:
         ax.tick_params(axis='x', labelrotation=90)
     if phase_marks:

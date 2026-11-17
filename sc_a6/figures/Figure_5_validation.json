@@ -12,6 +12,8 @@
     299.9994
   ],
   "pdf_has_raster_images": false,
+  "svg_has_raster_images": false,
+  "svg_editable_text_objects": 140,
   "geometry": {
     "outside_text": [],
     "overlapping_text": []
@@ -19,8 +21,19 @@
   "map_scale": {
     "transform": "symlog_base10",
     "linthresh_pp": 0.05,
-    "vmin_pp": -99.67217211371579,
-    "vmax_pp": 99.67217211371579,
+    "vmin_pp": -100.0,
+    "vmax_pp": 100.0,
+    "ticks_pp": [
+      -100,
+      -10,
+      -1,
+      -0.05,
+      0,
+      0.05,
+      1,
+      10,
+      100
+    ],
     "neutral": "#FFFFFF",
     "decrease": "#3B6F73",
     "increase": "#A64B3E"

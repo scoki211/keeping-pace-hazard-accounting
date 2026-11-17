@@ -24,7 +24,8 @@ assert COLORS['net'] == INK
 RC = next(ast.literal_eval(n.args[0]) for n in ast.walk(ast.parse(inspect.getsource(old6.make_figure)))
           if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
           and n.func.attr == 'update')
-RC.update({'pdf.fonttype': 42, 'ps.fonttype': 42, 'savefig.facecolor': WHITE})
+RC.update({'pdf.fonttype': 42, 'ps.fonttype': 42, 'savefig.facecolor': WHITE,
+           'svg.fonttype': 'none', 'svg.hashsalt': 'sc_a6_figures'})
 
 
 def apply():

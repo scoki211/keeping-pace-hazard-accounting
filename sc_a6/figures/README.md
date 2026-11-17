@@ -15,7 +15,7 @@ Tables can be regenerated with `python -m sc_a6.figures.make_tables`.
 The build checks source preservation and all presentation checks before sealing
 its local manifest. All generated files stay in this directory.
 
-Each figure has a vector PDF, a300 dpi PNG, a tidy plotted-values CSV and its
+Each figure has an editable vector SVG, a vector PDF, a300 dpi PNG, a tidy plotted-values CSV and its
 script. Figure6 additionally has its terminal/T400 companion, and S2 has its
 probability companion. The author tables are Table_5_data.csv,
 Table_S_C2_data.csv, Table_S_delay_data.csv and Table_S_endpoint_data.csv;
@@ -26,11 +26,11 @@ and DERIVED_QUANTITIES.md for every computed display quantity. Validation and
 provenance are recorded in validation.json, execution.json and source_manifest.json.
 Captions are left to the author.
 
-| Figure | Vector PDF | 300 dpi PNG | Plotted values |
-|---|---|---|---|
-| 5 | [PDF](Figure_5.pdf) | [PNG](Figure_5.png) | [CSV](Figure_5_data.csv) |
-| 6 | [PDF](Figure_6.pdf) | [PNG](Figure_6.png) | [CSV](Figure_6_data.csv) |
-| S1 | [PDF](Figure_S1.pdf) | [PNG](Figure_S1.png) | [CSV](Figure_S1_data.csv) |
-| S2 | [PDF](Figure_S2.pdf) | [PNG](Figure_S2.png) | [CSV](Figure_S2_data.csv) |
-| S3 | [PDF](Figure_S3.pdf) | [PNG](Figure_S3.png) | [CSV](Figure_S3_data.csv) |
-| S4 | [PDF](Figure_S4.pdf) | [PNG](Figure_S4.png) | [CSV](Figure_S4_data.csv) |
+| Figure | Editable SVG | Vector PDF | 300 dpi PNG | Plotted values |
+|---|---|---|---|---|
+| 5 | [SVG](Figure_5.svg) | [PDF](Figure_5.pdf) | [PNG](Figure_5.png) | [CSV](Figure_5_data.csv) |
+| 6 | [SVG](Figure_6.svg) | [PDF](Figure_6.pdf) | [PNG](Figure_6.png) | [CSV](Figure_6_data.csv) |
+| S1 | [SVG](Figure_S1.svg) | [PDF](Figure_S1.pdf) | [PNG](Figure_S1.png) | [CSV](Figure_S1_data.csv) |
+| S2 | [SVG](Figure_S2.svg) | [PDF](Figure_S2.pdf) | [PNG](Figure_S2.png) | [CSV](Figure_S2_data.csv) |
+| S3 | [SVG](Figure_S3.svg) | [PDF](Figure_S3.pdf) | [PNG](Figure_S3.png) | [CSV](Figure_S3_data.csv) |
+| S4 | [SVG](Figure_S4.svg) | [PDF](Figure_S4.pdf) | [PNG](Figure_S4.png) | [CSV](Figure_S4_data.csv) |

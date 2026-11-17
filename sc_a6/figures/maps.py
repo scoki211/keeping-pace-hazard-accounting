@@ -15,7 +15,8 @@ def scale():
     values=[100*c.mid(r,'delta_probability') for r in selected()
             if r['sign'] not in ['null','unresolved']
             and not (r['phase_B']==r['phase_I']=='divergent')]
-    limit=max(abs(v) for v in values)
+    limit=100.
+    c.require(max(abs(v) for v in values)<=limit, 'Map value exceeds colour scale')
     cmap=LinearSegmentedColormap.from_list('manuscript_teal_white_red',
           [s.STYLES['perfect_common'][0],s.WHITE,s.STYLES['independent'][0]])
     return cmap,SymLogNorm(c.MAP_LINTHRESH, linscale=1, vmin=-limit,vmax=limit,base=10),limit
@@ -67,7 +68,7 @@ def draw(ax, alpha, law, panel):
     ax.set_xticks(range(10),[c.sci(t) for t in c.THETA])
     ax.set_yticks(range(3),[c.sci(p) for p in c.PSI])
     ax.tick_params(width=.7,length=3,colors=s.MUTED)
-    ax.set_xlabel('Safety coupling, \u03b8');ax.set_ylabel('Exposure elasticity, \u03c8')
+    ax.set_xlabel('Safety elasticity, \u03b8');ax.set_ylabel('Exposure coupling, \u03c8')
     for spine in ax.spines.values():
         spine.set_color(s.MUTED);spine.set_linewidth(.7)
     return rows
@@ -86,14 +87,15 @@ def legend(fig, y=.987, declining=False):
 def colorbar(fig, rect):
     cmap,norm,limit=scale()
     ax=fig.add_axes(rect)
+    ticks=[-100,-10,-1,-.05,0,.05,1,10,100]
     bar=fig.colorbar(ScalarMappable(norm=norm,cmap=cmap),cax=ax,orientation='horizontal',
-                     ticks=[-10,-1,-.05,0,.05,1,10])
-    bar.ax.set_xticklabels(['-10','-1','-0.05','0','0.05','1','10'])
+                     ticks=ticks)
+    bar.ax.set_xticklabels([c.sci(v) for v in ticks])
     bar.ax.minorticks_off();bar.ax.tick_params(labelsize=7,length=2,width=.7,colors=s.MUTED)
     bar.set_label('Change in terminal catastrophe probability (percentage points)',fontsize=8,labelpad=3)
     bar.outline.set_edgecolor(s.MUTED);bar.outline.set_linewidth(.6)
     if bar.solids is not None:
         bar.solids.set_rasterized(False)
     return dict(transform='symlog_base10',linthresh_pp=c.MAP_LINTHRESH,
-                vmin_pp=-limit,vmax_pp=limit,neutral=s.WHITE,
+                vmin_pp=-limit,vmax_pp=limit,ticks_pp=ticks,neutral=s.WHITE,
                 decrease=s.STYLES['perfect_common'][0],increase=s.STYLES['independent'][0])
