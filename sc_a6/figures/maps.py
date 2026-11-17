@@ -22,7 +22,7 @@ def scale():
     return cmap,SymLogNorm(c.MAP_LINTHRESH, linscale=1, vmin=-limit,vmax=limit,base=10),limit
 
 
-def draw(ax, alpha, law, panel):
+def draw(ax, alpha, law, panel, annotation_fontsize=6.5):
     cmap,norm,limit=scale();rows=[]
     for j,psi in enumerate(c.PSI):
         star07=1. if law=='perfect_common' else 1+psi/.7
@@ -39,7 +39,7 @@ def draw(ax, alpha, law, panel):
                          hatch='////' if masked else None))
             text='both\ndivergent' if both else 'null' if null else c.compact(value)
             text_color=s.INK if masked or .18<norm(value)<.82 else s.WHITE
-            ax.text(i,j,text,ha='center',va='center',fontsize=5.5 if both else 6.5,
+            ax.text(i,j,text,ha='center',va='center',fontsize=5.5 if both else annotation_fontsize,
                     color=text_color)
             rows.append(dict(panel=panel,mark='regime_cell',law=law,alpha=alpha,theta=theta,psi=psi,
                 g_baseline=.01,g_comparison=.03,endpoint='terminal',

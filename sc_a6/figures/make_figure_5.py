@@ -38,10 +38,11 @@ def comparison_rows():
 
 def main():
     s.apply();fig=plt.figure(figsize=(s.WIDTH_MM/25.4,178/25.4))
-    rows=[]
-    for rect,law,letter,title in [([.10,.67,.38,.22],'independent','A','Independent'),
-                                  ([.56,.67,.38,.22],'perfect_common','B','Perfect commonality')]:
-        ax=fig.add_axes(rect);rows.extend(maps.draw(ax,.7,law,letter));s.panel(ax,letter,title)
+    rows=[];heatmaps=[]
+    for rect,law,letter,title in [([.09,.66,.405,.235],'independent','A','Independent'),
+                                  ([.57,.66,.405,.235],'perfect_common','B','Perfect commonality')]:
+        ax=fig.add_axes(rect);heatmaps.append(ax)
+        rows.extend(maps.draw(ax,.7,law,letter,annotation_fontsize=6.0));s.panel(ax,letter,title)
     maps.legend(fig);colour=maps.colorbar(fig,[.25,.545,.54,.012])
     line_rows=comparison_rows()
     facets=[]
@@ -68,8 +69,19 @@ def main():
                ncol=2,fontsize=8,handlelength=2.6,columnspacing=2)
     fields=list(dict.fromkeys(k for r in rows+line_rows for k in r))
     tidy=[{k:r.get(k,'') for k in fields} for r in rows+line_rows]
+    fig.canvas.draw();renderer=fig.canvas.get_renderer();padding=[]
+    for ax in heatmaps:
+        cell_width=ax.get_window_extent(renderer).width/len(c.THETA)
+        for item in ax.texts:
+            if item.get_transform()==ax.transData:
+                padding.append((cell_width-item.get_window_extent(renderer).width)*72/(2*fig.dpi))
+    c.require(min(padding)>0, 'Heatmap text extends beyond a cell')
     return c.save(fig,'Figure_5',tidy,dict(map_scale=colour,
         comparison_axis=dict(transform='linear',ymin=-.43,ymax=3.8),
+        heatmap_layout=dict(annotation_fontsize_pt=6.0,
+            panels=[dict(x=ax.get_position().x0,y=ax.get_position().y0,
+                         width=ax.get_position().width,height=ax.get_position().height) for ax in heatmaps],
+            minimum_label_side_padding_pt=min(padding)),
         map_cells=60,comparison_points=48,bounds_drawn=False))
 
 

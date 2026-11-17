@@ -130,7 +130,8 @@
     "colour_norm_symmetric": true,
     "high_probability_changes_not_clipped": true,
     "small_hazard_ticks_symmetric": true,
-    "leading_zeros_retained": true
+    "leading_zeros_retained": true,
+    "Figure5_minimum_label_side_padding_pt": 2.6574803149606314
   },
   "all_scripts_ascii": true,
   "new_trajectories": 0,

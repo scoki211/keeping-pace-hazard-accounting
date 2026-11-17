@@ -50,6 +50,24 @@
         "ymin": -0.43,
         "ymax": 3.8
       },
+      "heatmap_layout": {
+        "annotation_fontsize_pt": 6.0,
+        "panels": [
+          {
+            "x": 0.09,
+            "y": 0.66,
+            "width": 0.405,
+            "height": 0.235
+          },
+          {
+            "x": 0.57,
+            "y": 0.66,
+            "width": 0.405,
+            "height": 0.235
+          }
+        ],
+        "minimum_label_side_padding_pt": 2.6574803149606314
+      },
       "map_cells": 60,
       "comparison_points": 48,
       "bounds_drawn": false
@@ -372,12 +390,21 @@
       "colour_norm_symmetric": true,
       "high_probability_changes_not_clipped": true,
       "small_hazard_ticks_symmetric": true,
-      "leading_zeros_retained": true
+      "leading_zeros_retained": true,
+      "Figure5_minimum_label_side_padding_pt": 2.6574803149606314
     },
     "all_scripts_ascii": true,
     "new_trajectories": 0,
     "new_parameters": 0,
     "new_bounds": 0
   },
-  "elapsed_seconds": 8.84592958301073
+  "elapsed_seconds": 8.84592958301073,
+  "Figure5_layout_refinement": {
+    "date": "2026-11-18",
+    "render_attempts": 1,
+    "maximum_render_attempts": 3,
+    "visual_review": "PASS",
+    "data_csv_byte_identical_to_previous_version": true,
+    "minimum_label_side_padding_pt": 2.6574803149606314
+  }
 }

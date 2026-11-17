@@ -43,6 +43,24 @@
     "ymin": -0.43,
     "ymax": 3.8
   },
+  "heatmap_layout": {
+    "annotation_fontsize_pt": 6.0,
+    "panels": [
+      {
+        "x": 0.09,
+        "y": 0.66,
+        "width": 0.405,
+        "height": 0.235
+      },
+      {
+        "x": 0.57,
+        "y": 0.66,
+        "width": 0.405,
+        "height": 0.235
+      }
+    ],
+    "minimum_label_side_padding_pt": 2.6574803149606314
+  },
   "map_cells": 60,
   "comparison_points": 48,
   "bounds_drawn": false

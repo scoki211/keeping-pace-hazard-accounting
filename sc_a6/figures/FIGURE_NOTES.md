@@ -1,4 +1,4 @@
-# SC-A6 figure notes - 17 November 2026
+# SC-A6 figure notes - revised 18 November 2026
 
 Scope: plotting and tabulation only. No trajectory, parameter or tail bound was recomputed. All existing result files and other pre-existing files are checked against source_manifest.json.
 
@@ -6,7 +6,9 @@ Scope: plotting and tabulation only. No trajectory, parameter or tail bound was 
 
 The encounter-law styles are imported from manuscript_figure_data/figure5_capability_safety_exposure_v2.py; their equality with the original Figure 5 style dictionary is asserted. Allocation colours and the 178 mm width are imported from plot_figure6_restraint_channels.py. The current Figure 6 rcParams are read directly from its function AST. No model code or source extraction function is executed.
 
-Arial with DejaVu Sans fallback; font size8 pt, axis labels8 pt, tick labels7.5 pt; panel letters10 pt bold at the retained offset(-0.045,1.125). Encounter lines1.25 pt, zero lines0.8--0.9 pt, grid lines0.6 pt, net markers4 pt. Maps use the retained6.5 pt annotation size and 5.5 pt two-line both-divergent labels to fit ten categorical columns. Dense ten-value allocation tick labels are rotated90 degrees.
+Arial with DejaVu Sans fallback; font size8 pt, axis labels8 pt, tick labels7.5 pt; panel letters10 pt bold at the retained offset(-0.045,1.125). Encounter lines1.25 pt, zero lines0.8--0.9 pt, grid lines0.6 pt, net markers4 pt. Figure5 heatmap labels use6 pt; S3 retains the6.5 pt annotation size. Both use 5.5 pt two-line both-divergent labels to fit ten categorical columns. Dense ten-value allocation tick labels are rotated90 degrees.
+
+The18 November Figure5 refinement widens panels A and B from0.38 to0.405 of the figure width (6.6%) and increases their height from0.22 to0.235 (6.8%). The leading zeros, figure size, panel C, colour scale and plotted values are retained. The first render was accepted after visual inspection and overlap/clipping checks; no further layout attempts were needed.
 
 Every explicit colour is listed below; no new categorical colour is introduced.
 
