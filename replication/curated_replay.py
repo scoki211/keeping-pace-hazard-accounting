@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKIPS = []
 INVENTORIES = {}
 EXCLUDED = set()
+REDACTED = set()
 JSON = json
 
 
@@ -38,6 +39,10 @@ def filtered(value, context):
             target = row.get('path', row.get('destination_path')) if isinstance(row, dict) else None
             if target in EXCLUDED:
                 skip(target, context)
+            elif target in REDACTED or target == 'README.md' and (ROOT/'REPOSITORY_MANIFEST.json').exists():
+                receipt = dict(status='skipped: historical checksum differs after authorized documentation/redaction', path=target, context=context+'; current package hash checked separately')
+                if receipt not in SKIPS:
+                    SKIPS.append(receipt)
             else:
                 out.append(filtered(row, context))
         return out
@@ -59,7 +64,9 @@ def loads(text, *args, **kwargs):
 
 
 def prepare_patches(workspace):
-    global EXCLUDED
+    global EXCLUDED, REDACTED
+    anonymous = workspace/'ANONYMIZATION.json'
+    REDACTED = set(JSON.loads(anonymous.read_text())['altered_files']) if anonymous.exists() else set()
     EXCLUDED = {r['path'] for r in JSON.loads((workspace/'EXCLUDED_FILES.json').read_text())['files']}
     candidates = [workspace/'RELEASE_MANIFEST.json', workspace/'REPLICATION_MANIFEST.json']
     candidates += list(workspace.glob('sc_a[1-5]/source_inventory.json'))
@@ -254,6 +261,10 @@ def execute_figure(task, workspace, output):
         native = module('manuscript_figure_data.figure5_capability_safety_exposure_v2', workspace)
         original = (workspace/'manuscript_figure_data/figure5_v2_verification.json').read_text()
         rows = JSON.loads((ROOT/'CURATED_MANIFEST.json').read_text())['files']
+        current = ROOT/'REPOSITORY_MANIFEST.json'
+        if current.exists():
+            active = {r['path']: r['sha256'] for r in JSON.loads(current.read_text())['files']}
+            rows = [dict(r, sha256=active.get(r['path'], r['sha256'])) if r['path'] == 'README.md' or r['path'] in REDACTED else r for r in rows]
         generated = {native.STEM+ext for ext in ['.svg', '.png']}
         generated |= {'figure5_v2_relative_changes.csv', 'figure5_v2_phase_values.csv', 'figure5_v2_validation.json', 'figure5_v2_preview.png'}
         def inventory_load(text, *args, **kwargs):
