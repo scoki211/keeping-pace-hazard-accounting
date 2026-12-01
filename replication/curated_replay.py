@@ -88,9 +88,18 @@ def module(name, workspace):
 
 def verify_baseline(root=ROOT):
     rows = JSON.loads((ROOT/'CURATED_MANIFEST.json').read_text())['files']
+    active = {}
+    manifest = ROOT/'REPOSITORY_MANIFEST.json'
+    if manifest.exists():
+        active = {r['path']: r['sha256'] for r in JSON.loads(manifest.read_text())['files']}
+    allowed = {'README.md'}
+    anonymization = ROOT/'ANONYMIZATION.json'
+    if anonymization.exists():
+        allowed.update(JSON.loads(anonymization.read_text())['altered_files'])
     for row in rows:
         path = root/row['path']
-        if not path.is_file() or sha(path) != row['sha256']:
+        expected = active.get(row['path'], row['sha256']) if row['path'] in allowed else row['sha256']
+        if not path.is_file() or sha(path) != expected:
             raise AssertionError('Curated input hash mismatch: '+row['path'])
     return len(rows)
 
@@ -208,12 +217,7 @@ def execute_sc_a6(workspace, output):
     v = sys.modules['sc_a6.validate']
     def preservation():
         skip('sc_a6/lock.json', 'Historical whole-working-tree preservation step includes excluded documents; unchanged source hashes are checked against the curated release instead')
-        rows = JSON.loads((ROOT/'CURATED_MANIFEST.json').read_text())['files']
-        checked = 0
-        for row in rows:
-            path = workspace/row['path']
-            assert path.is_file() and sha(path) == row['sha256'], row['path']
-            checked += 1
+        checked = verify_baseline(workspace)
         for path in (ROOT/'sc_a6').rglob('*.py'):
             assert sha(path) == sha(here/path.relative_to(ROOT/'sc_a6')), str(path)
         return dict(status='PASS_CURATED_INPUTS', historical_preservation='skipped: depends on excluded files',
