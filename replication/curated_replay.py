@@ -135,7 +135,13 @@ def validation_without_excluded_blocks(path, remove):
             if any(marker in text for marker in remove):
                 for target in remove:
                     if target in text:
-                        skip(target, str(path.relative_to(Path.cwd()))+' validation block')
+                        if target == "manifest['command_routes']":
+                            record = JSON.loads((Path.cwd()/'REPLICATION_MANIFEST.json').read_text())
+                            dependencies = {p for route in record['command_routes'] for p in route['required_files'] if p in EXCLUDED}
+                            for dependency in sorted(dependencies):
+                                skip(dependency, str(path.relative_to(Path.cwd()))+' documented-command validation block')
+                        else:
+                            skip(target, str(path.relative_to(Path.cwd()))+' validation block')
                 return ast.copy_location(ast.Pass(), node)
             return self.generic_visit(node)
     tree = Adapter().visit(tree)
@@ -223,7 +229,9 @@ def execute_sc_a6(workspace, output):
         module('sc_a6.'+name, workspace)
     v = sys.modules['sc_a6.validate']
     def preservation():
-        skip('sc_a6/lock.json', 'Historical whole-working-tree preservation step includes excluded documents; unchanged source hashes are checked against the curated release instead')
+        locked = JSON.loads((here/'lock.json').read_text())
+        for dependency in sorted(set(locked['inputs']) & EXCLUDED):
+            skip(dependency, 'sc_a6/lock.json whole-working-tree preservation step; current curated hashes checked separately')
         checked = verify_baseline(workspace)
         for path in (ROOT/'sc_a6').rglob('*.py'):
             assert sha(path) == sha(here/path.relative_to(ROOT/'sc_a6')), str(path)
