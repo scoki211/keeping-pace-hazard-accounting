@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/opt/miniconda3/bin/conda",
+    "env",
+    "create",
+    "--file",
+    "/Users/scoki64p/PycharmProjects/ExRisk-replication/release/environment.yml",
+    "--prefix",
+    "/private/tmp/exrisk-m6-environment-pinned",
+    "--no-default-packages",
+    "--yes"
+  ],
+  "exit_status": 0,
+  "elapsed_seconds": 46.721558166,
+  "log": "environment_create_pinned.log"
+}

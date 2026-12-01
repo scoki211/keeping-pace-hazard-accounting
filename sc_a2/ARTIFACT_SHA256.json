@@ -1,0 +1,127 @@
+[
+  {
+    "path": "sc_a2/DESIGN.md",
+    "bytes": 12491,
+    "sha256": "f6613ad64246635872ff6b7ac45f8a8bdf3b9158843d75d745c970a6d4be9399"
+  },
+  {
+    "path": "sc_a2/EXECUTION_REPORT.md",
+    "bytes": 22709,
+    "sha256": "9691f0daca939a5ab9dc239ea9dbbf152db5325de9ac1d336fb3fad93a41f106"
+  },
+  {
+    "path": "sc_a2/QUALIFICATION.md",
+    "bytes": 2885,
+    "sha256": "4efefe4d29af6adf36cf8555c9aac8cec2130cfe3d98e2a95ba93d6b888260c9"
+  },
+  {
+    "path": "sc_a2/SC_A2_HANDOFF.md",
+    "bytes": 5400,
+    "sha256": "b45a2ec041e7f2eeb061e101ebecd21ed56e4cd16e6fb5c74c929b850bef5cc3"
+  },
+  {
+    "path": "sc_a2/THEORY.md",
+    "bytes": 13321,
+    "sha256": "1030c9dcd2794c7c6df143916ef70948315f81b9d45277bc0b4e1c0d2dcb1a1c"
+  },
+  {
+    "path": "sc_a2/config.json",
+    "bytes": 1228,
+    "sha256": "f1ea643e526388648f02e04bfc9307cd58e670482165d4d68a634d3d7beef9cb"
+  },
+  {
+    "path": "sc_a2/outputs/clock_comparison.svg",
+    "bytes": 43455,
+    "sha256": "5f9ab0bfe783931e77b7675a8932fc0033dd2a874ded77a6944b6fb3038ea840"
+  },
+  {
+    "path": "sc_a2/outputs/decomposition.csv",
+    "bytes": 19688,
+    "sha256": "d3a280e12e377d5f45324c43049d63201c537749de1f622faf555e0877c0b3ab"
+  },
+  {
+    "path": "sc_a2/outputs/decomposition_steps.csv",
+    "bytes": 3415584,
+    "sha256": "9a760d2a10cd58a2a0858a968dc40c60e18bfbe1a2ce131fe389bbe42743f793"
+  },
+  {
+    "path": "sc_a2/outputs/endpoints.csv",
+    "bytes": 237467,
+    "sha256": "19dbce22c08b1039a184045a6188e27f4bc4d2137830b2c4ff8bd86b7335c98d"
+  },
+  {
+    "path": "sc_a2/outputs/execution.json",
+    "bytes": 1191,
+    "sha256": "6faa9b74ef1caeacefbb584893fa477785fb889073d00c795b0b9cf3c8a7bd6c"
+  },
+  {
+    "path": "sc_a2/outputs/grid_pairs.csv",
+    "bytes": 93960,
+    "sha256": "d602a708bbd4f752b8490e8ef3a6d68656ff105c79a00626f48e0328784da117"
+  },
+  {
+    "path": "sc_a2/outputs/migration_checks.json",
+    "bytes": 3132,
+    "sha256": "cafea2fc7b41038c3ef23cf64118d40aca323d4ec0fef019470214815b4c30b8"
+  },
+  {
+    "path": "sc_a2/outputs/pause_decomposition.svg",
+    "bytes": 24640,
+    "sha256": "94449612deba594a3f7105fd4332eae64d99b3981d7aef3e76abbc729a6311d5"
+  },
+  {
+    "path": "sc_a2/outputs/plotting.json",
+    "bytes": 94,
+    "sha256": "ec28f4cd96c4d66b1695202e5272e4cd98d1d5637e52c0b4b431109ba3d7456c"
+  },
+  {
+    "path": "sc_a2/outputs/retained_paths.csv",
+    "bytes": 2912630,
+    "sha256": "6f03dee1c0571a5c1ded4e9f7bef0c2928ad1f8971b99ef50d5e39a37c721dca"
+  },
+  {
+    "path": "sc_a2/outputs/terminal_bounds.csv",
+    "bytes": 10130,
+    "sha256": "8f8bb1c7d881c96a129cd04d549d5aa03cf26adfb7ada0dde5d3edbb3d234830"
+  },
+  {
+    "path": "sc_a2/outputs/terminal_pairs.csv",
+    "bytes": 3077,
+    "sha256": "1bc005e3550a24547b6d5e837892da6f36b37db8985f8cd9aac7a6ce0eebd898"
+  },
+  {
+    "path": "sc_a2/outputs/validation.json",
+    "bytes": 923,
+    "sha256": "49509aa2d6ae09d7bfab5bd2efd3c0bdd9e47c0e42220021033103e740f8f355"
+  },
+  {
+    "path": "sc_a2/outputs/witnesses.csv",
+    "bytes": 4828,
+    "sha256": "eecfae5e319c16ad9cfae257bac807b5dd712dba49d443ce93263778fdf1a320"
+  },
+  {
+    "path": "sc_a2/pilot.py",
+    "bytes": 25388,
+    "sha256": "20316a11b6f1f62dcfa48c1df1e224daa6e67b55b5faa6e8cfc233dda13e5303"
+  },
+  {
+    "path": "sc_a2/plot.py",
+    "bytes": 3140,
+    "sha256": "4e25397a22a7e6fd75823e066d213612ae03d586494ce06f1d2cb227f347e028"
+  },
+  {
+    "path": "sc_a2/source_inventory.json",
+    "bytes": 15850,
+    "sha256": "068b5beec9f3a62c8dfd54618873b7b912f525e6378f8221f93a62e9805e099d"
+  },
+  {
+    "path": "sc_a2/validate.py",
+    "bytes": 4977,
+    "sha256": "16de4b39a6e3cf7a13ab5c3f4c14986e0ec2bf2857355b5e3ef92d934b0a434b"
+  },
+  {
+    "path": "tests/test_sc_a2.py",
+    "bytes": 8007,
+    "sha256": "134b7be92620c2ef4e493b48f366fea067edb218cf78174275ab03ee8aaca150"
+  }
+]

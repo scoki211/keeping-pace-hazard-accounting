@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "case_completeness": true,
+  "shared_initial_hazard": true,
+  "account_reconstruction": true,
+  "saved_path_checkpoint_RMST_consistency": true,
+  "exposure_integer_ceil": true,
+  "analytic_classification_independent_of_horizon": true,
+  "common_account_divergence_witness": true,
+  "control_theta1_exact_g_null": true,
+  "perfect_common_multiplicity_exact_null": true,
+  "retained_Figure3_endpoints": true,
+  "source_hashes": [
+    42,
+    15
+  ]
+}

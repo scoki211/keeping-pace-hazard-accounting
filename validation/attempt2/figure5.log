@@ -1,0 +1,58 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "text_outside_canvas": [],
+  "overlapping_text_boxes": [],
+  "svg_text_objects": 47,
+  "svg_total_elements": 776,
+  "png_size": [
+    4204,
+    4204
+  ],
+  "png_dpi": [
+    599.9988,
+    599.9988
+  ],
+  "row_1_points": 48,
+  "phase_points": 8,
+  "phase_verification": [
+    {
+      "law": "independent",
+      "endpoint": "terminal",
+      "g": 0.04,
+      "match": true
+    },
+    {
+      "law": "independent",
+      "endpoint": "terminal",
+      "g": 0.08,
+      "match": true
+    },
+    {
+      "law": "independent",
+      "endpoint": "destination",
+      "g": 0.04,
+      "match": true
+    },
+    {
+      "law": "independent",
+      "endpoint": "destination",
+      "g": 0.08,
+      "match": true
+    },
+    {
+      "law": "perfect_common",
+      "endpoint": "terminal",
+      "g": 0.04,
+      "match": true
+    },
+    {
+      "law": "perfect_common",
+      "endpoint": "terminal",
+      "g": 0.08,
+      "match": true
+    }
+  ],
+  "new_trajectories": 0,
+  "source_code_ascii": true,
+  "protected_files_unchanged": 403
+}

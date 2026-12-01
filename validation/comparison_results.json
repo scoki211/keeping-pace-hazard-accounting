@@ -1,0 +1,1592 @@
+{
+  "outcome": "passed",
+  "comparisons": [
+    {
+      "task": "F2",
+      "reference": "nonbinary_exposure_m3f2/analytic_classification.json",
+      "regenerated": "F2/recomputed/nonbinary_exposure_m3f2/analytic_classification.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "432c01fba197e6184ed09ed4aefd86eb32114cb7711b14b20fbc8093b9e3dcf4",
+      "regenerated_sha256": "432c01fba197e6184ed09ed4aefd86eb32114cb7711b14b20fbc8093b9e3dcf4",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "F2",
+      "reference": "nonbinary_exposure_m3f2/config.json",
+      "regenerated": "F2/recomputed/nonbinary_exposure_m3f2/config.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "50311bec187009a6e44e0e84dcaef3b560ae426d4dae82961e512965172e06de",
+      "regenerated_sha256": "50311bec187009a6e44e0e84dcaef3b560ae426d4dae82961e512965172e06de",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "F2",
+      "reference": "nonbinary_exposure_m3f2/manifest.txt",
+      "regenerated": "F2/recomputed/nonbinary_exposure_m3f2/manifest.txt",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "e94ffd28f1b072b799a49d0037d8157f2eab0265ae7295f84892957ef9b63fb8",
+      "regenerated_sha256": "e94ffd28f1b072b799a49d0037d8157f2eab0265ae7295f84892957ef9b63fb8",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "F2",
+      "reference": "nonbinary_exposure_m3f2/results.csv",
+      "regenerated": "F2/recomputed/nonbinary_exposure_m3f2/results.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "36b6278c797b17c35acaf3f626c2ffdde3cc4be9a259430103bdfa331d8ddd04",
+      "regenerated_sha256": "36b6278c797b17c35acaf3f626c2ffdde3cc4be9a259430103bdfa331d8ddd04",
+      "maximum_discrepancy": 0,
+      "reference_rows": 12,
+      "regenerated_rows": 12,
+      "case_keys": [
+        "cell_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "G2",
+      "reference": "survival_mass_m3g2b/analytic_certificates.json",
+      "regenerated": "G2/recomputed/survival_mass_m3g2b/analytic_certificates.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "360c9dea288566f569fc04779f965923bc74f3fc3ba1669479ceb19aefd54043",
+      "regenerated_sha256": "360c9dea288566f569fc04779f965923bc74f3fc3ba1669479ceb19aefd54043",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "G2",
+      "reference": "survival_mass_m3g2b/arm_checks.json",
+      "regenerated": "G2/recomputed/survival_mass_m3g2b/arm_checks.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "a7589af70fec07bd1ee0e370ce49f496e79ae2707bce2e19d14e3c595d10a85b",
+      "regenerated_sha256": "a7589af70fec07bd1ee0e370ce49f496e79ae2707bce2e19d14e3c595d10a85b",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "G2",
+      "reference": "survival_mass_m3g2b/config.json",
+      "regenerated": "G2/recomputed/survival_mass_m3g2b/config.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "bbdfbb77d6536c5404d08ecb6bf9035bd8d020f5614b8f31b1fe2104483f9f10",
+      "regenerated_sha256": "bbdfbb77d6536c5404d08ecb6bf9035bd8d020f5614b8f31b1fe2104483f9f10",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "G2",
+      "reference": "survival_mass_m3g2b/manifest.txt",
+      "regenerated": "G2/recomputed/survival_mass_m3g2b/manifest.txt",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "00577d17d9b38eb1bc92546acc4e27b34209109f4c3ccefffccfa88eb9ab717e",
+      "regenerated_sha256": "00577d17d9b38eb1bc92546acc4e27b34209109f4c3ccefffccfa88eb9ab717e",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "G2",
+      "reference": "survival_mass_m3g2b/results.csv",
+      "regenerated": "G2/recomputed/survival_mass_m3g2b/results.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "5b182902627074d9ffaa3bf836a586ed1a54336ec239dfaf66f64eaeccbc8b22",
+      "regenerated_sha256": "5b182902627074d9ffaa3bf836a586ed1a54336ec239dfaf66f64eaeccbc8b22",
+      "maximum_discrepancy": 0,
+      "reference_rows": 14,
+      "regenerated_rows": 14,
+      "case_keys": [
+        "cell_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "H2",
+      "reference": "common_mode_dependence_m3h2b/analytic_classification.json",
+      "regenerated": "H2/recomputed/common_mode_dependence_m3h2b/analytic_classification.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "f20bcce5af01ac6a4146a62018585066ba111538d8a4df0127b69a598b327b6d",
+      "regenerated_sha256": "f20bcce5af01ac6a4146a62018585066ba111538d8a4df0127b69a598b327b6d",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "H2",
+      "reference": "common_mode_dependence_m3h2b/arm_checks.json",
+      "regenerated": "H2/recomputed/common_mode_dependence_m3h2b/arm_checks.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c7a8639a433e89a3f754450ff986899009ba0396889517b1a3b9ed0739f9e5f0",
+      "regenerated_sha256": "c7a8639a433e89a3f754450ff986899009ba0396889517b1a3b9ed0739f9e5f0",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "H2",
+      "reference": "common_mode_dependence_m3h2b/config.json",
+      "regenerated": "H2/recomputed/common_mode_dependence_m3h2b/config.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "4e766ad3da9d615d629b0e630b5a20c850a0018ad448007959f88b9e2ffb1e18",
+      "regenerated_sha256": "4e766ad3da9d615d629b0e630b5a20c850a0018ad448007959f88b9e2ffb1e18",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "H2",
+      "reference": "common_mode_dependence_m3h2b/manifest.txt",
+      "regenerated": "H2/recomputed/common_mode_dependence_m3h2b/manifest.txt",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "70d7e58230f0ae550d9b6e0da679eaba5bbd6673c7fac2dd87a4a06ae4ae4cdb",
+      "regenerated_sha256": "70d7e58230f0ae550d9b6e0da679eaba5bbd6673c7fac2dd87a4a06ae4ae4cdb",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "H2",
+      "reference": "common_mode_dependence_m3h2b/results.csv",
+      "regenerated": "H2/recomputed/common_mode_dependence_m3h2b/results.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "53bd0f3b536073a1caa50769ae6d8cdd525ec616ae505d63f8313b0fc6c10f74",
+      "regenerated_sha256": "53bd0f3b536073a1caa50769ae6d8cdd525ec616ae505d63f8313b0fc6c10f74",
+      "maximum_discrepancy": 0,
+      "reference_rows": 7,
+      "regenerated_rows": 7,
+      "case_keys": [
+        "cell_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "I2",
+      "reference": "persistent_danger_m3i2/analytic_classification.json",
+      "regenerated": "I2/recomputed/persistent_danger_m3i2/analytic_classification.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "192574eb4d58a1cd00e837b296c05310555cd3e1db51553d9f53ccf0cbc25849",
+      "regenerated_sha256": "192574eb4d58a1cd00e837b296c05310555cd3e1db51553d9f53ccf0cbc25849",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "I2",
+      "reference": "persistent_danger_m3i2/config.json",
+      "regenerated": "I2/recomputed/persistent_danger_m3i2/config.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "361be14f040cdaf084977c39196eecf327a4ac62e871dbf762eea372e90b35e4",
+      "regenerated_sha256": "361be14f040cdaf084977c39196eecf327a4ac62e871dbf762eea372e90b35e4",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "I2",
+      "reference": "persistent_danger_m3i2/manifest.txt",
+      "regenerated": "I2/recomputed/persistent_danger_m3i2/manifest.txt",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "24d89315adf94e98de38881681385df0c75580599d583176aaf8e59e1c47d8a4",
+      "regenerated_sha256": "24d89315adf94e98de38881681385df0c75580599d583176aaf8e59e1c47d8a4",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "I2",
+      "reference": "persistent_danger_m3i2/paths.csv",
+      "regenerated": "I2/recomputed/persistent_danger_m3i2/paths.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "2971632a7ee3beac4fbf80a802adb00db7ce96d271db0a6e30bc97a255372b6e",
+      "regenerated_sha256": "2971632a7ee3beac4fbf80a802adb00db7ce96d271db0a6e30bc97a255372b6e",
+      "maximum_discrepancy": 0,
+      "reference_rows": 240,
+      "regenerated_rows": 240,
+      "case_keys": [
+        "cell_id",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "I2",
+      "reference": "persistent_danger_m3i2/results.csv",
+      "regenerated": "I2/recomputed/persistent_danger_m3i2/results.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "88b386943a3bf4551e1805f9f825f12f4894e6ad898f6cd7c9939f1aecef2bef",
+      "regenerated_sha256": "88b386943a3bf4551e1805f9f825f12f4894e6ad898f6cd7c9939f1aecef2bef",
+      "maximum_discrepancy": 0,
+      "reference_rows": 3,
+      "regenerated_rows": 3,
+      "case_keys": [
+        "cell_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "I2",
+      "reference": "persistent_danger_m3i2/scientific_checks.json",
+      "regenerated": "I2/recomputed/persistent_danger_m3i2/scientific_checks.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "179a53d6ab9a0a80f1a8d7b02c7f10ff12b7ad4a5b2e1d756bf6ad14e147283b",
+      "regenerated_sha256": "179a53d6ab9a0a80f1a8d7b02c7f10ff12b7ad4a5b2e1d756bf6ad14e147283b",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "J2",
+      "reference": "scalable_remediation_m3j2/analytic_classification.json",
+      "regenerated": "J2/recomputed/scalable_remediation_m3j2/analytic_classification.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "5aa53f9912b07b3553e622b9ebca923e424563ea3cf19e2222d034ec13e47e58",
+      "regenerated_sha256": "5aa53f9912b07b3553e622b9ebca923e424563ea3cf19e2222d034ec13e47e58",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "J2",
+      "reference": "scalable_remediation_m3j2/config.json",
+      "regenerated": "J2/recomputed/scalable_remediation_m3j2/config.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "5fb857a0368f4b8ceb86f707d17591d9d962fbaf682788528802a845ef70a207",
+      "regenerated_sha256": "5fb857a0368f4b8ceb86f707d17591d9d962fbaf682788528802a845ef70a207",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "J2",
+      "reference": "scalable_remediation_m3j2/manifest.txt",
+      "regenerated": "J2/recomputed/scalable_remediation_m3j2/manifest.txt",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "f3b5c91f817263e1fd44e6e895462812bf97b10bcf33bc1c6beb1068a30f27af",
+      "regenerated_sha256": "f3b5c91f817263e1fd44e6e895462812bf97b10bcf33bc1c6beb1068a30f27af",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "J2",
+      "reference": "scalable_remediation_m3j2/paths.csv",
+      "regenerated": "J2/recomputed/scalable_remediation_m3j2/paths.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c95b4ec3243e4171ba3ba0c10b54eee31f28da56d4e92c051df5b59487a9bc9c",
+      "regenerated_sha256": "c95b4ec3243e4171ba3ba0c10b54eee31f28da56d4e92c051df5b59487a9bc9c",
+      "maximum_discrepancy": 0,
+      "reference_rows": 240,
+      "regenerated_rows": 240,
+      "case_keys": [
+        "cell_id",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "J2",
+      "reference": "scalable_remediation_m3j2/results.csv",
+      "regenerated": "J2/recomputed/scalable_remediation_m3j2/results.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "22749d96b486ea8ab1585f95a3eaaba75041e15379de43fd666f821b82285bb6",
+      "regenerated_sha256": "22749d96b486ea8ab1585f95a3eaaba75041e15379de43fd666f821b82285bb6",
+      "maximum_discrepancy": 0,
+      "reference_rows": 3,
+      "regenerated_rows": 3,
+      "case_keys": [
+        "cell_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "J2",
+      "reference": "scalable_remediation_m3j2/scientific_checks.json",
+      "regenerated": "J2/recomputed/scalable_remediation_m3j2/scientific_checks.json",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c47c03dbbf93832a7fe37e9f76de9da7c16d3708babf64b7764dc3fb8fdddfaa",
+      "regenerated_sha256": "c47c03dbbf93832a7fe37e9f76de9da7c16d3708babf64b7764dc3fb8fdddfaa",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "SC-A1",
+      "reference": "sc_a1/outputs/cases.csv",
+      "regenerated": "SC-A1/recomputed/cases.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "eb70fbb6dab882481d0c5ff4905e807d01cac2c0115dabf9844ad9f470850a63",
+      "regenerated_sha256": "eb70fbb6dab882481d0c5ff4905e807d01cac2c0115dabf9844ad9f470850a63",
+      "maximum_discrepancy": 0,
+      "reference_rows": 312,
+      "regenerated_rows": 312,
+      "case_keys": [
+        "theta",
+        "exposure_elasticity",
+        "g",
+        "q_aut",
+        "dependence",
+        "T"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A1",
+      "reference": "sc_a1/outputs/initial_conditions.csv",
+      "regenerated": "SC-A1/recomputed/initial_conditions.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "9d344d619c6379e8f59247952b095b94705fa6f2fc3415fd93d1db4e82cf769b",
+      "regenerated_sha256": "9d344d619c6379e8f59247952b095b94705fa6f2fc3415fd93d1db4e82cf769b",
+      "maximum_discrepancy": 0,
+      "reference_rows": 156,
+      "regenerated_rows": 156,
+      "case_keys": [
+        "cell_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A1",
+      "reference": "sc_a1/outputs/retained_cases.csv",
+      "regenerated": "SC-A1/recomputed/retained_cases.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "69da737e87a56dda6aa2c69ec4c406af2cf2aa72921e3a0137a227c910aef745",
+      "regenerated_sha256": "69da737e87a56dda6aa2c69ec4c406af2cf2aa72921e3a0137a227c910aef745",
+      "maximum_discrepancy": 0,
+      "reference_rows": 42,
+      "regenerated_rows": 42,
+      "case_keys": [
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A1",
+      "reference": "sc_a1/outputs/retained_trajectories.csv",
+      "regenerated": "SC-A1/recomputed/retained_trajectories.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c8705f4a11e1390287c0fa13f248e22c6e7e937253475eb1ce16780a6353f428",
+      "regenerated_sha256": "c8705f4a11e1390287c0fa13f248e22c6e7e937253475eb1ce16780a6353f428",
+      "maximum_discrepancy": 0,
+      "reference_rows": 16800,
+      "regenerated_rows": 16800,
+      "case_keys": [
+        "theta",
+        "arm",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A1",
+      "reference": "sc_a1/outputs/trajectories.csv",
+      "regenerated": "SC-A1/recomputed/trajectories.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "74393f51fbbac6cef99569a6d55cb0608af4f79729970d1519fd8764416177b1",
+      "regenerated_sha256": "74393f51fbbac6cef99569a6d55cb0608af4f79729970d1519fd8764416177b1",
+      "maximum_discrepancy": 0,
+      "reference_rows": 156000,
+      "regenerated_rows": 156000,
+      "case_keys": [
+        "cell_id",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A1",
+      "comparison": "unchanged native scientific/resource/component gates",
+      "outcome": "passed",
+      "new_local_commit": "cb3591afe487627079a71c9c88c134d6c15ee99a",
+      "historical_commit_claimed": false
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/decomposition.csv",
+      "regenerated": "SC-A2/recomputed/decomposition.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d3a280e12e377d5f45324c43049d63201c537749de1f622faf555e0877c0b3ab",
+      "regenerated_sha256": "d3a280e12e377d5f45324c43049d63201c537749de1f622faf555e0877c0b3ab",
+      "maximum_discrepancy": 0,
+      "reference_rows": 36,
+      "regenerated_rows": 36,
+      "case_keys": [
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/decomposition_steps.csv",
+      "regenerated": "SC-A2/recomputed/decomposition_steps.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "9a760d2a10cd58a2a0858a968dc40c60e18bfbe1a2ce131fe389bbe42743f793",
+      "regenerated_sha256": "9a760d2a10cd58a2a0858a968dc40c60e18bfbe1a2ce131fe389bbe42743f793",
+      "maximum_discrepancy": 0,
+      "reference_rows": 14400,
+      "regenerated_rows": 14400,
+      "case_keys": [
+        "theta",
+        "arm",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/endpoints.csv",
+      "regenerated": "SC-A2/recomputed/endpoints.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "19dbce22c08b1039a184045a6188e27f4bc4d2137830b2c4ff8bd86b7335c98d",
+      "regenerated_sha256": "19dbce22c08b1039a184045a6188e27f4bc4d2137830b2c4ff8bd86b7335c98d",
+      "maximum_discrepancy": 0,
+      "reference_rows": 840,
+      "regenerated_rows": 840,
+      "case_keys": [
+        "group",
+        "theta",
+        "psi",
+        "g",
+        "dependence",
+        "endpoint"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/grid_pairs.csv",
+      "regenerated": "SC-A2/recomputed/grid_pairs.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d602a708bbd4f752b8490e8ef3a6d68656ff105c79a00626f48e0328784da117",
+      "regenerated_sha256": "d602a708bbd4f752b8490e8ef3a6d68656ff105c79a00626f48e0328784da117",
+      "maximum_discrepancy": 0,
+      "reference_rows": 504,
+      "regenerated_rows": 504,
+      "case_keys": [
+        "theta",
+        "psi",
+        "dependence",
+        "endpoint",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/retained_paths.csv",
+      "regenerated": "SC-A2/recomputed/retained_paths.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "6f03dee1c0571a5c1ded4e9f7bef0c2928ad1f8971b99ef50d5e39a37c721dca",
+      "regenerated_sha256": "6f03dee1c0571a5c1ded4e9f7bef0c2928ad1f8971b99ef50d5e39a37c721dca",
+      "maximum_discrepancy": 0,
+      "reference_rows": 16800,
+      "regenerated_rows": 16800,
+      "case_keys": [
+        "theta",
+        "arm",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/terminal_bounds.csv",
+      "regenerated": "SC-A2/recomputed/terminal_bounds.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "8f8bb1c7d881c96a129cd04d549d5aa03cf26adfb7ada0dde5d3edbb3d234830",
+      "regenerated_sha256": "8f8bb1c7d881c96a129cd04d549d5aa03cf26adfb7ada0dde5d3edbb3d234830",
+      "maximum_discrepancy": 0,
+      "reference_rows": 32,
+      "regenerated_rows": 32,
+      "case_keys": [
+        "g",
+        "dependence",
+        "prefix_T"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/terminal_pairs.csv",
+      "regenerated": "SC-A2/recomputed/terminal_pairs.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "1bc005e3550a24547b6d5e837892da6f36b37db8985f8cd9aac7a6ce0eebd898",
+      "regenerated_sha256": "1bc005e3550a24547b6d5e837892da6f36b37db8985f8cd9aac7a6ce0eebd898",
+      "maximum_discrepancy": 0,
+      "reference_rows": 10,
+      "regenerated_rows": 10,
+      "case_keys": [
+        "dependence",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "reference": "sc_a2/outputs/witnesses.csv",
+      "regenerated": "SC-A2/recomputed/witnesses.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "eecfae5e319c16ad9cfae257bac807b5dd712dba49d443ce93263778fdf1a320",
+      "regenerated_sha256": "eecfae5e319c16ad9cfae257bac807b5dd712dba49d443ce93263778fdf1a320",
+      "maximum_discrepancy": 0,
+      "reference_rows": 22,
+      "regenerated_rows": 22,
+      "case_keys": [
+        "g",
+        "dependence",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A2",
+      "comparison": "unchanged native scientific/resource/component gates",
+      "outcome": "passed",
+      "new_local_commit": "2f199895515bcdcd4c10e3b96e0d5db8c56400d4",
+      "historical_commit_claimed": false
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/contrasts.csv",
+      "regenerated": "SC-A3/recomputed/contrasts.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d31776e4acf4c23733283169c41d030d31f57cafbbf5f657ea8385174df3a08c",
+      "regenerated_sha256": "d31776e4acf4c23733283169c41d030d31f57cafbbf5f657ea8385174df3a08c",
+      "maximum_discrepancy": 0,
+      "reference_rows": 36,
+      "regenerated_rows": 36,
+      "case_keys": [
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/decomposition.csv",
+      "regenerated": "SC-A3/recomputed/decomposition.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "51986399d77dc4ad799f795984eb847786a40e6fabaee3eaf12d810c509d62bd",
+      "regenerated_sha256": "51986399d77dc4ad799f795984eb847786a40e6fabaee3eaf12d810c509d62bd",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "architecture",
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/decomposition_steps.csv",
+      "regenerated": "SC-A3/recomputed/decomposition_steps.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "fb6e012efed4b6a819f129b19dccf262b5565878aa468643056b65b4f824a8ea",
+      "regenerated_sha256": "fb6e012efed4b6a819f129b19dccf262b5565878aa468643056b65b4f824a8ea",
+      "maximum_discrepancy": 0,
+      "reference_rows": 28800,
+      "regenerated_rows": 28800,
+      "case_keys": [
+        "architecture",
+        "theta",
+        "arm",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/endpoints.csv",
+      "regenerated": "SC-A3/recomputed/endpoints.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "6a2ffa7f972aff3e641d7e0aa1d332943619c942d8d4b94f2689d381efea5bd6",
+      "regenerated_sha256": "6a2ffa7f972aff3e641d7e0aa1d332943619c942d8d4b94f2689d381efea5bd6",
+      "maximum_discrepancy": 0,
+      "reference_rows": 84,
+      "regenerated_rows": 84,
+      "case_keys": [
+        "architecture",
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/paths.csv",
+      "regenerated": "SC-A3/recomputed/paths.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "44fdf2aa90ae49e7338400bd2e2e690e19aa3ba8932d616fc94145ba77d0f50b",
+      "regenerated_sha256": "44fdf2aa90ae49e7338400bd2e2e690e19aa3ba8932d616fc94145ba77d0f50b",
+      "maximum_discrepancy": 0,
+      "reference_rows": 33600,
+      "regenerated_rows": 33600,
+      "case_keys": [
+        "architecture",
+        "theta",
+        "arm",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/predictions.csv",
+      "regenerated": "SC-A3/recomputed/predictions.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "6eeb49b90a5493fefc61e0d85bea7cd68bd33e5e95ce824baa42682dd7230ce6",
+      "regenerated_sha256": "6eeb49b90a5493fefc61e0d85bea7cd68bd33e5e95ce824baa42682dd7230ce6",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "architecture",
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "reference": "sc_a3/outputs/stock_matches.csv",
+      "regenerated": "SC-A3/recomputed/stock_matches.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "54e7a72f60a517befc1404b32c230b1b9af436b46a971408f9b828741f0dbbfe",
+      "regenerated_sha256": "54e7a72f60a517befc1404b32c230b1b9af436b46a971408f9b828741f0dbbfe",
+      "maximum_discrepancy": 0,
+      "reference_rows": 42,
+      "regenerated_rows": 42,
+      "case_keys": [
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A3",
+      "comparison": "unchanged native scientific/resource/component gates",
+      "outcome": "passed",
+      "new_local_commit": "e59ac1bc3e2b36ea1ef31ee636066a9e086f3791",
+      "historical_commit_claimed": false
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/exponential_comparisons.csv",
+      "regenerated": "SC-A4/recomputed/exponential_comparisons.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "7be64895f29a018cc5dcb1562e81e2db5cafeb6044d86b6598309dc787c92aa4",
+      "regenerated_sha256": "7be64895f29a018cc5dcb1562e81e2db5cafeb6044d86b6598309dc787c92aa4",
+      "maximum_discrepancy": 0,
+      "reference_rows": 108,
+      "regenerated_rows": 108,
+      "case_keys": [
+        "K",
+        "g",
+        "dependence",
+        "endpoint"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/homogeneous_recovery.csv",
+      "regenerated": "SC-A4/recomputed/homogeneous_recovery.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "9fce56bed44ea092f5d8ca0cadb98cc4bb35fd328bcc949ffdb6f9a4fcc6ba49",
+      "regenerated_sha256": "9fce56bed44ea092f5d8ca0cadb98cc4bb35fd328bcc949ffdb6f9a4fcc6ba49",
+      "maximum_discrepancy": 0,
+      "reference_rows": 84,
+      "regenerated_rows": 84,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/initial_conditions.csv",
+      "regenerated": "SC-A4/recomputed/initial_conditions.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "41da589e4ff87b0cf6073513553ebdacbb8b67add076c440cc0507dc11252751",
+      "regenerated_sha256": "41da589e4ff87b0cf6073513553ebdacbb8b67add076c440cc0507dc11252751",
+      "maximum_discrepancy": 0,
+      "reference_rows": 3,
+      "regenerated_rows": 3,
+      "case_keys": [
+        "K"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_bounds.csv",
+      "regenerated": "SC-A4/recomputed/logistic_bounds.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c90db8ab3a03bae9f91b4fde198424c8d17c63eee70f71094a09001ae9d8ee4d",
+      "regenerated_sha256": "c90db8ab3a03bae9f91b4fde198424c8d17c63eee70f71094a09001ae9d8ee4d",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "K",
+        "g",
+        "dependence",
+        "prefix_T"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_endpoints.csv",
+      "regenerated": "SC-A4/recomputed/logistic_endpoints.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "b04e0126941d4fbe62dc5de0b7e7564680d66fd9f2e70b20ba1d262bb55bc6f9",
+      "regenerated_sha256": "b04e0126941d4fbe62dc5de0b7e7564680d66fd9f2e70b20ba1d262bb55bc6f9",
+      "maximum_discrepancy": 0,
+      "reference_rows": 108,
+      "regenerated_rows": 108,
+      "case_keys": [
+        "K",
+        "g",
+        "dependence",
+        "endpoint"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_pairs.csv",
+      "regenerated": "SC-A4/recomputed/logistic_pairs.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "78461fe426d8ec4666c5af4e214350045792362200c108ad99ca492b51b2200c",
+      "regenerated_sha256": "78461fe426d8ec4666c5af4e214350045792362200c108ad99ca492b51b2200c",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "K",
+        "dependence",
+        "endpoint",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_reversal_comparison.csv",
+      "regenerated": "SC-A4/recomputed/logistic_reversal_comparison.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "3370453b08d80a3ad5e8ec64c7c8eb87f6838d306cb81d6fa70bc32a3f4ce25a",
+      "regenerated_sha256": "3370453b08d80a3ad5e8ec64c7c8eb87f6838d306cb81d6fa70bc32a3f4ce25a",
+      "maximum_discrepancy": 0,
+      "reference_rows": 96,
+      "regenerated_rows": 96,
+      "case_keys": [
+        "K",
+        "dependence",
+        "endpoint",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_reversal_summary.csv",
+      "regenerated": "SC-A4/recomputed/logistic_reversal_summary.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "ec516a9fb889724e4e117d4aa970303dbf304b0ea3c5eb8ca7ff1d39cba7f52b",
+      "regenerated_sha256": "ec516a9fb889724e4e117d4aa970303dbf304b0ea3c5eb8ca7ff1d39cba7f52b",
+      "maximum_discrepancy": 0,
+      "reference_rows": 24,
+      "regenerated_rows": 24,
+      "case_keys": [
+        "K",
+        "endpoint",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_terminal_pairs.csv",
+      "regenerated": "SC-A4/recomputed/logistic_terminal_pairs.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "2a0a03445a6f6e224ee893f22a06cab42b05265ed25febc2bfbee42a4f194bcc",
+      "regenerated_sha256": "2a0a03445a6f6e224ee893f22a06cab42b05265ed25febc2bfbee42a4f194bcc",
+      "maximum_discrepancy": 0,
+      "reference_rows": 24,
+      "regenerated_rows": 24,
+      "case_keys": [
+        "K",
+        "dependence",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/logistic_witnesses.csv",
+      "regenerated": "SC-A4/recomputed/logistic_witnesses.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "2c4cb5f446f9ec8563a8b847f08f504d1f911763019e0e8bae69312dcaa67c77",
+      "regenerated_sha256": "2c4cb5f446f9ec8563a8b847f08f504d1f911763019e0e8bae69312dcaa67c77",
+      "maximum_discrepancy": 0,
+      "reference_rows": 168,
+      "regenerated_rows": 168,
+      "case_keys": [
+        "K",
+        "g",
+        "dependence",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/reach_earned_history_examples.csv",
+      "regenerated": "SC-A4/recomputed/reach_earned_history_examples.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "1a73c494e4a7889fadc5832a445f4e917f50c6cda4bc0d77861cbcdcb0f6e6ee",
+      "regenerated_sha256": "1a73c494e4a7889fadc5832a445f4e917f50c6cda4bc0d77861cbcdcb0f6e6ee",
+      "maximum_discrepancy": 0,
+      "reference_rows": 24,
+      "regenerated_rows": 24,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/reach_effects.csv",
+      "regenerated": "SC-A4/recomputed/reach_effects.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "7a5876609ab253e2fb3c942dfe0e23768e50db2bf1ba83b434e791551343b2d8",
+      "regenerated_sha256": "7a5876609ab253e2fb3c942dfe0e23768e50db2bf1ba83b434e791551343b2d8",
+      "maximum_discrepancy": 0,
+      "reference_rows": 432,
+      "regenerated_rows": 432,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/reach_endpoints.csv",
+      "regenerated": "SC-A4/recomputed/reach_endpoints.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "644b9e63c393f6bf5454753c30eff19610c82d2ace17f3ba1b9f94a8b70416bf",
+      "regenerated_sha256": "644b9e63c393f6bf5454753c30eff19610c82d2ace17f3ba1b9f94a8b70416bf",
+      "maximum_discrepancy": 0,
+      "reference_rows": 504,
+      "regenerated_rows": 504,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/reach_tail_assumptions.csv",
+      "regenerated": "SC-A4/recomputed/reach_tail_assumptions.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d1f0be9b01ae8055e4b0fdca130a13687cc8ec4cd5738ebd6af0b512cd307779",
+      "regenerated_sha256": "d1f0be9b01ae8055e4b0fdca130a13687cc8ec4cd5738ebd6af0b512cd307779",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "theta",
+        "a",
+        "capability",
+        "selection"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/reach_witnesses.csv",
+      "regenerated": "SC-A4/recomputed/reach_witnesses.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "ba4d694a99ffea6de49b2df68060171d66cdf2697b2eb35ad10031b5ebe2ae11",
+      "regenerated_sha256": "ba4d694a99ffea6de49b2df68060171d66cdf2697b2eb35ad10031b5ebe2ae11",
+      "maximum_discrepancy": 0,
+      "reference_rows": 9072,
+      "regenerated_rows": 9072,
+      "case_keys": [
+        "theta",
+        "a",
+        "capability",
+        "selection",
+        "arm",
+        "t"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "reference": "sc_a4/outputs/source_recovery.csv",
+      "regenerated": "SC-A4/recomputed/source_recovery.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "5120d142a62eaf261ad7433448a04f2337f5e3c314b829449b49608ee339e902",
+      "regenerated_sha256": "5120d142a62eaf261ad7433448a04f2337f5e3c314b829449b49608ee339e902",
+      "maximum_discrepancy": 0,
+      "reference_rows": 42,
+      "regenerated_rows": 42,
+      "case_keys": [
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A4",
+      "comparison": "unchanged native scientific/resource/component gates",
+      "outcome": "passed",
+      "new_local_commit": "b8b27fd99d000086d6cf6b44c063093681244a74",
+      "historical_commit_claimed": false
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/claim_checks.csv",
+      "regenerated": "SC-A5/recomputed/claim_checks.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "3e92f56cb562ffd6a3f46b562c8dc2d8c4be3a9cae3c12b3355d081e65606c92",
+      "regenerated_sha256": "3e92f56cb562ffd6a3f46b562c8dc2d8c4be3a9cae3c12b3355d081e65606c92",
+      "maximum_discrepancy": 0,
+      "reference_rows": 47,
+      "regenerated_rows": 47,
+      "case_keys": [
+        "check_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/claim_verdicts.csv",
+      "regenerated": "SC-A5/recomputed/claim_verdicts.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "0a9b2879d8df0ae4479add5b17be716f3bdf3108fa2117406c52fc01ea9cabad",
+      "regenerated_sha256": "0a9b2879d8df0ae4479add5b17be716f3bdf3108fa2117406c52fc01ea9cabad",
+      "maximum_discrepancy": 0,
+      "reference_rows": 77,
+      "regenerated_rows": 77,
+      "case_keys": [
+        "check_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/endpoint_rankings.csv",
+      "regenerated": "SC-A5/recomputed/endpoint_rankings.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "828960f10d868a1318b197b1c6ca912034eb440321f49a4118aff1831c0e1149",
+      "regenerated_sha256": "828960f10d868a1318b197b1c6ca912034eb440321f49a4118aff1831c0e1149",
+      "maximum_discrepancy": 0,
+      "reference_rows": 96,
+      "regenerated_rows": 96,
+      "case_keys": [
+        "endpoint",
+        "case_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/headline_relative_magnitudes.csv",
+      "regenerated": "SC-A5/recomputed/headline_relative_magnitudes.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "a837f8340b5af99c07d3e3d5d38c5a0ccf79f4b86cb91e1e9f63dee3b59737a3",
+      "regenerated_sha256": "a837f8340b5af99c07d3e3d5d38c5a0ccf79f4b86cb91e1e9f63dee3b59737a3",
+      "maximum_discrepancy": 0,
+      "reference_rows": 228,
+      "regenerated_rows": 228,
+      "case_keys": [
+        "endpoint",
+        "baseline_case_id",
+        "comparison_case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/independent_pause_decomposition.csv",
+      "regenerated": "SC-A5/recomputed/independent_pause_decomposition.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d8da193f3683a710373bc54acc9692878b713e604c6436d9cdd857a4923fe781",
+      "regenerated_sha256": "d8da193f3683a710373bc54acc9692878b713e604c6436d9cdd857a4923fe781",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "architecture",
+        "theta",
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/independent_terminal_bounds.csv",
+      "regenerated": "SC-A5/recomputed/independent_terminal_bounds.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "944c1c897cc38ee03fe898ab59afc56b634dab5b3a1521572309969e412e7f1d",
+      "regenerated_sha256": "944c1c897cc38ee03fe898ab59afc56b634dab5b3a1521572309969e412e7f1d",
+      "maximum_discrepancy": 0,
+      "reference_rows": 104,
+      "regenerated_rows": 104,
+      "case_keys": [
+        "case_id",
+        "prefix_T"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/logistic_adjacent_cutoff_differences.csv",
+      "regenerated": "SC-A5/recomputed/logistic_adjacent_cutoff_differences.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "ad1aa888872a3dd9d1b7c0fbaf25325fa75d236a531aecbb31f7f31807ee2fc9",
+      "regenerated_sha256": "ad1aa888872a3dd9d1b7c0fbaf25325fa75d236a531aecbb31f7f31807ee2fc9",
+      "maximum_discrepancy": 0,
+      "reference_rows": 24,
+      "regenerated_rows": 24,
+      "case_keys": [
+        "K",
+        "dependence",
+        "g_low"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/logistic_cutoff_accounting.csv",
+      "regenerated": "SC-A5/recomputed/logistic_cutoff_accounting.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c57a5a9e705e8181ce5bc5788c566243fcc33a698d9573e8ab1aea9eba0dcfd8",
+      "regenerated_sha256": "c57a5a9e705e8181ce5bc5788c566243fcc33a698d9573e8ab1aea9eba0dcfd8",
+      "maximum_discrepancy": 0,
+      "reference_rows": 36,
+      "regenerated_rows": 36,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/positioning_claims.csv",
+      "regenerated": "SC-A5/recomputed/positioning_claims.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "43bcf6e0345b55a95028231d027c012a778a14abc3f5914234ccd787ab25aefc",
+      "regenerated_sha256": "43bcf6e0345b55a95028231d027c012a778a14abc3f5914234ccd787ab25aefc",
+      "maximum_discrepancy": 0,
+      "reference_rows": 12,
+      "regenerated_rows": 12,
+      "case_keys": [
+        "check_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/reach_scenarios.csv",
+      "regenerated": "SC-A5/recomputed/reach_scenarios.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d4081a5e9769ca9e8c13532e6c4d990d07b73a6af98ea7989f171b116518f51a",
+      "regenerated_sha256": "d4081a5e9769ca9e8c13532e6c4d990d07b73a6af98ea7989f171b116518f51a",
+      "maximum_discrepancy": 0,
+      "reference_rows": 2,
+      "regenerated_rows": 2,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/reach_tail_reconciliation.csv",
+      "regenerated": "SC-A5/recomputed/reach_tail_reconciliation.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "6c28608ef07d6726c0d80821d13f25ca50b4e368f9706c23d5d2b66ce90457c6",
+      "regenerated_sha256": "6c28608ef07d6726c0d80821d13f25ca50b4e368f9706c23d5d2b66ce90457c6",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/theta0_decomposition.csv",
+      "regenerated": "SC-A5/recomputed/theta0_decomposition.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "582a00fc0d42028be05c7dc3687e66f5a013b659892d5cd0afb928a2ae38062c",
+      "regenerated_sha256": "582a00fc0d42028be05c7dc3687e66f5a013b659892d5cd0afb928a2ae38062c",
+      "maximum_discrepancy": 0,
+      "reference_rows": 6,
+      "regenerated_rows": 6,
+      "case_keys": [
+        "arm"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "reference": "sc_a5/outputs/theta0_witnesses.csv",
+      "regenerated": "SC-A5/recomputed/theta0_witnesses.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "005e26b425436fb40a14f11a22a050d4f22dcb73b6406f300c0fb44d79a14b25",
+      "regenerated_sha256": "005e26b425436fb40a14f11a22a050d4f22dcb73b6406f300c0fb44d79a14b25",
+      "maximum_discrepancy": 0,
+      "reference_rows": 136,
+      "regenerated_rows": 136,
+      "case_keys": [
+        "source_row_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "SC-A5",
+      "comparison": "unchanged native scientific/resource/component gates",
+      "outcome": "passed",
+      "new_local_commit": "7e30c5ab36e20076e232483d5245273583b1838b",
+      "historical_commit_claimed": false
+    },
+    {
+      "task": "D2-profiles",
+      "reference": "manuscript_figure_data/figure3_matched_profiles.csv",
+      "regenerated": "D2-profiles/recomputed/matched.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "d83f91ad4d807f42feb06689e25cea0a25b52a2cb9ebfe8359429d3a969aa658",
+      "regenerated_sha256": "d83f91ad4d807f42feb06689e25cea0a25b52a2cb9ebfe8359429d3a969aa658",
+      "maximum_discrepancy": 0,
+      "reference_rows": 1200,
+      "regenerated_rows": 1200,
+      "case_keys": [
+        "profile_id",
+        "step"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "D2-profiles",
+      "reference": "manuscript_figure_data/figure3_terminal_survival.csv",
+      "regenerated": "D2-profiles/recomputed/terminal.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "91203b92e5e11ae77a0995e82dca91899716d42de97aa3710ec965566e239ec3",
+      "regenerated_sha256": "91203b92e5e11ae77a0995e82dca91899716d42de97aa3710ec965566e239ec3",
+      "maximum_discrepancy": 0,
+      "reference_rows": 3,
+      "regenerated_rows": 3,
+      "case_keys": [
+        "scenario_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "section34",
+      "reference": "manuscript_figure_data/section34_persistence_remediation.csv",
+      "regenerated": "section34/section34_persistence_remediation.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "0ea0524509519d407da8b8b5288225fcd9f410d0f8cba21de3628bcdd65ca938",
+      "regenerated_sha256": "0ea0524509519d407da8b8b5288225fcd9f410d0f8cba21de3628bcdd65ca938",
+      "maximum_discrepancy": 0,
+      "reference_rows": 560,
+      "regenerated_rows": 560,
+      "case_keys": [
+        "scenario_id",
+        "step"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "figure3",
+      "reference": "manuscript_figure_data/figure3_v2_exposure_strip.csv",
+      "regenerated": "figure3/workspace/manuscript_figure_data/figure3_v2_exposure_strip.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "4a726dd8eb3b15be1de759937599780c4ca2c8b7cbf99ca9ce66a5d41db202fa",
+      "regenerated_sha256": "4a726dd8eb3b15be1de759937599780c4ca2c8b7cbf99ca9ce66a5d41db202fa",
+      "maximum_discrepancy": 0,
+      "reference_rows": 1200,
+      "regenerated_rows": 1200,
+      "case_keys": [
+        "profile_id",
+        "step"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "figure5",
+      "reference": "manuscript_figure_data/figure5_v2_relative_changes.csv",
+      "regenerated": "figure5/figure5_v2_relative_changes.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "87e832a8b66db38fa86ffb1f54921bb92f84d845c52f317f1514edb587f47532",
+      "regenerated_sha256": "87e832a8b66db38fa86ffb1f54921bb92f84d845c52f317f1514edb587f47532",
+      "maximum_discrepancy": 0,
+      "reference_rows": 48,
+      "regenerated_rows": 48,
+      "case_keys": [
+        "case_id"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "figure5",
+      "reference": "manuscript_figure_data/figure5_v2_phase_values.csv",
+      "regenerated": "figure5/figure5_v2_phase_values.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "c33b7e98d1c2b82520f357a2bc086e4f30d5e16dd7647c155f618dc25c1d586a",
+      "regenerated_sha256": "c33b7e98d1c2b82520f357a2bc086e4f30d5e16dd7647c155f618dc25c1d586a",
+      "maximum_discrepancy": 0,
+      "reference_rows": 8,
+      "regenerated_rows": 8,
+      "case_keys": [
+        "case_id",
+        "endpoint"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "figure6",
+      "reference": "manuscript_figure_data/figure6_restraint_channels.csv",
+      "regenerated": "figure6/figure6_restraint_channels.csv",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "4b2179270a1c4f4070a27440142a8db28dd26805d2e12221d9e2342e272a41e2",
+      "regenerated_sha256": "4b2179270a1c4f4070a27440142a8db28dd26805d2e12221d9e2342e272a41e2",
+      "maximum_discrepancy": 0,
+      "reference_rows": 72,
+      "regenerated_rows": 72,
+      "case_keys": [
+        "pause_profile",
+        "channel",
+        "architecture",
+        "theta"
+      ],
+      "missing_cases": 0,
+      "additional_cases": 0,
+      "duplicate_cases": 0
+    },
+    {
+      "task": "figure1",
+      "reference": "manuscript_figure_data/figure1_causal_architecture_v4.svg",
+      "regenerated": "figure1/Figure_1_author_original.svg",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "76e036fa31544c5f8ac08cfdd5fb4f6192eaf25f7019e1bf0cb128b9cbad173a",
+      "regenerated_sha256": "76e036fa31544c5f8ac08cfdd5fb4f6192eaf25f7019e1bf0cb128b9cbad173a",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "figure5",
+      "reference": "manuscript_figure_data/final_artwork/figure5_capability_safety_exposure_final.svg",
+      "regenerated": "figure5/Figure_5.svg",
+      "outcome": "passed",
+      "comparison": "exact complete bytes and CSV records",
+      "tolerance": 0,
+      "reference_sha256": "bd74ed06dd3586c6273308242d29b685f73f20eceb567fd3bb69f661ed4c8b74",
+      "regenerated_sha256": "bd74ed06dd3586c6273308242d29b685f73f20eceb567fd3bb69f661ed4c8b74",
+      "maximum_discrepancy": 0
+    },
+    {
+      "task": "figure-paths",
+      "outcome": "passed",
+      "fields_by_scenario": 148,
+      "comparison": "exact parsed numbers and Boolean values;explicit scenario_id/step membership",
+      "maximum_discrepancy": 0,
+      "tolerance": 0
+    },
+    {
+      "task": "tables",
+      "document": "main",
+      "numbered_environments": 5,
+      "outcome": "passed",
+      "comparison": "exact current TeX environments;not alone numeric validation"
+    },
+    {
+      "task": "tables",
+      "document": "supplement",
+      "numbered_environments": 8,
+      "outcome": "passed",
+      "comparison": "exact current TeX environments;not alone numeric validation"
+    },
+    {
+      "task": "tables",
+      "independent_checks": 103,
+      "outcome": "passed",
+      "comparison": "M5 independent numeric/specification checks reused:all underlying reference data/source bytes preserved and regenerated native numerical CSVs exact;analytic proof review retained",
+      "new_experiments": false
+    }
+  ],
+  "failures": [],
+  "scientific_csv_files": 63,
+  "scientific_csv_rows": 284087,
+  "all_native_commands_required": true,
+  "scope_limits": "Full intermediate logistic/reach arrays absent;exact cutoff sums absent;analytic-only extensions not new experiments;manual final artwork copied rather than algorithmically regenerated"
+}

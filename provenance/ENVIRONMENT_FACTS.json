@@ -1,0 +1,147 @@
+{
+  "audit_date": "2026-11-03",
+  "dated_environment_packages": [
+    {
+      "environment": "NANAVIRA",
+      "date_header": "==> 2026-03-22 20:37:54 <==",
+      "source": "local Conda package history",
+      "source_line": 32,
+      "python_package": "conda-forge/osx-arm64::python-3.14.3-h4c637c5_101_cp314",
+      "source_sha256": "f06bcfb3497c685ea18321fdc007f762f6640a37951f33d545e0ed10dd3933a4",
+      "interpretation": "Dated installation evidence, not a run-specific version receipt"
+    },
+    {
+      "environment": "vsa-tree-actions",
+      "date_header": "==> 2026-07-22 22:14:16 <==",
+      "source": "local Conda package history",
+      "source_line": 169,
+      "python_package": "conda-forge/osx-arm64::python-3.12.13-h8561d8f_0_cpython",
+      "source_sha256": "c298bedf0fd3a631acf1590fe1db8d91c65e89268a9a23a60a6338e4a1df1560",
+      "interpretation": "Dated installation evidence, not a run-specific version receipt"
+    },
+    {
+      "environment": "xrisk",
+      "date_header": "==> 2026-09-13 08:15:29 <==",
+      "source": "local Conda package history",
+      "source_line": 21,
+      "python_package": "conda-forge/osx-arm64::python-3.12.14-hd05a0c4_3_cpython",
+      "source_sha256": "61d468dcc8f61fc4776a0917ad622e877c0219dd684caacfcbb535a11fec1770",
+      "interpretation": "Dated installation evidence, not a run-specific version receipt"
+    }
+  ],
+  "adjacent_historical_manifests": [
+    {
+      "original_relative_path": "absorption_causal_1d/manifest.json",
+      "python": "3.14.3",
+      "numpy": "2.4.3",
+      "source_sha256": "3e82419ce05b27b0d636ad3c80ec8f845262874e1c7cf2b09d815f51b5f442eb",
+      "scope": "Explicit historical version for an excluded neighbouring programme; not used to certify current deterministic evaluations"
+    },
+    {
+      "original_relative_path": "intervention_calibration_m2/manifest.json",
+      "python": "3.14.3",
+      "numpy": "2.4.3",
+      "source_sha256": "ff4ef4fc748ccc865b9bdc9474eb89f57f5a871771fdb8a37d63ca873c35a65e",
+      "scope": "Explicit historical version for an excluded neighbouring programme; not used to certify current deterministic evaluations"
+    },
+    {
+      "original_relative_path": "three_lever_m3b/manifest.json",
+      "python": "3.14.3",
+      "numpy": "2.4.3",
+      "source_sha256": "f4c9e0684dac6a5b7319da8541720c5931a99a6adae0e6e4674c6ec63bd72ba9",
+      "scope": "Explicit historical version for an excluded neighbouring programme; not used to certify current deterministic evaluations"
+    }
+  ],
+  "current_queries": [
+    {
+      "environment": "task_default",
+      "python": "3.13.5",
+      "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+      "packages": {
+        "numpy": null,
+        "scipy": null,
+        "matplotlib": null,
+        "Pillow": null,
+        "pytest": null
+      }
+    },
+    {
+      "environment": "NANAVIRA",
+      "python": "3.14.3",
+      "platform": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+      "packages": {
+        "numpy": "2.4.3",
+        "scipy": "1.18.0",
+        "matplotlib": "3.10.8",
+        "Pillow": "12.1.1",
+        "pytest": "9.1.1"
+      }
+    },
+    {
+      "environment": "vsa-tree-actions",
+      "python": "3.12.13",
+      "platform": "macOS-26.3.1-arm64-arm-64bit",
+      "packages": {
+        "numpy": "2.5.1",
+        "scipy": "1.18.0",
+        "matplotlib": "3.11.1",
+        "Pillow": "12.3.0",
+        "pytest": "9.1.1"
+      }
+    },
+    {
+      "environment": "xrisk",
+      "python": "3.12.14",
+      "platform": "macOS-26.3.1-arm64-arm-64bit",
+      "packages": {
+        "numpy": "2.5.3",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.1",
+        "Pillow": "12.3.0",
+        "pytest": null
+      }
+    }
+  ],
+  "local_session_corroboration": [
+    {
+      "date": "2026-09-30",
+      "kind": "PyCharm SDK configuration printed by a tool",
+      "environment": "NANAVIRA",
+      "version": "3.14.3",
+      "meaning": "Configuration evidence, not a process version receipt"
+    },
+    {
+      "date": "2026-10-01/02",
+      "kind": "Recorded Figure2 render commands",
+      "environment": "NANAVIRA",
+      "script": "Downloads/figure2_exposure_attenuation.py",
+      "meaning": "Located the original renderer; exact run version not printed"
+    },
+    {
+      "date": "2026-09-15",
+      "kind": "Recorded original runner command",
+      "environment": "NANAVIRA",
+      "target": "run_m3g2b.py",
+      "local_tool_record_line": 1441,
+      "meaning": "Explicit interpreter path; no process version printed"
+    },
+    {
+      "date": "2026-09-15",
+      "kind": "Recorded original runner command",
+      "environment": "NANAVIRA",
+      "target": "run_m3h2b.py",
+      "local_tool_record_line": 356,
+      "meaning": "Explicit interpreter path; no process version printed"
+    },
+    {
+      "date": "2026-09-15",
+      "kind": "Recorded original runner command",
+      "environment": "NANAVIRA",
+      "target": "run_m3i2.py",
+      "local_tool_record_line": 880,
+      "meaning": "Explicit interpreter path; no process version printed"
+    }
+  ],
+  "private_logs_copied": false,
+  "historical_target_run_python_3_10_16_receipt_found": false
+}

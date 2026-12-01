@@ -1,0 +1,230 @@
+{
+  "outcome": "passed",
+  "series_groups": 20,
+  "position_pairs": 152,
+  "maximum_coordinate_difference": 1.8000000011397788e-05,
+  "tolerance_reason": "Original SVG coordinates rounded in Inkscape serialization;1e-4 SVG units is below0.001 pixel at600dpi. No scientific tolerance changed.",
+  "scope": "All56 plotted data markers plus96 interval-cap use positions across16 relative series and4 phase series;axis,colour and open/filled roles compared separately. SVG group nesting differs between Matplotlib/Inkscape versions;final layout/annotations additionally inspected visually.",
+  "groups": [
+    {
+      "group": [
+        "axes_1",
+        "#a64b3e",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 9.000000005698894e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_1",
+        "#b48732",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 9.000000005698894e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_1",
+        "#56699b",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 9.000000005698894e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_1",
+        "#3b6f73",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 9.000000005698894e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_2",
+        "#a64b3e",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 6.000000013273166e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_2",
+        "#b48732",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 6.000000013273166e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_2",
+        "#56699b",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 6.000000013273166e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_2",
+        "#3b6f73",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 7.000000010748408e-06,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_3",
+        "#a64b3e",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.4000000021496817e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_3",
+        "#b48732",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.4000000021496817e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_3",
+        "#56699b",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.4000000021496817e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_3",
+        "#3b6f73",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.4000000021496817e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_4",
+        "#a64b3e",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.8000000011397788e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_4",
+        "#b48732",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.8000000011397788e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_4",
+        "#56699b",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.8000000011397788e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_4",
+        "#3b6f73",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 9,
+      "maximum_coordinate_difference": 1.8000000011397788e-05,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_5",
+        "#a64b3e",
+        "open"
+      ],
+      "marker_and_interval_cap_positions": 2,
+      "maximum_coordinate_difference": 0.0,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_5",
+        "#a64b3e",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 2,
+      "maximum_coordinate_difference": 0.0,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_5",
+        "#3b6f73",
+        "open"
+      ],
+      "marker_and_interval_cap_positions": 2,
+      "maximum_coordinate_difference": 0.0,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    },
+    {
+      "group": [
+        "axes_5",
+        "#3b6f73",
+        "filled"
+      ],
+      "marker_and_interval_cap_positions": 2,
+      "maximum_coordinate_difference": 0.0,
+      "serialization_tolerance_svg_units": 0.0001,
+      "outcome": "passed"
+    }
+  ]
+}

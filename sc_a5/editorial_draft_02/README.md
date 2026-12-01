@@ -1,0 +1,1 @@
+Second editorial-table draft preserved before making the C02 function locator exact: coupled_log_safety in sc_a1/pilot.py. Final authority is outputs/claim_verdicts.csv and outputs/positioning_claims.csv. No scientific or numerical change.

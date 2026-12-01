@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "row_counts": {
+    "paths": 33600,
+    "endpoints": 84,
+    "decomposition": 72,
+    "decomposition_steps": 28800,
+    "contrasts": 36,
+    "stock_matches": 42,
+    "predictions": 72
+  },
+  "SC_A2_bitwise_recovered_path_rows": 16800,
+  "max_saved_allocation_closure_error": 1.3877787807814457e-17,
+  "source_checks": {
+    "source_files": 116,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS"
+  },
+  "persistent_intervention_directions": {
+    "decrease": 15,
+    "numerical_zero": 3,
+    "increase": 18
+  },
+  "scope": "Stored source conservation, timing, recovery, endpoint identities, attribution, contrast and support checks; no new trajectories"
+}

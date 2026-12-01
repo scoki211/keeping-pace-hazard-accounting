@@ -1,0 +1,621 @@
+{
+  "included": 440,
+  "excluded": 64,
+  "source_files": 504,
+  "exporter_outputs": [
+    {
+      "file": "main_table_1.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "main_table_2.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "main_table_3.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "main_table_4.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "main_table_5.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_1.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_2.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_3.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_4.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_5.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_6.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_7.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_table_8.tex",
+      "kind": "manuscript table text",
+      "baseline_locations": []
+    },
+    {
+      "file": "main_table_4_values.csv",
+      "kind": "retained I2 model-row selection",
+      "baseline_locations": []
+    },
+    {
+      "file": "main_table_5_values.csv",
+      "kind": "retained reach values and 1-S display conversion",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_remediation_retained_rows.csv",
+      "kind": "retained J2 model rows",
+      "baseline_locations": []
+    },
+    {
+      "file": "supplement_remediation_qualification.csv",
+      "kind": "retained section34 endpoint selection",
+      "baseline_locations": []
+    },
+    {
+      "file": "table_index.json",
+      "kind": "manuscript table-label index",
+      "baseline_locations": []
+    }
+  ],
+  "wording_proposal_script_readers": [],
+  "exporter_consumers": [
+    {
+      "script": "replication/standalone.py",
+      "line": 74,
+      "purpose": "tables task invokes removed exporter; route must be recorded unavailable"
+    },
+    {
+      "script": "replication/compare_release.py",
+      "line": 46,
+      "purpose": "manuscript table comparison reads excluded originals and exporter TeX outputs; skipped under Section 2.2"
+    }
+  ],
+  "scientific_dependencies": "No scientific evaluator or figure reads any of the 18 exported files. Four CSVs select already retained I2/reach/J2/section34 model values; native evaluators and those retained source rows remain. The 1-S decimal transform is a display conversion, not an exclusive model calculation. The exporter is not rewritten.",
+  "content_hits": [
+    {
+      "path": "REPLICATION_MANIFEST.json",
+      "line": 30,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "REPLICATION_MANIFEST.json",
+      "line": 32,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "REPLICATION_MANIFEST.json",
+      "line": 43,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "REPLICATION_MANIFEST.json",
+      "line": 45,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "EXCLUDED_FILES.json",
+      "line": 5,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "EXCLUDED_FILES.json",
+      "line": 11,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "RELEASE_MANIFEST.json",
+      "line": 20,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "RELEASE_MANIFEST.json",
+      "line": 27,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a1/source_inventory.json",
+      "line": 70,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a1/DESIGN.md",
+      "line": 3,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/EXECUTION_ENVIRONMENTS.csv",
+      "line": 7,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/HISTORICAL_GATE_DEPENDENCIES.json",
+      "line": 94,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/HISTORICAL_GATE_DEPENDENCIES.json",
+      "line": 346,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/HISTORICAL_GATE_DEPENDENCIES.json",
+      "line": 856,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/HISTORICAL_GATE_DEPENDENCIES.json",
+      "line": 1618,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/HISTORICAL_GATE_DEPENDENCIES.json",
+      "line": 2548,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/COPIED_FILES.json",
+      "line": 3,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/COPIED_FILES.json",
+      "line": 5,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "provenance/COPIED_FILES.json",
+      "line": 15,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/COPIED_FILES.json",
+      "line": 17,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/FILE_DEPENDENCIES.json",
+      "line": 475,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/FILE_DEPENDENCIES.json",
+      "line": 482,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/FILE_DEPENDENCIES.json",
+      "line": 503,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/FILE_DEPENDENCIES.json",
+      "line": 2764,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/FILE_DEPENDENCIES.json",
+      "line": 2771,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "provenance/packaging_snapshot_2026-11-03/ENVIRONMENT_AUDIT.md",
+      "line": 14,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a3/source_inventory.json",
+      "line": 10,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a3/DESIGN.md",
+      "line": 7,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a4/source_inventory.json",
+      "line": 10,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a5/REVIEW_REPORT.md",
+      "line": 198,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a5/REVIEW_REPORT.md",
+      "line": 202,
+      "patterns": [
+        "T4",
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a5/close_review.py",
+      "line": 36,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a5/close_review.py",
+      "line": 75,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a5/ARTIFACT_SHA256.json",
+      "line": 28,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a5/ARTIFACT_SHA256.json",
+      "line": 1077,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a5/source_inventory.json",
+      "line": 14,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a5/DESIGN.md",
+      "line": 44,
+      "patterns": [
+        "T4",
+        "T5"
+      ]
+    },
+    {
+      "path": "sc_a2/source_inventory.json",
+      "line": 10,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "sc_a2/DESIGN.md",
+      "line": 7,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_ARTIFACT_SHA256.json",
+      "line": 23,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_ARTIFACT_SHA256.json",
+      "line": 1384,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/FIGURE3_DATA_AND_PLOT_REPORT.md",
+      "line": 14,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/close_figure5.py",
+      "line": 19,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/close_figure5.py",
+      "line": 31,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/close_figure5.py",
+      "line": 47,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_source_inventory.json",
+      "line": 22,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_v2_verification.json",
+      "line": 129,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_v2_verification.json",
+      "line": 1424,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_refinement_source_inventory.json",
+      "line": 14,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_refinement_source_inventory.json",
+      "line": 1310,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_refinement_ARTIFACT_SHA256.json",
+      "line": 14,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "manuscript_figure_data/figure5_refinement_ARTIFACT_SHA256.json",
+      "line": 1329,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "validation/pre_approval_release_manifest.json",
+      "line": 19,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "validation/pre_approval_release_manifest.json",
+      "line": 26,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "validation/baseline_REPLICATION_MANIFEST.json",
+      "line": 30,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "validation/baseline_REPLICATION_MANIFEST.json",
+      "line": 32,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "validation/baseline_REPLICATION_MANIFEST.json",
+      "line": 43,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "validation/baseline_REPLICATION_MANIFEST.json",
+      "line": 45,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "validation/PRESERVATION_CHECK.json",
+      "line": 7,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "validation/PRESERVATION_CHECK.json",
+      "line": 11,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "validation/release_source_inventory.json",
+      "line": 11,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "validation/release_source_inventory.json",
+      "line": 15,
+      "patterns": [
+        "T4"
+      ]
+    },
+    {
+      "path": "validation/release_source_inventory.json",
+      "line": 19,
+      "patterns": [
+        "T5"
+      ]
+    },
+    {
+      "path": "validation/release_source_inventory.json",
+      "line": 23,
+      "patterns": [
+        "T5"
+      ]
+    }
+  ],
+  "read_search": "Repeated across retained scripts: remaining direct excluded-file reads are preservation/check-only guards and manuscript/reconciliation validation; the removed exporter invocation is now a disabled reporting route. Figure3 documentation paths remain output metadata only.",
+  "dependencies": [
+    {
+      "path": "exact_g.py",
+      "sha256": "7ffed4c3bf72704090aef93af1a885d33026c23ffffe9d73561143f47d3bf8cf",
+      "expected_sha256": "7ffed4c3bf72704090aef93af1a885d33026c23ffffe9d73561143f47d3bf8cf"
+    },
+    {
+      "path": "exposure_intensity.py",
+      "sha256": "d89fb2eb8c3f69e02a16f6f4961f850954d0f3562dd40920d6d22d8bae27aede",
+      "expected_sha256": "d89fb2eb8c3f69e02a16f6f4961f850954d0f3562dd40920d6d22d8bae27aede"
+    },
+    {
+      "path": "hazard.py",
+      "sha256": "16a7db2b1446f58bb1a16c4d3c25b6d19b276412bf1f2982c24d3d74fb9b8d8a",
+      "expected_sha256": "16a7db2b1446f58bb1a16c4d3c25b6d19b276412bf1f2982c24d3d74fb9b8d8a"
+    },
+    {
+      "path": "manuscript_figure_data/figure5_capability_safety_exposure.py",
+      "sha256": "5a176188fb0412fabb4d68a499c956b27b980cdedcc520ad7e4f6c66ad0ece2f",
+      "expected_sha256": "5a176188fb0412fabb4d68a499c956b27b980cdedcc520ad7e4f6c66ad0ece2f"
+    },
+    {
+      "path": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "sha256": "ae34cb0533dd2d028cff4521d9d495b4c80dac5e467ae0892515338101e0edfa",
+      "expected_sha256": "ae34cb0533dd2d028cff4521d9d495b4c80dac5e467ae0892515338101e0edfa"
+    },
+    {
+      "path": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "sha256": "5ca4d9e317529131b54e17c90ae8d59c19d674385ca80c726b91061e120be3c5",
+      "expected_sha256": "5ca4d9e317529131b54e17c90ae8d59c19d674385ca80c726b91061e120be3c5"
+    },
+    {
+      "path": "persistent_danger.py",
+      "sha256": "d921eac79afd765791da0a5e14c9ad48eb01e6f243f83d5370e2bdf697b339e8",
+      "expected_sha256": "d921eac79afd765791da0a5e14c9ad48eb01e6f243f83d5370e2bdf697b339e8"
+    },
+    {
+      "path": "sc_a1/pilot.py",
+      "sha256": "c65988bb3b0e70a1d2f052133244587a645789308b083a7aa769c0f0bcf863fb",
+      "expected_sha256": "c65988bb3b0e70a1d2f052133244587a645789308b083a7aa769c0f0bcf863fb"
+    },
+    {
+      "path": "sc_a2/pilot.py",
+      "sha256": "20316a11b6f1f62dcfa48c1df1e224daa6e67b55b5faa6e8cfc233dda13e5303",
+      "expected_sha256": "20316a11b6f1f62dcfa48c1df1e224daa6e67b55b5faa6e8cfc233dda13e5303"
+    },
+    {
+      "path": "scalable_remediation.py",
+      "sha256": "e73212b8e05602a29d4ed55e4946597291cbb4a2cf77097d68ed78e707e03b00",
+      "expected_sha256": "e73212b8e05602a29d4ed55e4946597291cbb4a2cf77097d68ed78e707e03b00"
+    },
+    {
+      "path": "time_varying_g.py",
+      "sha256": "f92887b1406fc4e439b806cbd654e6d841468a5c50db76be15bc3d6d48444c27",
+      "expected_sha256": "f92887b1406fc4e439b806cbd654e6d841468a5c50db76be15bc3d6d48444c27"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "milestone": "SC-A1",
+  "alpha": 0.7,
+  "C0": 1,
+  "Q0": 1,
+  "h0": 0.0001,
+  "q_aut": 0.03,
+  "eta_aut": 0,
+  "E0": 10,
+  "g": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "theta": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5
+  ],
+  "exposure_elasticity": [
+    0,
+    0.7
+  ],
+  "dependence": [
+    "independent",
+    "fixed_half",
+    "perfect_common",
+    "declining_half"
+  ],
+  "declining_xi": 0.01,
+  "checkpoints": [
+    400,
+    1000
+  ],
+  "control_theta": [
+    1,
+    1.5
+  ],
+  "control_dependence": [
+    "independent",
+    "perfect_common"
+  ],
+  "control_q_aut": 0,
+  "control_eta_aut": 0,
+  "control_exposure_elasticity": 0,
+  "retained_g": 0.02,
+  "retained_theta": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5
+  ],
+  "path_tolerance": 1e-12,
+  "phase_boundary_tolerance": 1e-14,
+  "first_exposed_step": 1,
+  "initial_reference_step": 0,
+  "exposure_rounding": "ceil(E0*exp(eta_aut*t+exposure_elasticity*logC)); exact E0 for zero exponent; binary64 exp; Python int; no clipping",
+  "saturation": "h=exp(min(0,log(h0)-alpha*(autonomous_log_safety+(theta-1)*logC)))",
+  "execution_limit_seconds": 120,
+  "execution_limit_rss_mb": 1024
+}

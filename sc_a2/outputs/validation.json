@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "row_counts": {
+    "endpoints": 840,
+    "terminal_bounds": 32,
+    "terminal_pairs": 10,
+    "grid_pairs": 504,
+    "decomposition": 36,
+    "decomposition_steps": 14400,
+    "retained_paths": 16800,
+    "witnesses": 22
+  },
+  "max_saved_allocation_closure_error": 1.3877787807814457e-17,
+  "source_checks": {
+    "source_files": 74,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS"
+  },
+  "endpoint_Lambda_directions": {
+    "T400": {
+      "increase": 60,
+      "numerical_zero": 12,
+      "decrease": 96
+    },
+    "T1000": {
+      "increase": 60,
+      "numerical_zero": 12,
+      "decrease": 96
+    },
+    "destination": {
+      "increase": 60,
+      "decrease": 108
+    }
+  },
+  "terminal_directions": {
+    "increase": 7,
+    "decrease": 3
+  },
+  "validation_scope": "Stored CSV algebra, endpoints, gates, bounds, count representation and preserved-source hashes; no new trajectories"
+}

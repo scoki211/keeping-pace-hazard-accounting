@@ -1,0 +1,27 @@
+{
+  "status": "VERIFIED_FIGURE5_TARGETED_CHECKS",
+  "checks": 1348,
+  "panel_rows": {
+    "A": 12,
+    "B": 6,
+    "C": 36
+  },
+  "svg_text_elements": 70,
+  "svg_groups": 378,
+  "svg_elements": 828,
+  "maximum_bound_width_at_600dpi_pixels": 3.6080030801041615e-05,
+  "geometry": {
+    "canvas_pixels_at_layout_dpi": [
+      700,
+      881
+    ],
+    "text_outside_canvas": [],
+    "overlapping_text_boxes": [],
+    "panel_C_shared_scales": true
+  },
+  "validation_seconds": 1.5038945830019657,
+  "protected_files": 254,
+  "scientific_trajectories_generated": 0,
+  "scientific_qualification_tests_run": false,
+  "broad_suite_run": false
+}

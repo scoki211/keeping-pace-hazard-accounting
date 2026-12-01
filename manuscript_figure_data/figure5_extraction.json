@@ -1,0 +1,14 @@
+{
+  "extraction_seconds": 0.18713833298534155,
+  "rows": 54,
+  "panel_rows": {
+    "A": 12,
+    "B": 6,
+    "C": 36
+  },
+  "source_hashes_preserved": 254,
+  "script_sha256": "871c5f0940afd6d1ddd8779d7c8a4560199c5b7fc555f8b3aec932c67848a28f",
+  "new_scientific_trajectories": 0,
+  "scientific_modules_imported": false,
+  "seeds_introduced": 0
+}

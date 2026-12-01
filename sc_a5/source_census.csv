@@ -1,0 +1,8 @@
+check_package,theory_or_primary,code_and_config,retained_table_or_witness,report_or_context
+A,sc_a2/THEORY.md,sc_a2/pilot.py;sc_a2/config.json,sc_a1/outputs/trajectories.csv;sc_a2/outputs/endpoints.csv;sc_a2/outputs/terminal_bounds.csv,sc_a2/EXECUTION_REPORT.md
+B,sc_a2/THEORY.md,sc_a2/pilot.py;sc_a2/config.json,sc_a2/outputs/witnesses.csv;sc_a2/outputs/terminal_bounds.csv,sc_a2/EXECUTION_REPORT.md
+C/Figure3,sc_a3/THEORY.md;sc_a2/THEORY.md,exact_g.py;sc_a3/pilot.py;sc_a3/config.json,sc_a3/outputs/paths.csv;sc_a2/outputs/decomposition.csv;sc_a3/outputs/decomposition.csv;manuscript_figure_data/figure3_matched_profiles.csv,sc_a3/EXECUTION_REPORT.md
+D/Growth,sc_a4/THEORY.md,sc_a4/logistic.py;sc_a4/config.json,sc_a4/outputs/logistic_witnesses.csv;sc_a4/outputs/logistic_endpoints.csv;sc_a4/outputs/logistic_bounds.csv,sc_a4/EXECUTION_REPORT.md
+E/F,sc_a4/THEORY.md;sc_a4/CAP_CLAIM_AUDIT.md,sc_a4/reach.py;sc_a4/config.json,sc_a4/outputs/reach_witnesses.csv;sc_a4/outputs/reach_endpoints.csv;sc_a3/outputs/paths.csv,sc_a4/REACH_SYNTHESIS.md
+Theory,sc_a1/THEORY.md;sc_a4/THEORY.md,sc_a2/pilot.py;sc_a4/reach.py,sc_a4/outputs/reach_tail_assumptions.csv,sc_a4/EXECUTION_REPORT.md
+Positioning,sc_a1/sources/trammell_aschenbrenner_2026-01-05.pdf;sc_a1/sources/casper_open_weight.pdf;sc_a5/sources/thorstad_published_2023.pdf,sc_a1/literature_inventory.json,sc_a5/sources/anthropic_glm53.html;sc_a5/sources/caisi_glm53.html,docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md

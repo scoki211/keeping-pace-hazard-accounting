@@ -1,0 +1,4003 @@
+
+PDF PAGE 1
+NBER WORKING PAPER SERIES
+AN EXPLORATION OF TECHNOLOGY DIFFUSION
+Diego Comin
+Bart Hobijn
+Working Paper 12314
+http://www.nber.org/papers/w12314
+NATIONAL BUREAU OF ECONOMIC RESEARCH
+1050 Massachusetts Avenue
+Cambridge, MA 02138
+June 2006
+A previous version of this paper was circulated under the name “ Neoclassical Growth and the Adoption of
+Technologies” . We would like to thank Kristy Mayer, Bess Rabin and Rebecca Sela for their great research
+assistance. We have benefitted a lot from comments and suggestions by Richard Rogerson and two
+anonymous referees, Jess Benhabib, John Fernald, Simon Gilchrist, Peter Howitt, Boyan Jovanovic, Sam
+Kortum, John Leahy, and Peter Rousseau, as well as seminar participants at ECB/IMOP, Harvard, the NBER,
+NYU, the SED, and UC Santa Cruz. We also would like to thank the NSF (Grant # SES-0517910) and the
+C.V. Starr Center for Applied Economics for their financial assistance. Corresponding author: Bart Hobijn,
+Federal Reserve Bank of New York, Research and Statistics Group, 33 Liberty Street 3rd floor, New York
+City, NY 10045, U.S.A.. E-mail: bart.hobijn@ny.frb.org. The views expressed in this paper solely reflect
+those of the authors and not necessarily those of the National Bureau of Economic Research, the Federal
+Reserve Bank of New York, nor those of the Federal Reserve System as a whole.  The views expressed
+herein are those of the author(s) and do not necessarily reflect the views of the National Bureau  of Economic
+Research.
+'2006 by Diego Comin and Bart Hobijn.  All rights reserved. Short sections of text, not to exceed two
+paragraphs, may be quoted without explicit permission provided that full credit, including ' notice, is given
+to the source.
+
+PDF PAGE 2
+An Exploration of Technology Diffusion
+Diego Comin and Bart Hobiijn
+NBER Working Paper No. 12314
+June 2006
+JEL No. E13, O14, O33, O41
+ABSTRACT
+We develop and estimate a model where technology diffusion depends on the level of
+productivity embodied in capital and where this is, in turn, determined by two key mechanisms: the
+rate at which the quality embodied in new technology vintages increases (embodiment) and the gains
+from varieties induced by the introduction of new vintages (variety). In our model, these two effects
+are related to technology adoption decisions taken at two different levels. The capital goods
+suppliers’ decisions of when to adopt a given vintage determines the embodiment margin. The
+workers’ decisions of which of the adopted vintages to use in production determines  the variety
+margin.
+Estimation of our model for a sample of 19 technologies, 21 countries, and the period
+1870-1998 reveals that embodied productivity growth is large for many of the technologies in our
+sample. On average, increases in the variety of vintages available is a more important source of
+growth than the increases in the embodiment margin. There is, however, substantial heterogeneity
+across technologies. Where adoption lags matter, they are largely determined by lack of educational
+attainment and lack of trade openness.
+Diego A. Comin
+Department of Economics
+New York University
+269 Mercer Street, 725
+New York, NY 10003
+and NBER
+diego.comin@nyu.edu
+Bart Hobijn
+Federal Reserve Bank of New York
+Research and Statistics Group
+33 Liberty Street, 3rd Floor
+New York, NY 10045
+bart.hobikn@ny.frb.org
+
+PDF PAGE 3
+1I n t r o d u c t i o n
+Most cross-country di ﬀerences in levels of output per capita are due to di ﬀerences in the level of total
+factor productivity (TFP), rather than di ﬀerences in the levels of factor inputs. 1 These cross-country TFP
+disparities can be divided into two parts: productivity di ﬀerences from countries using di ﬀerent ranges of
+technologies and di ﬀerent levels of e ﬃciency with which technologies are operated.
+In this paper, we assess the relative impor tance of the economic mechanisms that in ﬂ uence the range
+of technologies a country uses. In particular, we answer the following two questions: ‘What are the key
+economic aspects that di ﬀer across technologies that in ﬂ uence the speed of di ﬀusion?’ and ‘What are the
+key cross-country diﬀerences in endowments, institutions, an d policies that impinge on technology di ﬀusion?’
+We answer these questions by developing and est imating a model of one of the key determinants of
+technology di ﬀusion, the level of productivity embodied in the capital goods associated with a technology.
+In our model, agents adopt technologies at two di ﬀerent levels. First, a capital good producer decides whether
+to incur the ﬁ xed cost of adopting a capital good that embodies a new vintage of the particular technology
+(e.g. the Pentium as a new vintage of microprocessor ). As in Parente and Prescott (1994), the size of the
+adoption costs determine the adoption lag at the country level.
+In addition, each worker that uses a given technology (e.g. microprocessors) decides which of the vintages,
+associated with this technology and available in the country, to use in production (i.e. Pentium vs. Intel
+IV). Heterogeneity across workers in the productivit y of each vintage introduces a smooth adoption of new
+vintages at the micro level.
+These adoption decisions endogenously determine the level and evolution of productivity embodied in
+the technology. The introduction of vintages with higher embodied productivity raises the overall level of
+productivity. It also increases the range of vintages ava ilable for production. As this range increases, workers
+obtain a gain from variety, which also raises the average level of productivity embodied in capital.
+When the number of available vintages is very small, an increase in the number of varieties has a relatively
+large eﬀect on embodied productivity. As this number increases, the productivity gains from such an increase
+decline. This leads to curvature in the embodied productivity level.
+This curvature in embodied productivity translates into similar non-linearities in the evolution of available
+measures of technology, such as the number of units of capital that embody a given technology or the output
+produced with these units. For each of these technol ogies, this allows us to estimate the growth rate of
+productivity embodied in new vintages, as well as the determinants of the costs of adopting new vintages
+that generate adoption lags.
+We estimate the model taking advantage of the historical data set on technology measures from Comin
+and Hobijn (2004). This data set covers 19 types of techn ologies, for 21 industrialized countries, over the
+1Klenow and Rodr ´ıquez-Clare (1997), Hall and Jones (1999), and Jerzmanowski (2004).
+2
+
+PDF PAGE 4
+period 1870 - 1998.
+To explore the determinants of adoption lags, we a ssume that the costs of adopting new vintages are
+functions of the following variables: human capital, in line with Nelson and Phelps (1966) and Chari and
+Hopenhayn (1991), the degree of trade openness, as emphasized by Coe and Helpman (1995) and Holmes
+and Schmitz (2001), the degree of democracy, as prop osed by Hall and Jones (1999) and Acemoglu, Johnson,
+and Robinson (2005), as well as income per capita as a proxy for relative factor endowments, consistent with
+Basu and Weil’s (1998) appropriate technology hypothesis.
+We ﬁ nd that for several of our technologies, such as computers, robots, planes, electricity and steel, new
+vintages embody signi ﬁ cantly more productivity than old vint ages. In terms of the determinants of the
+adoption lags, we ﬁ nd that technologies such as PC’s, robots and electricity are complementary to human
+capital in the sense that human capital reduces the adoption lags for these technologies. Trade openness
+tends to reduce the adoption lags of transportation te chnologies, such as passenger and cargo aviation as
+well as sail and motor shipping. Other factors, such as the degree of democracy, do not seem to be very
+important for explaining the variation in the range of vintages used, but might still a ﬀect the intensity with
+which technologies are used.
+Our model of endogenous embodied productivity generates a di ﬀu s i o np a t ht h a tﬁ ts the data quite closely
+for most of the technologies in our sample. The R2sa r eh i g h ,e v e na f t e rﬁ ltering out the exogenous trends,
+country ﬁ xed eﬀects and interest rate e ﬀects that the technology adoption mechanism in our model does not
+account for.
+We ﬁ nd that the average growth rate of embodied productivity over the periods studied is large for
+most of the technologies in our sample. The relative importance of the two adoption margins, however,
+varies substantially across technologies. This heterogeneity in the results emphasizes the importance of the
+multi-technology character of our analysis. On average, the increase in the number of available varieties is
+a more important source of growth in embodied productivity than the actual productivity embodied in the
+best adopted vintages.
+This paper is related to various strands of the literature. It is closely related to the empirical di ﬀusion
+literature (Griliches 1957, Mans ﬁ eld, 1961, Gort and Klepper 1982, among others) which has estimated
+logistic diﬀusion curves for a relatively small number of tec hnologies and countries. Our model is consistent
+with this micro evidence because the workers ad option decisions generate a (quasi) logistic di ﬀusion pattern
+at the micro level.
+The logistic di ﬀusion curve in our model di ﬀers from that in the empirical literature because it results
+from the optimizing behavior of agents. Th ere are two other important factors that di ﬀerentiate our paper
+from this literature. First, our approach only require s the use of widely available aggregate data to estimate
+the di ﬀusion processes. Therefore, our analysis covers more technologies and countries than if we had to
+3
+
+PDF PAGE 5
+rely on scarce micro data. 2 Second, by embedding the micro adoption decisions in a macro model, we can
+explore their aggregate implications.
+This paper is also related to the macro technology adoption literature (i.e. Parente and Prescott 1994,
+and Basu and Weil, 1998). Contrary to our model, these studies are not based on models of adoption that
+are su ﬃciently rich to be brought to the data. As a result, empirical analyses conducted with these models
+are restricted to calibration exercises.
+The rest of the paper is organized as follows. Next we p resent the model and derive analytical expressions
+for the di ﬀusion curves that we estimate. Section 3 contai ns the empirical analysis. Section 4 summarizes
+our ﬁ ndings and presents directions for future research. For the sake of brevity, many of the mathematical
+derivations are relegated to the Appendix.
+2M o d e l
+The aim of our model is to explain the paths of aggregat e measures of capital and output associated with
+particular types of embodied technologies. For this purpose, we develop a model of endogenous technology
+in which adoption occurs at two di ﬀerent levels. First, capital goods producers determine when to adopt
+and start producing capital goods that embody a given l evel of productivity. Second, workers decide which
+of the adopted capital goods to use in production.
+The model incorporates the following notion of technology. Each type of technology is used to produce a
+particular good or service. For example, sail ships are u sed to provide sail shipping services. Of course, not
+all sail ships are the same. Some sail ships, like clippers, belong to a more advanced technological vintage
+than others, like schooners. Goods or services produced with similar technologies are aggregated into sectoral
+output. For example, merchant shipping services are the result of the shipments provided with sail ships, as
+well as steam and motor ships.
+In terms of notation, workers are indexed by l, technology vintages are inxed by v, technology types are
+indexed by τ , sectors are indexed by s, and time is indexed by t. For example, Y (v)
+l,t denotes the output
+worker l produces using technology vintage v at time t, Y (τ )
+v,t is the level of output of technology vintage v
+of technology type τ , Y (s)
+τ ,t is the output produced with technology type τ in sector s,a n d Ys,t is the output
+of sector s, Yt is aggregate output (i.e. GDP).
+We structure the presentation of the model as follows. First, we set up and solve the technology choice
+problem of the worker. Then we analyze the adoption decision of the capital goods suppliers. Next we
+2Another strand of the literature has also used more aggregate measures of di ﬀusion to explore the determinants of adoption
+lags (Saxonhouse and W right, 2000, and Caselli and Coleman, 2001) or the shape of technology di ﬀusion (Manuelli and Seshadri,
+2004) for one technology. Our paper di ﬀers from these three studies in that (i) it develops a di ﬀerent approach to modeling and
+estimating the forces that shape technology di ﬀusion and (ii) it covers a wider rang e of technologies and countries.
+4
+
+PDF PAGE 6
+explore the aggregate implications of these technology adoption decisions. Finally, we derive the reduced
+form equations that we estimate and describe our identi ﬁ cation strategy.
+2.1 W orker’s technology choice
+A worker that uses technology type τ has to choose which of the available vintages, v,o ft h a tt y p et ou s e .
+Output is homogenous across vintages of the same technology type. Because this technology choice is essen-
+tially a discrete choice, we base our model on the discrete choice problem that is used as the microfoundation
+of the multinomial logit model. 3
+Let the set of technology vintages among which the worker can choose be given by v ∈
+h
+v(s)
+τ ,v (s)
+τ ,t
+i
+= V (τ )
+t .
+Here, v(s)
+τ reﬂ ects the ﬁ rst vintage of technology type τ that was ever introduced and v(s)
+τ ,t reﬂ ects the most
+recent and modern vintage of technology type τ provided to workers at time t. Let the level of output that
+worker l would produce using vintage v at time t equal
+Y (v)
+l,t =
+³
+Z(τ )
+v eε(v)
+l,t
+´1−α ³
+K(v)
+l,t
+´α
+,w h e r e0 < α < 1( 1 )
+where K(v)
+l,t is the number of units of the vintage speci ﬁ c capital good, Z(τ )
+v is the level of productivity
+embodied in capital of vintage v and ε(v)
+l,t is an idiosyncratic, time, worker, and vintage speci ﬁ c productivity
+shock.
+Capital goods of vintage v are rented at the rental rate R(τ )
+v,t and the technology type speci ﬁ cp r i c eo f
+output is given by P (s)
+τ ,t . Conditional on the productivity shock ε(v)
+l,t , the technology level, Z(τ )
+v ,t h er e n t a l
+rate, R(τ )
+v,t , and the output price, P (s)
+τ ,t , a worker using technology vintage v chooses the level of the capital
+input, K(v)
+l,t , to maximize revenue minus rental expenses, which we denote by
+Π(v)
+l,t = P (s)
+τ ,t Y (v)
+l,t − R(τ )
+v,t K(v)
+l,t (2)
+The pro ﬁ t-maximizing level of the capital input is such that rental expenditures exhaust a fraction α of
+revenue.
+Therefore, the surplus that the worker produces when he uses technology vintage v (i.e. Π(v)
+l,t )i sa
+fraction (1 − α) of total revenue. Hence, the worker will choose that technology that maximizes revenue.
+The worker’s technology choice is assumed to not a ﬀect the equilibrium price level, so this is equivalent to
+choosing the technology vintage that maximizes output.
+Mathematically, this means that, condition al on the sequence of productivity shocks
+n
+ε(v)
+l,t
+o
+v∈V (τ )
+t
+,t h e
+vintage productivity levels and rental rates
+n
+Z(τ )
+v ,R (τ )
+v,t
+o
+v∈V (τ )
+t
+, and the output price P (s)
+τ ,t ,aw o r k e rl em-
+ployed in technology type τ chooses the vintage v that satis ﬁ es
+Y (v)
+l,v ≥ Y (v0)
+l,v0 for all v0 ∈ V (τ )
+t (3)
+3This is commonly referred to as the ARUM, or Additive Ran dom Utility Model (Anderson, de Palma, and Thisse, 1992).
+5
+
+PDF PAGE 7
+This implies that the worker-speci ﬁ c productivity shock for the technology that the worker chooses, i.e. v,
+has to satisfy
+y(τ )
+v0,t + ε(v0)
+l,t ≤ y(τ )
+v,t + ε(v)
+l,t for all v0 ∈ V (τ )
+t (4)
+where
+y(τ )
+v,t = α
+1 − α ln α + α
+1 − α p(s)
+τ ,t − α
+1 − α r(τ )
+v,t + z(τ )
+v (5)
+and small letters denote natural logarithms. Y
+(τ )
+v,t is the worker’s supply function at ε(v)
+l,t =0 .
+The actual distribution of choices made depends on the distribution of the shocks. We assume that the
+worker-speciﬁ c technology shocks are identically distributed for all workers, vintages, and points in time,
+according to a double exponential distribution. That is,
+F (x)=P r
+h
+ε(v)
+l,t ≤ x
+i
+=e x p
+µ
+− exp
+µ
+− x
+µ
+¶¶
+,w h e r eµ> 0( 6 )
+where the variance of the shocks is increasing in µ.
+The probability that vintage v satisﬁ es (4) and that the associated productivity shock equals ε(v)
+l,t is
+π
+³
+v, ε(v)
+l,t
+´
+= 1
+µ exp
+"
+−
+ε(v)
+l,t
+µ − exp
+Ã
+−
+ε(v)
+l,t
+µ
+! Z
+v0∈V (τ )
+t
+exp
+Ã
+−
+y(τ )
+v,t − y(τ )
+v0,t
+µ
+!
+dv0
+#
+(7)
+Because there is a continuum of vintages, this is not a proper probability but can better be interpreted as
+our continuous vintage approximation to the ﬁ nite number of vintages case. 4
+This interpretation gives the probability that a worker will choose technology v as
+S(τ )
+v,t =
+Z ∞
+−∞
+π
+³
+v, ε(v)
+l,t
+´
+dε(v)
+l,t =
+³
+Y
+(τ )
+v,t
+´ 1
+µ
+R
+v0∈V (τ )
+t
+³
+Y
+(τ )
+v,t
+´ 1
+µ
+dv0
+(8)
+By the law of large numbers, this probability equals the share of workers using technology τ who choose
+vintage v,w h i c hi sw h yw ed e n o t ei tb y S(τ )
+v,t . These share equations are the same as those implied by
+the optimal demand of each technology vintage wh en the production function is a CES aggregate of the
+continuum of vintages. 5
+In this context, 1 /µ can be interpreted as the elasticity of substitution of technology vintages. Intuitively,
+the smaller the variance of the idiosyncratic producti vity shocks, the more the demand responds to changes
+in the relative average productivity level Y
+(τ )
+v,t of vintage v and the more quickly workers substitute away
+toward other technology vintages in response to a change in Y
+(τ )
+v,t relative to that of other vintages.
+4In practical applications, discrete choice models consider the choice over a ﬁ nite number of choices, and the choice for which
+the random utility is maximized is well-de ﬁ ned. Because we aim to implement the worker’s technology choice decision into a
+more general equilibrium framework, our model is such that the s et of available vintages conta ins a continuum of choices and,
+because of that, in principle, the worker obtains an unbounded level of productivity.
+5In this sense, we are using the production function equivalent of the result that aggregate CES preferences can be interpreted
+as the result of underlying individual agents facing a discrete choice problem. See Feenstra (1995) and Anderson, de Palma,
+and Thisse (1992) for both applications and der ivations of this result on the consumer side.
+6
+
+PDF PAGE 8
+Let L(s)
+τ ,t be the number of workers who use technology type τ in sector s at time t.T h e n u m b e r o f
+workers that use vintage v is then given by
+L(τ )
+v,t = S(τ )
+v,t L(s)
+τ ,t (9)
+The corresponding level of output produced with vintage v is
+Y (τ )
+v,t = CL(s)
+τ ,t
+³
+Y
+(τ )
+v,t
+´³
+S(τ )
+v,t
+´1−µ
+(10)
+where the constant C depends only on µ.
+As we show in Appendix A, output produced using a particular technology type is represented by a CES
+production function in the sense that
+Y (s)
+τ ,t =
+³
+CL(s)
+τ ,t
+´ "Z
+v∈V (τ )
+t
+³
+Y
+(τ )
+v,t
+´ 1
+µ
+dv
+#µ
+(11)
+= α
+α
+1−α
+³
+CL(s)
+τ ,t
+´³
+P (s)
+τ ,t
+´ α
+1−α
+"Z
+v∈V (τ )
+t
+µ
+Z(τ )
+v
+.³
+R(τ )
+v,t
+´ α
+1−α
+¶ 1
+µ
+dv
+#µ
+This equation illustrates the three sour ces of productivity growth in our model: ( i ) The increasing number
+of varieties, as in Romer (1990), is re ﬂ e c t e db yt h es i z eo ft h es e to ft e c h n o l o g yv i n t a g e s ,V (τ )
+t , adopted in the
+country; (ii) investment speciﬁ c technological change, similar to Greenwood, Hercowitz, and Krusell (1997) 6,
+is re ﬂ ected by the increases in output due to declines in R(τ )
+v,t ;a n d( iii) embodied technological change is
+reﬂ ected in the di ﬀerent levels of total factor productivity for di ﬀerent vintages, Z(τ )
+v .
+2.2 Adoption at the aggregate level
+Every instant, a constant number of new technology vintages is invented in the world. The most recently
+invented vintage, which we denote by v(s)
+τ ,t, is the world technology frontier. Without loss of generality we
+assume that v(s)
+τ ,t = t. As in Johansen (1959) and Solow (1960), newer vintages are technologically superior
+to older ones. In particular, the productivity embodied in vintage v is
+Z(τ )
+v = Z(τ )
+vτ
+exp
+³
+γ(s)
+τ
+³
+v − v(s)
+τ
+´´
+, (12)
+where γ(s)
+τ > 0d e n o t e st h eg r o w t hr a t eo fe m b o d i e dp r o d u c t i v i t y .
+A newly invented vintage is not available for production in the economy until a capital good supplier
+adopts it. Let v(s)
+τ ,t be the most advanced vintage adopted, then the adoption lag in technology τ is
+6Under the assumptions in Greenwood, Hercowitz, and Krusell (1997), embodied technological change and investment-
+speciﬁ c technological change are not separately identi ﬁ able, and capital can be de ﬁ ned in terms of quality-adjusted units such
+that there is only investment speci ﬁ c technological change. Because we measure particular types of units of capital, like cars,
+telephones or merchant ships, such quality adjustment assumptions are not applicable to our empirical analysis. Therefore, we
+will explicitly distinguish between these two types of technological progress in our model.
+7
+
+PDF PAGE 9
+D(s)
+τ ,t = t − v(s)
+τ ,t ≥ 0 (13)
+and the set of vintages available for production is
+V (τ )
+t =
+h
+v(s)
+τ ,v (s)
+τ ,t
+i
+. (14)
+Producers of capital goods have a patent on the tec hnology that enables them to produce a particular
+vintage of capital good, v, at the unit production cost Q(τ )
+v,t . This production process is assumed to be
+reversible. We assume that the production cost, Q(τ )
+v,t , is the same across technology vintages and that Z(τ )
+v,t
+distinguishes these vintages. More speci ﬁ cally, we assume that
+Q(τ )
+v,t = Q(s)
+τ ,t and ˙Q(s)
+τ ,t/Q(s)
+τ ,t = −q(s)
+τ (15)
+The producers choose the path of rental rates R(τ )
+v,t to maximize the present discounted value of their
+proﬁ ts, which equals Z ∞
+t
+e−
+R s
+t rs0 ds0 ³
+R(τ )
+v,s K(τ )
+v,s − Q(s)
+τ ,sI(τ )
+v,s
+´
+ds (16)
+subject to the capital accumulation equation
+˙K(τ )
+v,t = I(τ )
+v,t − δ(s)
+τ K(τ )
+v,t (17)
+and the demand function for K(τ )
+v,t implied by the capital input decisions made by the workers that use
+technology type τ .
+As we show in Appendix A, the monopolist chooses a r ental price that equals a gross markup times the
+technology-vintage-speciﬁ c user cost of capital. That is, the capital good supplier sets
+R(τ )
+v,t = 1+ η
+η Q(s)
+τ ,sUC (s)
+τ ,s,w h e r eη = 1
+µ
+α
+1 − α and UC (s)
+τ ,t =
+³
+rt + δ(s)
+τ + q(s)
+τ
+´
+(18)
+Here, 1 /η is the net markup of the rental price over the vintage-speci ﬁ cu s e rc o s t .7
+The resulting market value of the patent holder for a capital good of vintage v for technology τ at time
+t is
+M (τ )
+v,t = 1
+η
+Z ∞
+t
+e− R s
+t rs0 ds0
+K(τ )
+v,s Q(s)
+τ ,sUC (s)
+τ ,t ds =
+³
+Z(τ )
+v
+´ 1
+µ
+fM (s)
+τ ,t (19)
+where fM (s)
+τ ,t is technology type but not vintage speci ﬁ c and is derived in Appendix A.
+The rental cost decision of the capital good supplier allows us to simplify (11) and write
+Y (s)
+τ ,t =
+³
+Z(s)
+τ ,t L(s)
+τ ,t
+´1−α ³
+K(s)
+τ ,t
+´α
+(20)
+where
+Z(s)
+τ ,t = C
+"Z
+v∈V (τ )
+t
+³
+Z(τ )
+v
+´ 1
+µ
+dv
+#µ
+(21)
+7The user cost, UC (s)
+τ ,t , is the same as that derived in Jorgenson (1963).
+8
+
+PDF PAGE 10
+Thus, we obtain an aggregate Cobb-Douglas productio n function for the output produced using technology
+type τ in sector s.8 The random productivity model at the worker level yields a factor of labor augmenting
+technological progress Z(s)
+τ ,t that is a CES aggregate of the underlying vintage speci ﬁ c productivity levels.
+2.3 Entry into sector
+The idiosyncratic productivity shocks cause uncertain ty about an individual worker’s labor productivity.
+Firms act as insurers that insure the workers’ i diosyncratic labor productivity risk.by o ﬀe r i n gac o n t i n u u m
+of workers a contract at the competitive wage Wt. Because the ﬁ rm employs a continuum of workers, it pools
+their idiosyncratic risks and thus faces no risk over the average labor productivity. Free entry of ﬁ rms into
+the sector implies that, in equilibrium, the co mpetitive wage rate equalizes the average pro ﬁ t per worker.
+That is
+Wt =( 1 − α) P (s)
+τ ,t Y (s)
+τ ,t
+L(s)
+τ ,t
+(22)
+Combining this free entry condition with (20), we ﬁ nd that the implied price level of output of technology
+type τ in sector s satisﬁ es
+P (s)
+τ ,t =
+Ã
+1
+Z(s)
+τ ,t
+Wt
+(1 − α)
+!1−α Ã
+R(s)
+τ ,t
+α
+!α
+(23)
+which corresponds to the unit production cost function of the Cobb-Douglas production function with factor
+prices Wt for labor and R(s)
+τ ,t for capital and a level of labor augmenting technological change equal to Z(s)
+τ ,t .
+2.4 Aggregation
+To consider the relationship between the adoption of the technologies in our sample and aggregate economic
+conditions, we need to make some assumptions about how output produced with various technologies ag-
+gregates into sectoral output and how sectoral ou tput aggregates into aggregate output. We assume a CES
+production function for sectoral output, Ys,t.9 That is
+Ys,t =
+" nX
+τ =1
+³
+Y (s)
+τ ,t
+´ θs−1
+θs
+# θs
+θs−1
+,w h e r eθs > 1 (24)
+Given the technology type production functions that we derived before, we can write the unit production
+cost of sectoral output as
+Ps,t =
+⎡
+⎣
+nX
+τ =1
+Ã
+1
+P (s)
+τ ,t
+!(θs−1)⎤
+⎦
+− 1
+(θs−1)
+=
+µ Wt
+(1 − α) Zs,t
+¶1−α µ Rs,t
+α
+¶α
+(25)
+8This is an application of the result in Fisher (1965), who proves the existence of an aggregate capital stock in case of an
+underlying vintage speci ﬁ c Cobb-Douglas production function.
+9Note that we could have derived this from ﬁ r s tp r i n c i p l e sa sw eh a v ed o n ef o rt h et e c h n o l o g yt y p ep r o d u c t i o nf u n c t i o n .
+This would yield a nested logit.
+9
+
+PDF PAGE 11
+where
+Zs,t =
+" nX
+τ =1
+³
+Z(s)
+τ ,t
+´(1−α)(θs−1)
+# 1
+(1−α)(θs−1)
+, Rs,t = 1+ η
+η Qs,tUC s,t, (26)
+and UCs,t and Qs,t are similar CES aggregates.
+The second aggregation level determines how sector al output is related to aggregate output. We assume
+that aggregate output, is produced us ing a constant returns to scale production function with the outputs of
+each of the individual sectors as inputs. We also assume that demand for output of sector s is characterized
+by a constant elasticity of substitution with respect t o aggregate output. That is, the demand function is of
+the form
+Ys,t =
+µ Ps,t
+Pt
+¶−ρs
+Yt = P −ρs
+s,t Yt (27)
+where ρs is the elasticity of substitution, and the price of aggregate output, Pt, has been normalized to 1.
+Cost minimization and free entry in the production of the ﬁ nal good implies that, in equilibrium, ﬁ nal
+good producers make zero pro ﬁ ts and total revenue of the ﬁ nal good producers equals their costs of buying
+sectoral output as intermediate inputs. Because the share of labor equals (1 − α) for each intermediate input,
+so does the aggregate share of labor. As a result,
+Wt =( 1 − α) Yt
+Lt
+. (28)
+2.5 Equilibrium technology adoption
+Technology adoption in our model occurs at two levels. The ﬁ rst is at the aggregate level. That is, capital
+goods suppliers face a cost of adopting a technology vintage and only choose to incur this cost when the
+present discounted value of their ﬂ ow proﬁ ts is greater than or equal to the adoption cost.
+At time t, the present discounted value of the capital good monopolist supplying vintage v is given by
+(19). We denote the cost of adopting technology vintage v at time t by A(τ )
+v,t and assume they are equal to
+A(τ )
+v,t =
+³
+1+ b(s)
+τ ,t
+´ Ã
+Z(τ )
+v
+Zv(s)
+τ ,t
+! 1+ν
+µ ³
+Zv(s)
+τ ,t
+´ 1
+µ
+fM (s)
+τ ,t ,w h e r eb(s)
+τ ,t, ν > 0 (29)
+This formulation of the adoption costs conta ins four terms. The second and third terms re ﬂ ect the higher
+cost of adopting technologies that are more sophisticated both relative to the world technology frontier and
+in absolute terms. The fourth term, fM (s)
+τ ,t , is related to the market value for the technology type and makes
+the model tractable. For our purposes, the most important term is the ﬁ rst. It re ﬂ ects additional factors
+that a ﬀect the cost of adopting new technology vintages.
+When estimating the model, we make b(s)
+τ ,t a function of several variables that have been proposed in the
+literature as important determinants of the size of adoption barriers at the aggregate level. By identifying
+how b(s)
+τ ,t depends on these variables, we can understand how these variables a ﬀect both the cross-country
+and the time series costs of technology adoption.
+10
+
+PDF PAGE 12
+As we show in Appendix A, the best vintage for which A(τ )
+v,t ≤ M (τ )
+v,t , which is the best vintage that will
+be adopted by a capital good supplier at time t is given by
+v(s)
+τ ,t = v(s)
+τ ,t − D(s)
+τ ,t = t − D(s)
+τ ,t ,w h e r eD(s)
+τ ,t = µ
+νγ (s)
+τ
+ln
+³
+1+ b(s)
+τ ,t
+´
+(30)
+Hence, if b(s)
+τ ,t = 0 then technology type τ is operated at the world technology frontier. The higher b(s)
+τ ,t,t h e
+further the adoption of technology type τ lags behind the frontier. 10
+The second level of technology adoption is the technology choice is the individual worker’s technology
+decision. As we derive in Appendix A, in equilibrium, the share of workers who use vintages that are more
+advanced than v ≥ v(s)
+τ in technology τ equals
+Σ(τ )
+v,t =
+Ψ
+³
+t − D(s)
+τ ,t − v(s)
+τ ; γ(s)
+τ
+µ
+´
+Ψ
+³
+t − D(s)
+τ ,t − v; γ(s)
+τ
+µ
+´ ,w h e r eΨ (t; g)= 1
+1 − e−g max{t,0} (31)
+when
+v(s)
+τ ≤ t − D(s)
+τ ,t (32)
+and zero otherwise.
+This is an approximately logistic adoption curve at the individual worker level. The di ﬀerence between
+this and an actual logistic adoption curve is the starting date term in our curve
+Ψ
+Ã
+t − D(s)
+τ ,t − v; γ(s)
+τ
+µ
+!
+(33)
+which implies that the share of workers who use the technology before it is invented is zero. This term is
+absent in an actual logistic curve.
+An actual logistic adoption curve, therefore, cannot be the reduced form adoption curve from this model,
+since it implies that the adoption share is positive at any point in time (it asymptotes to zero for t →− ∞).
+This would counterfactually imply that technologies are adopted before they are actually invented. 11
+The measure Σ(τ )
+v,t is very similar to the adoption share measures that are commonly studied in empirical
+technology adoption studies, like Griliches (1957), Mans ﬁ eld (1961), Gort and Klepper (1982) and Skinner
+and Staiger (2005). The crucial di ﬀerence is that, while the logistic curves used in empirical applications are
+assumed, the (quasi) logistic evolution of Σ(τ )
+v,t results from the optimizing behavior of workers confronted
+with a technology choice.
+10This formulation does not preclude a corner solution where ∂v(s)
+τ ,t /∂t< 0. This would mean that the best vintage adopted
+at time t is actually determined by the best vintage adopted before time t and not by v(s)
+τ ,t . W e abstract from this case and
+assume that b(s)
+τ ,t is such that in every period ∂D(s)
+τ ,t /∂t =( µ/νγ (s)
+τ (1 + b(s)
+τ ,t))(∂b(s)
+τ ,t/∂t) < 1.
+11Comin, Hobijn, and Rovito (2006) estimate logistic adoption curves for many technologies and countries and ﬁ nd that the
+implied 1% adoption date is often before the actual invention date of the technologies.
+11
+
+PDF PAGE 13
+2.6 Measures of technology di ﬀusion
+The main goal of this paper is to estimate γ(s)
+τ and the determinants of D(s)
+τ ,t to obtain a better understanding
+of what the key economic mechanisms that in ﬂ uence the di ﬀusion of technology are and what consequences
+this has for growth and development. Attempts to answer this question using the share measures developed
+in the empirical di ﬀusion literature and in (31) are likely to be uns uccessful because there is no cross-country
+data set that reports these measures for a signi ﬁ cant number of technologies.
+Our approach to estimating γ(s)
+τ and D(s)
+τ ,t instead takes advantage of the model’s implications for other
+measures of technology for which we have data. In particular, we have two technology measures: the number
+of units of capital goods of a particular technology type, K(s)
+τ ,t , and the amount of output produced with a
+particular technology type, Y (s)
+τ ,t .
+As we derive in Appendix A, our model yields that the logarithms of these measures satisfy
+y(s)
+τ ,t = c(s)
+y + θs
+³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+(34)
++( ρs − θs)( ( 1− α) zs,t − αqs,t − αucs,t)
+− (1 − α) ρs (yt − lt)+ yt
+and
+k(s)
+τ ,t = c(s)
+k +( θs − 1)
+³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+− q(s)
+τ ,t − uc(s)
+τ ,t (35)
++( ρs − θs)( ( 1− α) zs,t − αqs,t − αucs,t)
+− (1 − α)( ρs − 1) (yt − lt)+ yt
+where c(s)
+y and c(s)
+k are measure- and sector-speci ﬁ c constants.
+These equations are driven by the technology-type-speciﬁ c levels of embodied productivity, z(s)
+τ ,t , investment-
+speciﬁ c technological change, q(s)
+τ ,t ,a n dt h eu s e rc o s t s ,uc(s)
+τ ,t. Our model of adoption presents mechanisms
+that endogenize z(s)
+τ ,t and relate it to the terms we want to estimate (i.e. γ(s)
+τ and D(s)
+τ ,t ). The other two
+driving forces in equations (34) and (35) are exogenous from the perspective of our model.
+In equilibrium, the log-level of embodied productivity in technology type τ in sector s at time t equals
+z(s)
+τ ,t = c(s)
+τ ,z + z(τ )
+v(s)
+τ
++ γ(s)
+τ
+³
+t − D(s)
+τ ,t − v(s)
+τ
+´
+| {z }
+Embodiment
++ µ ln
+"
+1 − e−
+γ(s)
+z,τ
+µ
+³
+t−D(s)
+τ ,t−v(s)
+τ
+´ #
+| {z }
+Va ri ety
+(36)
+At the heart of our analysis are two mechanisms by which the agents’ adoption decisions a ﬀect the
+level of embodied productivity, z(s)
+τ ,t . These are represented by the third and fourth terms in (36). First,
+as newer vintages with higher embodied productivit ies are adopted in the economy, the level of embodied
+productivity increases. The Embodiment term in (36) re ﬂ ects the productivity embodied in the best vintage
+adopted in the economy. Second, as the range of techn ology vintages available fo r production increases,
+12
+
+PDF PAGE 14
+workers are more likely to sample a high ideosyncratic productivity shock, which raises the average level of
+productivity embodied in capital. The Variety term in (36) re ﬂ ects this variety e ﬀect. This term is central
+to our estimation and identi ﬁ cation strategy because it governs the curvature in the embodied productivity
+level and in the observable measures of technology.
+To better understand the di ﬀerent natures of the embodiment and variety e ﬀects, it is worthwhile to
+consider Figure 1. It depicts the pro ﬁ le of vintage productivity levels z(τ )
+v available on the world technology
+frontier. Of these vintages, only v(s)
+τ through v(s)
+τ ,t have actually been adopted at time t.T h e e m b o d i m e n t
+loss is the percentage di ﬀerence between the productivity of the best vintage available in the world (i.e.
+v(s)
+τ ,t = t) and the productivity embodied in the best adopted vintage (i.e. v(s)
+τ ,t ). The e ﬀect on z(s)
+τ ,t of
+increasing the number of adopted vintages is represented by triangle ( a, b, c). The e ﬀect of increasing the
+number of varieties on the world technology frontier is triangle ( a, d, e). Hence, the productivity loss from
+the non-adopted varieties is given by 1 − [area (a, b, c) /area (a, d, e)] and is the graphical equivalent of the
+variety loss.12
+It is important to note that, for a given adoption lag, the contribution of the variety term to embodied
+productivity is larger at the initial stages of di ﬀusion. Initially, there are no vintages of a particular technology
+type available, so the number of varieties grows in ﬁ nitely fast at the moment of adoption of the ﬁ rst vintage
+of type τ . As time goes on, the newly adopted vintages make up a smaller and smaller part of the total
+set of available vintages. Therefore, the growth rate of the variety term declines over time. In the long
+run, the loss in the variety term from an adoption lag goes to zero, and the only e ﬀe c tt h a tt h el a gh a so n
+productivity is through the reduction in the embodied productivity of the last vintage adopted. The evolution
+of the importance of the variety e ﬀect is what determines the curvature of the productivity embodied in the
+technology type.
+The exogenous variables in (34) and (35), uc(s)
+τ ,t and q(s)
+τ ,t , evolve as follows: the logarithm of the user cost
+equals and can be approximated by
+uc(s)
+τ ,t =l n
+³
+rt + δ(s)
+τ + q(s)
+τ
+´
+≈ uc(s)
+τ + rt³
+r + δ(s)
+τ + q(s)
+τ
+´ (37)
+while the level of investment speci ﬁ c technological change evolves according to
+−q(s)
+τ ,t = −q(s)
+τ ,v(s)
+τ
++ q(s)
+τ
+³
+t − v(s)
+τ
+´
+(38)
+2.7 Reduced form equations
+One approach to estimating γ(s)
+τ and the determinants of D(s)
+τ ,t is to substitute (36), (37) and (38) into
+equations (34) and (35) and estimate D(s)
+τ ,t and γ(s)
+τ for all τ in sector s directly. This approach is overly
+12In Figure 1, γ(s)
+τ is the slope of the world technology frontier. What follows from the ﬁ gure is that, for a given adoption
+lag, an increase in γ(s)
+τ leads to a higher loss in the embodiment, as well as the variety, e ﬀects.
+13
+
+PDF PAGE 15
+complex, however, because D(s)
+τ ,t and γ(s)
+τ enter these equations non-linearly and because zs,t is a highly
+non-linear function of the parameters that we would like to estimate. 13
+In order to estimate γ(s)
+τ and the determinants of D(s)
+τ ,t we proceed as follows. We avoid the problem with
+D(s)
+τ ,t and γ(s)
+τ by linearizing (36) around the immediate adoption path in which D(s)
+τ ,t =0f o ra l l t.D o i n g s o
+yields
+z(s)
+τ ,t ≈ ec(s)
+τ ,z + γ(s)
+τ
+³
+t − v(s)
+τ
+´
+− µψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t ,w h e r eg(s)
+τ = γ(s)
+τ
+µ (39)
+where Ψ (t; g)i sa sd e ﬁ ned in (31) and ψ (t; g) is its logarithm. Here −µψ (t; g)r e ﬂ ects the immediate
+adoption path around which we log-linearize at every point in time and the adoption lag term re ﬂ ects the
+approximate deviation from that path.
+We deal with the complications introduced by zs,t in two di ﬀerent ways, depending on whether various
+technologies are close substitutes in a sector or not.
+For some technologies, we have no data on other technologies that are close substitutes. These technologies
+are interpreted as belonging to a sector with just one technology type. In that case z(s)
+τ ,t = zs,t, q(s)
+τ ,t = qs,t,
+and uc(s)
+τ ,t = ucs,t, so (34) simpli ﬁ es to
+³
+y(s)
+τ ,t − yt
+´
+= c(s)
+y + ρs
+³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t − (1 − α)( yt − lt)
+´
++ yt (40)
+As we show in Appendix A, the equation for capital, (35), simpli ﬁ es similarly in this case.
+For technologies for which we have data on close substitutes we di ﬀerence zs,t out of our reduced form
+equations. If we have two technology types, τ and τ 0, that we consider close substitutes and therefore
+belonging to the same sector, s, then (34) implies that
+³
+y(s)
+τ ,t − y(s)
+τ 0,t
+´
+= θs
+h³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+−
+³
+(1 − α) z(s)
+τ 0,t − αq(s)
+τ 0,t − αuc(s)
+τ 0,t
+´i
+(41)
+Similar equations can be derived for
+³
+k(s)
+τ ,t − k(s)
+τ 0,t
+´
+and
+³
+y(s)
+τ ,t − k(s)
+τ 0,t
+´
+.14
+The actual reduced form equations that we estimate are obtained by substituting the linear approxima-
+tions of the logarithm of the usercost (i.e. (37)) and of the logarithm of the technology types’ embodied
+productivity level (i.e. (39)) into (40) and (41). This yields
+³
+y(s)
+τ ,t − yt
+´
+= η(1)
+c,τ + η(1)
+T,τ t + η(1)
+r,τ rt (42)
+−η(1)
+ψ µ
+h
+ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− (yt − lt)
+i
+− Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+η(1)
+ψ,τ γ(s)
+τ D(s)
+τ ,t + u(1)
+τ ,t
+where η(1)
+ψ =( 1 − α) ρs. Again, similar equations can be derived for
+³
+y(s)
+τ ,t − y(s)
+τ 0,t
+´
+,
+³
+k(s)
+τ ,t − yt
+´
+,
+³
+k(s)
+τ ,t − k(s)
+τ 0,t
+´
+and
+³
+y(s)
+τ ,t − k(s)
+τ 0,t
+´
+.
+13Recall that this is the logarithm of a CES aggregate of Z(s)
+τ ,t for all technology types τ in sector s.
+14Note that, for technologies for which we do not have data on other technologies that are close substitutes, like televisions,
+we estimate the elasticity of sub stitution with aggregate demand, ρs. For technologies that are close substitutes, like sail and
+steam- and motorships, we estimate the elasticity of substitution between them, θs.
+14
+
+PDF PAGE 16
+We estimate equation (42) by pooling the observations for countries in our data set. Adoption lags can,
+in principle, vary by country, over time, and across te chnologies. To understand what factors determine
+adoption lags, we assume that D(s)
+τ ,t is the same function of exogenous variables for all the countries over
+time. Formally, we impose that
+γ(s)
+τ D(s)
+τ ,t = µ
+ν ln
+³
+1+ b(s)
+τ ,t
+´
+= −β0
+τ xτ ,t (43)
+where xτ ,t is a vector with determinants of the adoption lags. The coe ﬃcient vector βτ reﬂ ects the marginal
+embodiment gain in percentages caused by the associated determinant in xτ ,t.A p o s i t i v e c o eﬃcient in βτ
+means that an increase in the associated explanatory variable in xτ ,t reduces adoption lags and thus the
+embodiment loss.
+2.8 Estimation and identi ﬁcation
+The regression equation (42) includes a time trend and a country dummy. The trend captures investment
+speciﬁ c technological change. The country-speci ﬁ c ﬁ xed eﬀects, ηc,τ , captures a potential country ﬁ xed eﬀect
+in the productivity embodied in the technology type and di ﬀerences in units of measurement across countries
+in some of the dependent variables 15. The inclusion of these terms prevents us from identifying the adoption
+lags through the relative intensity of use of a tec hnology in a country or by the trends in the technology
+measure.
+The identi ﬁ cation of γ(s)
+τ and the determinants of D(s)
+τ ,t instead exploits the curvature of the adoption
+paths and the di ﬀerent timing of this curvature across countries. More precisely, the growth rate of embodied
+technological change is identi ﬁ ed by estimating the non-linear trend component Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+and its
+logarithm ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+in the reduced form equation (42). Intuitively, ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+reﬂ ects the
+evolution of the gains from variety in the world technology frontier; the faster embodied productivity growth,
+the higher the curvature implied by the gains from variety term. From the curvature of this function, we
+can identify g(s)
+τ = γ(s)
+τ /µ. For a given calibrated value of µ, this pins down our estimate of the growth rate
+of embodied technological change in the technology type τ , γ(s)
+τ .
+The e ﬀect of the variables in xτ ,t on the adoption lags is identi ﬁ ed by the cross-country variation in
+curvature and by the time series variation in curvature that is not predicted by the curvature of the world
+technology frontier. These marginal embodiment gain parameters are jointly identi ﬁ ed with the elasticity
+parameter ηψ . T h i si sn o tap r o b l e mf o rt h ei d e n t iﬁ cation of βτ , however, because ηψ can be estimated by
+the e ﬀect of ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+on our measures of adoption, while ηψβτ is identi ﬁ ed through the e ﬀect of
+Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+.
+This highlights the importance of modelling the ad option decision at the worker level. It is exactly
+this microfoundation that yields the logistic function Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+and its logarithm that identify the
+15We know, for example, that what is classi ﬁ ed as an industrial robot tends to di ﬀer across the countries in our sample.
+15
+
+PDF PAGE 17
+parameters of interest in our aggregate reduced form equations.
+Figure 2 illustrates our approximation and identi ﬁ cation approach graphically. It plots the immediate
+adoption path that we use as the time-varying approximation path for our adoption paths, as well as an
+adoption path that is subject to a constant adoption lag, D(s)
+τ . It emphasizes two main points. First, what
+matters for the adoption lags is how far the adoption path is from the long run linear trend. This distance is
+determined by the curvature of the path. Thus, it is exactly the curvature in the adoption path that we use
+to identify the adoption lags. Second, the adoption lags are quanti ﬁ ed using the log-linear approximation,
+which is also illustrated in the ﬁ gure. Because of the highly non-linea r nature of the adoption curve, this
+approximation works better when t − v(s)
+τ is large.
+3 Empirical results
+In this section, we present the data used in the empirical analysis and the estimates we obtain for γ(s)
+τ and
+the determinants of D(s)
+τ ,t for each technology type, τ . We discuss the estimates, then use them to explore
+the importance of the embodied mechanisms emphasized in our model for technology di ﬀusion and growth.
+We do that by: ( i) exploring the goodness of ﬁ t of the estimated adoption measures; ( ii) computing the
+actual growth in the productivity embodied in technology type τ ,z (s)
+τ ,t ;a n d( iii) reporting the cross-country
+dispersion in productivity embodied in each technology type.
+3.1 Data
+We use technology adoption data from Comin and Hobijn (2004) which covers 19 types of technologies, τ ,
+for 21 industrialized countries, j, over the period 1870 - 1998, t.W e h a v e c l a s s iﬁ ed these technologies into
+thirteen sectors, s. Table 1 lists the countries, sectors and technology types in our dataset. It also contains
+the year that we use as the invention date, vτ , for our estimation, as well as whether the measure is an
+output measure, Y, or a capital stock measure, K. The se t of technologies we cover varies from electricity,
+to textile spindles, to cars, to personal computers.
+The historical nature of our technology adoption me asures limits us to using only explanatory variables
+for which we have long historical time series for the countries in our sample.
+The main determinants that we allow for in the vector with explanatory variables, xτ ,t, can be classi ﬁ ed
+into four groups: ( i)h u m a nc a p i t a l ,(ii) openness and trade, ( iii) quality of institutions and ( iv )r e l a t i v e
+level of overall advancement. The variables that we use are listed in Table 2.
+The human capital variables are the average primary, secondary, and tertiary school enrollment rates
+of the last ten cohorts that are at least 18 years old in year t. For tertiary enrollment, we only have data
+from 1960 onwards and, thus, we only include tertiary en rollment as an explanatory variable for technologies
+mainly adopted after 1960.
+16
+
+PDF PAGE 18
+The idea that skills and human capital can in ﬂ uence technology adoption dates back to at least Nelson
+and Phelps (1966). Nelson and Phelps (1966) argue that human capital might matter for how far you are o ﬀ
+the frontier, as well as how quickly you converge to it. These two mechanisms are also present in our model
+if human capital reduces adoption lags. T hat is, highly educated countries su ﬀer a smaller embodiment loss
+from the adoption lags. In addition, a smaller adoption lag speeds up the elimination of the loss from having
+a smaller variety of vintages available for production and, therefore, leads to faster convergence.
+In addition to the theoretical motivation for including human capital measures in xτ ,t, there is ample
+evidence, both on the aggregate (Benh abib and Spiegel, 1994) and microeconomic levels (Doms, Dunne, and
+Troske, 1999 and Caselli and Coleman, 2001), that count ries and organizations with more higly educated
+workers are better able to adopt and absorb more advanced technologies.
+Our proxy for openness and trade is de ﬁ ned as imports plus exports as a percentage of GDP. There are
+two channels through which trade might a ﬀect adoption lags. First, as Holmes and Schmitz (2001) argue,
+the increased foreign competition re ﬂ ected in trade induces faster domest ic technology adoption. Second,
+trade causes knowledge spillovers. Coe and Helpman ( 1995) provide evidence that suggests that this is the
+case for R&D. Such spillovers would likely reduce adoption costs and thus reduce adoption lags as well.
+We approximate the quality of institutions by the Po lity score, taken from Marshall and Jaggers (2002).
+We renormalize this score such that 0 re ﬂ ects a totalitarian autocracy and 1 indicates full democracy. There
+is widespread evidence, including Hall and Jones (1999) and Acemoglu, Johnson, Robinson (2005), that the
+quality of institutions matters for development. Tha t institutions matter for development does not mean
+that they matter for technology adoption, however. If i nstitutional quality across the board increases the
+productivity of all capital goods in place, it will likely not a ﬀect the set of technologies used in production.
+What matters for adoption is that institutions either a ﬀect the barriers to adoption or a ﬀect the relative
+productivity levels of newer technologies.
+When interpreting our results for institutions, on e has to bear in mind that our analysis is limited to
+a sample of 21 of the world’s industrialized leaders. For these countries, there is a lot of variation in the
+quality of their institutions before WWII. After 1945, ho wever, the Polity variable exhibits little cross-
+country variation. We therefore do not include our institutional quality proxy for technologies that are
+mainly adopted after 1945.
+The last control that we include in xτ ,t is the level of GDP per capita relative to the US. This captures the
+idea that relatively advanced countries are more like ly to have the appropriate resources and endowments
+necessary for the adoption of the newest technol ogies. This is in the spirit of Basu and Weil’s (1998)
+appropriate technology hypothesis.
+Finally, our reduced form equation (42) includes a measure of the real interest rate to account for user
+cost e ﬀects on the demand for capital. We measure the se by the U.S. ex-post real interest rates. 16
+16It is constructed using the sources listed in Table 2.
+17
+
+PDF PAGE 19
+3.2 Parameter estimates and ﬁt
+The results that we present are obtained by the estimatio n of (42) using non-linear generalized least squares.
+We use generalized least squares to allow the variance of the residuals, uτ ,t, to vary by country. The
+estimation method we use can be interpreted as nonlin ear GMM with deterministically trending variables,
+as described in Andrews and McDermott (1995), and we us e their results to calculate standard errors.
+The parameters in our reduced form equations can be classi ﬁ ed into three categories. The ﬁ rst is the set
+of parameters that we calibrate. The second are the reduced form parameters that we estimate, but that do
+not provide us with information about adoption lags. The third are the parameters that we estimate and
+that allow us to quantify adoption lags.
+We calibrate two parameters, α and µ. We set α =0 .3, to match the 70 percent average post-war labor
+share in the U.S. non-farm business sector. As shown in the Appendix A, we set µ =3 /14 to match the
+average corporate pro ﬁ t rate of 10 percent observed in the US since 1945.
+The second set of parameters contains those redu ced form parameters that do not directly pertain to
+adoption lags. These are the country ﬁ xed e ﬀects, ηc,τ , the trend parameter ηT,τ , the user cost parameter
+ηr,τ , and the demand elasticity parameter ηψ,τ . Because we focus on adoption lags, we do not report these
+estimates.
+The estimated parameters of interest are the growth rate of embodied technological change, γ(s)
+τ ,a n dt h e
+marginal e ﬀect of our explanatory variables on the embodiment gain, βτ . We present our results in three
+tables, each covering a subset of technologies. Table 3 c overs transportation related technologies, Table 4
+covers communication technologies, and Table 5 covers manufacturing technologies and electricity.
+For example, consider the ﬁ rst column (I) of Table 3. The results in this column are for passenger aviation.
+Our sample for this technology starts in 1920, ends in 1993 and covers 21 countries. The approximation path
+is based on a 1919 invention date. R2 and “R2 detrended” are measures of the goodness of ﬁ t. The estimated
+growth rate of embodied technological change is 1 .17 percent, which is the implied rate at which the quality
+embodied in new passenger planes increases per year. The marginal e ﬀect of secondary enrollment is that a
+1 percent increase in secondary enrollment reduces ad option lags such that the quality of the best adopted
+vintage increases by 0.45%. Similarly, a 1 percent incre ase in relative GDP increases the quality of the best
+adopted vintage by 0.80 percent.
+We start by considering the estimated rates of embodied technological change. The ﬁ rst observation is
+that, for 14 of our 19 technology types, we obtain estimates of the rate of embodied productivity that are
+signiﬁ cantly diﬀerent from zero. The three highest rates of embodied technological change are estimated in
+personal computers (4.89 percent), trucks (2.86) and robots (2.13). The technologies for which we obtain
+an insigni ﬁ cant estimate of γ(s)
+τ are cars, radios, televisions, and ring and mule spindles. Taken literally,
+these estimates imply that all technological pr ogress for these technologies is investment-speci ﬁ ca n dn o t
+embodied.
+18
+
+PDF PAGE 20
+There are, however, three other likely reasons why these estimates are not signiﬁ cant. First, if a technology
+diﬀuses very quickly, like televisions, for example, th ere are too few years for which the curvature through
+which we identify the rate of embodied technological change drives the technology adoption path. Second,
+if there are very large adoption lags, the approximatio n we use might not be appropriate, and the estimated
+rate of embodied technological change is likely to be biased downward to ﬁ t the average adoption path across
+countries. Finally, if a technology is relatively old, like the spindle types for the textiles technologies, then
+the curvature and thus the rate of embodied technological change is hardly detectable by the time the sample
+starts.
+The growth rates of embodied technological change determine the average adoption approximation path,
+but do not ﬁ t any cross-country variation in adoption patterns. Cross-country variation is ﬁ tted by either the
+country ﬁ xed e ﬀects or by the adoption lag covariates included in the vector xτ ,t.T h e r e a r e t h r e e p o s i t i v e
+observations we make based on our results obtained using the covariates.
+First, as one would expect, we tend to ﬁ nd the highest embodiment gains from education, trade, institu-
+tions, and relative advancement for technologies that also have the highest rates of embodied technological
+change. That is, our estimates are consistent with the implication of our theory that a reduction of adoption
+lags yields higher productivity gains for technologies where the quality of new vintages grows faster. In our
+s a m p l e ,t h i si sp a r t i c u l a r l yc l e a rf o ra v iation, personal computers, and robots.
+Second, we ﬁ nd that the most signi ﬁ cant e ﬀects, both economically and statistically, are for education.
+Educational attainment seems to signiﬁ cantly reduce adoption lags for technologies that were mainly adopted
+in the post war period, like aviation, pers onal computers and robots. Further, the e ﬀect of education on
+the adoption of these technologies seems to be mainly through secondary and tertiary education. This
+evidence is consistent with the view o f skill-biased technological change b ecoming increasingly important in
+recent decades. We also ﬁ nd a large e ﬀect of secondary education on the adoption of electricity. For older
+technologies, like trucks and telephones, we ﬁ nd that primary education signi ﬁ cantly reduces adoption lags;
+however, these e ﬀects are not economically signi ﬁ cant.
+Third, openness seems to matter mainly for transportation technologies. This suggests that what drives
+the e ﬀect of openness on adoption is not spillovers but comp etitiveness concerns that might reduce barriers
+to adoption, as argued by Holmes and Schmitz (2001). Openness also has a signi ﬁ cant e ﬀect on electricity
+adoption lags. This, however, seems to be driven by the fact that larger, less open economies, like the United
+States, United Kingdom and Germany, were more rapid adopters of electricity.
+Finally, there are several technologies for which our covariates are neither economically nor statistically
+signiﬁ cant. This is true for passenger transportation, telecommunication, and as well as steel and textiles.
+This insigni ﬁ cance may result from three very di ﬀerent reasons. First, if we believe in the estimate, this
+implies that for such technologies educational attainment, trade, institutions, and relative advancement do
+not matter much for adoption lags. That is, in countries with better educated workers, people might still
+19
+
+PDF PAGE 21
+use more phones but they simply do not seem to use a di ﬀerent distribution of phone vintages. Second, we
+use historical data to construct educational attainment and openness measures for the pre-war period. The
+earlier data for the explanatory variables in our sample are likely to be more imprecise, biasing the estimated
+coeﬃcients to zero. Third, for textiles and steel, we only have very short samples that cover periods much
+more recent than the invention date. As a consequence, our sample misses the curvature in the measures of
+these technologies, and in these cases we would exp ect our empirical strategy to be less appropriate.
+After exploring the determinants of the adoption l ags, it is worthwhile to consider how well our theory
+of the evolution of technology ﬁ ts the data.
+Figures 3 through 7 depict the actual and ﬁ tted adoption paths for various technologies for the US,
+Japan, France, the UK and Germany. The technologies plotted are personal computers, electricity, telecom-
+munications, cargo aviation and merchant shipping. In these plots, the adoption path for each country is
+represented by a line wih a di ﬀerent marker. Actual data is represented by solid lines, while ﬁ tted data is
+represented by dashed lines.
+The ﬁ rst observation from these plots is that the model seems to ﬁ t the curvature of the actual adoption
+paths well. For all the technologies, the markers for ﬁ tted and actual data are closely aligned.
+There are a few cases where the model ﬁ t seems to be less satisfactory. Fo r computers, for example, the
+model does not seem to capture the cross-country variation in the curvature of the adoption path. In the US
+and Japan, the model does not generate su ﬃcient curvature to match the very fast di ﬀusion of computers.
+A larger growth rate of embodied productivity would have generated this extra curvature but would fail to
+capture the lower curvature displayed by the paths of computers in Germany and France. That could, in
+principle, be matched if the newest vintages adopted in France and Germany at any moment of time were
+closer to the world technology frontier. But the struc ture we have imposed on the relationship between the
+adoption lags and our vector of covariates restricts the cross-country variation that the model can generate
+in the adoption lags.
+The R2 is a more systematic way of reporting the goodness of ﬁ t of our model. The R2 lines in Tables
+3 ,4a n d5l i s tt h e R2 for these curves. These measures are all very high, and have a median of 0.989. This
+very high R2, however, is driven in large part by the trends and country ﬁ xed e ﬀects that the econometric
+model includes. In this sense, they are arti ﬁ cially inﬂ ated, and it is di ﬃcult to conclude that the mechanisms
+emphasized by our model do a good job at explaining the di ﬀusion paths on the basis of these R2s.
+A more informative measure of the model’s ability to ﬁ t the evolution of the adoption measures involves
+computing the fraction of the sum of squares that remains after the ﬁ xed e ﬀect, trend and interest rate
+eﬀects are ﬁ ltered out that is explained by the model. This fraction is listed in Tables 3 through 5 as
+“R2 detrended.” The average detrended R2 across technologies is 0.63, with a median of 0.64. For those
+technologies with fewer observations, like textiles, steel and robots, we obtain a slightly higher detrended R2
+and those technologies with a bad ﬁ t of the curvature, like radios and TV’s, have a detrended R2 lower than
+20
+
+PDF PAGE 22
+0.5. These goodness of ﬁ t measures suggest that our structural model explains a large part of the non-linear
+features observed in the adoption patterns in the data , and therefore it is quite informative about both the
+average diﬀusion curve for a representative technology type and the cross-country variation in the adoption
+paths.
+3 . 3 G r o w t hi ne m b o d i e dp r o d u c t i v i t y
+Part of the interest in understanding the technology ad option processes resides in the belief that technology
+adoption generates an important part of productivi ty growth. We are now in a position to explore how much
+the embodiment and variety mechanisms emphasized by our model contribute to productivity growth and
+how they determine observed di ﬀerences in di ﬀusion across technologies.
+We use our parameter estimates to compute the time se ries of productivity embodied in each technology
+type. More speci ﬁ cally, we compute the time-varying part of the log-level of productivity embodied in a
+technology type, ˆz(s)
+τ ,t , as
+ˆz(s)
+τ ,t =
+Embodiment Eﬀect
+z }| {
+γ(s)
+τ
+³
+t − D(s)
+τ ,t − v(s)
+τ
+´
+−
+Vari e ty Eﬀect
+z }| {
+µψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t (44)
+Note that the ﬁ rst term in this expression corresponds to the embodiment e ﬀect while the last two correspond
+to the variety e ﬀects’ inﬂ uence on the approximation path as well as the linear approximation of the variety
+eﬀect of the adoption lags from (39). For each technology type, we then compute the average annual
+increment in ˆz(s)
+τ ,t .L e t ∆X denote the average annual increment of X. The average annual growth in
+embodied productivity equals
+∆ˆz(s)
+τ ,t =
+Growth from Embodiment
+z }| {
+γ(s)
+τ − γ(s)
+τ ∆D(s)
+τ ,t −
+Growth from Variety
+z }| {
+µ∆[ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+] − ∆[Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t ] (45)
+The ﬁ rst term in this equation captures the gain in embodied productivity at the world technology
+frontier. The second term re ﬂ ects the embodiment gain from catching up with the frontier. These two ﬁ rst
+terms together correspond to the growth in embodied productivity from the embodiment e ﬀect. The third
+term in (45) captures the growth in embodied productivity from the gains from an increase in variety at the
+world technology frontier. The last term measures the additional gains from variety when the country is below
+the frontier. The sum of the third and fourth terms corresponds to the growth in embodied productivity
+associated with the increase in the numb er of vintages available for production.
+For each technology type, we compute the growth rate of embodied productivity over the interval de-
+scribed in the second column in Table 6. These intervals are selected based on the invention date of the
+technology, the period over which the technology is re levant for production and the number of countries for
+which data is available. For example, the interval for telephones and telegrams is 1913-90, while computers’
+21
+
+PDF PAGE 23
+interval is 1980-93. The third column of Table 6 reports the average annual growth rate in the productivity
+embodied in each technology type over the interval. Columns 4 and 5 decompose this growth rate between
+growth from the embodiment e ﬀect and growth from the variety e ﬀect.
+The most interesting observation from Table 6 is tha t, for most technologies, the growth rate of embodied
+productivity is substantial. The average annual growth rate across technologies is 7.3 percent, and the median
+is 3.4 percent. For all the technologies in our sample except sail ships and mule spindles the average annual
+growth rate of productivity embodied in the technology has been over one percent.
+The low growth rate of embodied productivity in sail ships and mule spindles results from low growth
+in both the embodiment and variety e ﬀects. The low growth of the embodiment e ﬀect is due to the low
+estimate of γ(s)
+τ for these technologies. The small gains from the increase in varieties in these technologies
+stem from the fact that these technologies were invented long before the beginning of the period considered
+here. Thus there were already many available varieties , so the gains from increasing their number were very
+small.
+The average growth rate of embodied productivity over the relevant period is large for aviation, computers,
+robots, TV’s, electricity, trucks and open hearth steel furnaces. Interestingly, diﬀerent forces drive the growth
+in embodied productivity for di ﬀerent technologies. In aviation, for example, the growth rate of embodied
+productivity is driven mostly by the embodiment e ﬀect. The increment in the embodiment component of
+embodied productivity is driven, in turn, by two factors. First, the high estimate of γ(s)
+τ for both passenger
+and cargo aviation implies that new vintages embody substantially more productivity than older vintages.
+Second, the increase in human capital and in the degree of openness has reduced the average adoption lag
+in the aviation technologies. This catch up with the world technology frontier in aviation has led to a higher
+growth rate in the embodiment component of z(s)
+τ ,t .
+The case of personal computers is similar to aviation. New vintages of computers embody much more
+productivity that older vintages, which explains a signi ﬁ cant fraction of the growth in the productivity of
+computers. As with aviation technologies, the average adoption lag in computers has decreased over the
+period covered by Table 6. In this case, the variable th at seems to be responsible for this catch up with the
+world technology frontier is the increase in tertiary enrollment. However, a very signi ﬁ cant fraction of the
+growth in the productivity embodied in computers also comes from the growth in the variety component.
+This e ﬀe c ti si m p o r t a n td e s p i t et h el a r g ee s t i m a t eo fγ(s)
+τ for computers because the interval we consider is
+relatively small and starts shortly after the invention of the technology.
+Robots are a case in which most of the growth in embodied productivity comes from the growth in
+the variety component. Growth in this component is more important for robots than for computers for
+two reasons. First, the lower estimate of γ(s)
+τ for robots than for computers implies that the gains from
+increasing the number of available varieties die out more slowly. As a result, the average growth in the
+embodied productivity of robots from the increase in the number of robot varieties will be larger than for
+22
+
+PDF PAGE 24
+computers. In addition, the growth in productivity from the increase in the number of robot varieties is
+larger than for computers because there is a larger average adoption lag in the adoption of robots than
+in the adoption of computers. That is, the average country is further from the world technology frontier
+in robots than in computers, and adding more vintages of robots to production signi ﬁ cantly increases the
+average ideosyncratic productivity sampled by the workers. This dissection of the sources of the embodied
+productivity growth of robots is also an accurate description of the determinants of the growth in embodied
+productivity in TV’s, radios and electricity.
+The determinants of the growth in productivity embodied in the remaining technologies in our sample
+a r ep r e s e n t e di nT a b l e6 . F o rt h es a k eo fb r e v i t y ,w ed on o td e s c r i b et h e mi nd e t a i lh e r e . W h a ti sw o r t h w h i l e
+noting is that, on average, the variety e ﬀect is more important than the embodiment e ﬀect as a source of
+growth in embodied productivity over the periods and technologies studied here. In terms of the average
+contribution to embodied productivity across technologies, the split is about 1/4 vs. 3/4. In terms of the
+median contribution across technologies, the split between embodiment and variety is about 40 percent vs.
+60 percent. This large contribution of the variety e ﬀect is surprisingly large given the length of the sample
+periods considered for most of the technologies in our analysis.
+3.4 Cross-country disparities in adoption
+The ﬁ nal question that we explore in this paper is: ’How important are the two endogenous embodied
+productivity mechanisms in generating cross-country variation in the level of embodied productivity?’
+The sole source of cross-country variation in our mode l is the covariates that determine the adoption lags,
+D(s)
+τ ,t . Therefore, the variation in the productivity embodied in technology τ is determined by di ﬀerences
+across countries in
+(1 + Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+)β0
+τ xτ ,t (46)
+The above equation measures the loss in embodied pro ductivity due to the adoption lags, both through the
+embodiment and variety e ﬀects.
+Columns 3 and 6 of Table 7 report the standard deviation across countries of the log of embodied
+productivity in each technology in the initial (column 2) and ﬁ nal year (column 5) of the intervals considered
+in the section 3.3. Columns 4 and 7 report the ratio of the cross-country variation in embodied productivity
+for each technology relative to the cross-country va riation in the log of GDP per capita for the same year
+and the same countries.
+Two main observations emerge from Table 7. The ﬁ rst is that the cross-country dispersion in embodied
+productivity relative to the dispersion in income per capita is very large for aviation (both cargo and pas-
+sengers), radios, TV’s, PC’s, robots and electricity and small for the rest of the technologies in our sample.
+23
+
+PDF PAGE 25
+These are the technologies with higher estimates of γ(s)
+τ .17
+The second observation is that, over time, the cross- country variation in embodied productivity has
+decreased. Two forces produce this decline. First, the function Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+declines over time since the
+variety eﬀect declines with the number of adopted vintages. Second, there has been convergence across the
+countries in our sample in the determinants of the adoption lags, D(s)
+τ ,t .
+The interest of TV’s and radios also resides in that they illustrate the ambiguity of the cross-country
+dispersion in embodied productivity with respect to γ(s)
+τ . γ(s)
+τ has two eﬀects on (46). A higher γ(s)
+τ increases
+the embodiment e ﬀect, but decreases the gains from variety, and thus the variety e ﬀect. This ambiguity
+is re ﬂ ected by the fact that the technologies for which the model predicts a large cross-country variation
+in embodied productivity include some of the technologies with highest (computers and robots) and lowest
+(TV’s and radios) productivity embodied in new vintages.
+4C o n c l u s i o n
+This paper has presented a vintage capital model that incorporates economic mechanisms that are key for
+the diﬀusion paths of technologies. The shapes of these p aths are in large part determined by two important
+components. The ﬁ rst, the embodiment e ﬀect, is the rate of embodied technological change, which re ﬂ ects
+how much better new technology vintages are than older ones. The second, the variety e ﬀect, is the gains
+from varieties induced by the introduction of new vintages.
+The predictions of the model for the curvature of the di ﬀusion path allows us to estimate, for each
+technology, the rate of productivity embodied in new vintages and the determinants of adoption lags. We
+have used these estimates to explore the determin ants of the variation of the speed of technology di ﬀusion
+both across technologies and across countries.
+Several conclusions are worth noting. Fir st, the model does a satisfactory job at ﬁ tting the di ﬀusion
+curves. Second, the two adoption margins matter di ﬀerently for diﬀerent technologies. For some technologies,
+such as PC’s and aviation, the growth rate of productivi ty embodied in new vintages is large and statistically
+signiﬁ cant. For others, such as TV’s and radios, the fast growth in embodied productivity is mostly driven
+by the increase in the available number of varieties. Fin ally, for others, such as electricity and robots, the
+speed of di ﬀusion has been fast both because of the rapid productivity growth embodied in new vintages
+and because of the increase in the number of varieties. This heterogeneity in the results emphasizes, in our
+view, the importance of multi-technology studies.
+In terms of the adoption lags, we ﬁ nd that technologies such as PC’s, robots and electricity are comple-
+mentary to human capital in the sense that human capital reduces the adoption lags for these technologies.
+Openness to trade tends to reduce the adoption lags of tr ansportation technologies. These factors generate
+17For these technologies, the cross-country variation in the growth rates of embodied productivity is also large.
+24
+
+PDF PAGE 26
+a substantial cross-country variation in the TFP embodied in technology. Other factors, such as the degree
+of democracy, might still a ﬀect the intensity with which technologies are used, but do not seem to be very
+important in explaining which technology vintages are being used.
+The line of research developed in this paper leaves several doors open for future research. First, it would
+be interesting to compare the panel of embodied productivity estimates generated from our model with
+actual data on TFP at the sector level. 18 A second line of research consists of bringing the intensity of use
+of technologies back into the picture and try to use var iation in this margin to test the relevance of various
+sources of barriers to technology adoption. 19 Finally, it will be interesting to extend this analysis to other
+technologies and countries. It may well be the case tha t the factors that impinge on technology adoption in
+advanced economies are di ﬀerent from those that slow down adoption in poor countries.
+18One potential di ﬃculty of pursuing this route at this point is the quality of sectoral TFP data.
+19One exercise along this line is Comin and Hob ijn(2005), who use cross-country variation in institutions and cross-technology
+variation in the presence of close substitute technologies to show that lobbies constitute an important barrier to technology
+diﬀusion.
+25
+
+PDF PAGE 27
+References
+[1] Acemoglu, Daron, Simon Johnson and James A. Robinson (2005), “Institutions as the Fundamental
+Cause of Long-Run Growth” , Philippe Aghion and Stephen Durlauf, eds., Handbook of Economic
+Growth, North Holland
+[2] Anderson, Simon P., Andre de Palma, and Jacques-Francois Thisse (1992), Discrete Choice Theory of
+Product Diﬀerentiation, Cambridge, MA: MIT Press.
+[3] Andrews, Donald W.K., and C. John McDermott ( 1995), “Nonlinear Econometric Models with Deter-
+ministically Trending Variables”, Review of Economic Studies , 62, 343-360.
+[4] Barro, Robert J., and Jong-Wha Lee (1994) “Data Set for a Panel of 138 Countries”,
+http://www.nber.org/pub/barro.lee/readme.txt
+[5] Basu, Susanto and David N. Weil (1998), “Appropriate Technology and Growth”, Quarterly Journal of
+Economics, 113, 1025-1054.
+[6] Benhabib, Jess and Mark M. Spiegel (1994), “The Role of Human Capital in Economic Development:
+Evidence from Aggregate Cross-Country Data”, Journal of Monetary Economics , 34, 143-173.
+[7] Caselli, Francesco, and W. John Coleman (2001), ”Cross-Country Technology Di ﬀu s i o n : T h eC a s eo f
+Computers”, American Economic Review - AEA Papers and Proceedings , 91, 328-335.
+[8] Chari, V.V., and Hugo Hopenhayn (1991), “ Vintage Human Capital, Growth, and the Di ﬀusion of New
+Technology”, Journal of Political Economy , 99, 1142-1165.
+[9] Coe, David T., and Elhanan Helpman (1995), “International R&D Spillovers”, European Economic
+Review, 39, 859-887.
+[10] Comin, Diego, and Bart Hobijn (2004), “Cross-Co untry Technology Adoption: Making the Theories
+Face the Facts”, Journal of Monetary Economics , Volume 51, 38-83.
+[11] Comin, Diego, and Bart Hobijn (2005), “Lobbies and Technology Di ﬀusion”, NBER Working Paper
+11022.
+[12] Comin, Diego, Bart Hobijn, and Emilie Rovito (2006), “Five Facts You Need to Know About Technology
+Diﬀusion”, NBER working paper # 11928.
+[13] Doms, Mark, Timothy Dunne, and Kenneth R. Tr oske (1997), “Workers, Wages, and Technology”,
+Quarterly Journal of Economics, 112, 253-290
+26
+
+PDF PAGE 28
+[14] Feenstra, Robert C. (1995), “Exact Hedonic Price Indexes”, Review of Economics and Statistics , 77,
+643-653.
+[15] Fisher, Franklin (1965), “Embodied Technologica l Change and the Existence of an Aggregate Capital
+Stock”, Review of Economic Studies ,.32, 263-288.
+[16] Gort, Michael, and Steven Klepper (1982), ”Time Paths in the Di ﬀusion of Product Innovations”,
+Economic Journal, 92, 630-653.
+[17] Greenwood, Jeremy, Zvi Hercowitz and Per Kruse ll (1997), “Long-Run Implications of Investment-
+Speciﬁ c Technological Change”, American Economic Review, 87, 342-362.
+[18] Griliches, Zvi (1957), ”Hybrid Corn: An Exploration in the Economics of Technological Change”,
+Econometrica, 25, 501-522.
+[19] Hall, Robert E., and Charles I. Jones (1999), “Why Do Some Countries Produce So Much More Output
+p e rW o r k e rt h a nO t h e r s ? ” ,Quarterly Journal of Economics , 114, pp. 83-116.
+[20] Holmes, Thomas J. and James A. Schmitz Jr. ( 2001), “A Gain From Trade: From Unproductive to
+Productive Entrepeneurship”, Journal of Monetary Economics , 47, 417-446.
+[21] Homer, Sidney , and Richard A. Sylla (2005), A History of Interest Rates (4th Edition) ,N e wY o r k :
+Wiley
+[22] Jerzmanowski, Michael (2004), “TFP di ﬀerence: Appropriate Technology vs. E ﬃciency”, mimeo, Clem-
+son University.
+[23] Johansen, Leif (1959), “Substitu tion versus Fixed Production Coe ﬃcients in the Theory of Economic
+Growth: A Synthesis” Econometrica, 27, 157-176.
+[24] Jorgenson, Dale (1963), “Capital Theory and Investment Behavior”, American Economic Review , 53,
+366-378.
+[25] Klenow, Peter J. and Andr´es Rodr ´ıguez-Clare (1997), “The Neoclassical Revival in Growth Economics:
+Has It Gone Too Far?”, NBER Macroeconomics Annual 1997 , B. Bernanke and J. Rotemberg ed.,
+Cambridge, MA: MIT Press, 73-102.
+[26] Maddison, Angus (1995), Monitoring the World Economy , OECD Development Centre
+[27] Mans ﬁ eld, Edwin (1961), “Technical Change and the Rate of Imitation”, Econometrica, 29, 741-766.
+[28] Manuelli, Rodolfo, and Ananth Seshadri (2004), “Frictionless Technology Di ﬀusion: The Case of Trac-
+tors”, mimeo University of Wisconsin.
+27
+
+PDF PAGE 29
+[29] Marshall, Monty G., and Keith Jaggers (2002), Polity IV Dataset , Center for International Development
+and Con ﬂ ict Management, University of Maryland.
+[30] Mitchell, Brian R. (1998), International Historical Statistics: The Americas (4th Edition) ,L o n d o n :
+Palgrave Macmillan.
+[31] Nelson, Richard R., Edmund S. Phelps (1966), “Investment in Humans, Technological Di ﬀusion, and
+Economic Growth”, American Economic Review, 56, 69-75.
+[32] Parente, Stephen L. and Edward C. Prescott (1994), “Barriers to Technology: Adoption and Develop-
+ment”, Journal of Political Economy , 102, 298-321.
+[33] Romer, Paul M. (1990), “Endogenous Technological Change”, Journal of Political Economy , 98, S71-
+S102
+[34] Saxonhouse, Gary and Gavin Wright (2000), ”Technological Evolution in Cotton Spinning, 1878-1933”,
+mimeo.
+[35] Skinner, Jonathan, and Douglas Staiger (2005) , “Technology Adoption From Hybrid Corn to Beta
+Blockers” NBER Working Paper 11251, National Bureau of Economic Research.
+[36] Solow, Robert (1960), “Investment and Technic al Progress”, in Arrow, Karlin and Suppes (eds.), Math-
+ematical Methods in the Social Sciences , Stanford University Press.
+28
+
+PDF PAGE 30
+A Mathematical details
+Derivation of equation (10)
+For the vintage production function, we obtain
+Y (τ )
+v,t = L(s)
+τ ,t
+Z ∞
+−∞
+π
+³
+v, ε(v)
+l,t
+´
+exp
+³
+y(τ )
+v,t + ε(v)
+l,t
+´
+dε(v)
+l,t (47)
+= L(s)
+τ ,t exp
+³
+y(τ )
+v,t
+´ Z ∞
+−∞
+π
+³
+v, ε(v)
+l,t
+´
+exp
+³
+ε(v)
+l,t
+´
+dε(v)
+l,t
+where
+Z ∞
+−∞
+π
+³
+v, ε(v)
+l,t
+´
+exp
+³
+ε(v)
+l,t
+´
+dε(v)
+l,t (48)
+=
+Z ∞
+−∞
+exp
+³
+ε(v)
+l,t
+´ 1
+µ exp
+⎛
+⎝−
+ε(v)
+l,t
+µ − exp
+⎛
+⎝−
+ε(v)
+l,t
+µ
+⎞
+⎠ 1
+S(τ )
+v,t
+⎞
+⎠ dε(v)
+l,t
+=
+³
+S(τ )
+v,t
+´1−µ
+e−γµ
+Z ∞
+0
+xµe−xdx
+=
+³
+S(τ )
+v,t
+´1−µ
+C,w h e r eC = e−γµΓ (1 − µ)
+where Γ (1 − µ) is the gamma function.
+Derivation of equation (11)
+For the technology type production function, we obtain
+Y (s)
+τ ,t =
+Z
+v∈V (τ )
+t
+Y (τ )
+v,t dv = CL(s)
+τ ,t
+Z
+v∈V (τ )
+t
+exp
+³
+y(τ )
+v,t
+´³
+S(τ )
+v,t
+´1−µ
+dv (49)
+Substituting in the solution for the shares, S(τ )
+v,t ,w eo b t a i n
+Y (s)
+τ ,t =
+⎡
+⎢⎢⎣
+1
+R
+v0∈V (τ )
+t
+³
+Y (τ )
+v,t
+´ 1
+µ
+dv0
+⎤
+⎥⎥⎦
+1−µ
+³
+CL(s)
+τ ,t
+´ Z
+v∈V (τ )
+t
+³
+Y
+(τ )
+v,t
+´ 1
+µ
+dv (50)
+=
+³
+CL(s)
+τ ,t
+´ "Z
+v∈V (τ )
+t
+³
+Y
+(τ )
+v,t
+´ 1
+µ
+dv
+#µ
+Derivation of equation (18):
+We derive the capital demand function by combining the result that rental expenses exhaust a fraction α of revenue
+generated with a particular capital vintage, such that
+R(τ )
+v,t K(τ )
+v,t = αP (s)
+τ ,t Y (τ )
+v,t (51)
+with (11).By substituting (5) in (11), we obtain
+Y (s)
+τ ,t = α
+α
+1−α
+³
+CL(s)
+τ ,t
+´³
+P (s)
+τ ,t
+´ α
+1−α
+"Z
+v∈V (τ )
+t
+µ
+Z(τ )
+v
+.³
+R(τ )
+v,t
+´ α
+1−α
+¶ 1
+µ
+dv
+#µ
+(52)
+which yields that
+K(τ )
+v,t = 1
+R(τ )
+v,t
+µ
+Z(τ )
+v
+.³
+R(τ )
+v,t
+´ α
+1−α
+¶ 1
+µ
+"
+R
+v0∈V (τ )
+t
+µ
+Z(τ )
+v0
+.³
+R(τ )
+v0,t
+´ α
+1−α
+¶ 1
+µ
+#1−µ CL(s)
+τ ,tα
+1
+1−α
+³
+P (s)
+τ ,t
+´ 1
+1−α
+The Lagrangian associated with this problem is
+L(τ )
+v,t =
+Z ∞
+t
+e− R s
+t rs0 ds0
+H(τ )
+v,s ds (53)
+29
+
+PDF PAGE 31
+Where the current value Hamiltonian, H(τ )
+v,t ,i sg i v e nb y
+H(τ )
+v,t =
+³
+R(τ )
+v,t K(τ )
+v,t − Q(τ )
+v,t I(τ )
+v,t
+´
+(54)
++µ(τ )
+v,d,t
+⎡
+⎢⎢⎢⎢⎢⎣
+R(τ )
+v,t K(τ )
+v,t −
+µ
+Z(τ )
+v
+.³
+R(τ )
+v,t
+´ α
+1−α
+¶ 1
+µ
+"
+R
+v0∈V (τ )
+t
+µ
+Z(τ )
+v0
+.³
+R(τ )
+v0,t
+´ α
+1−α
+¶ 1
+µ
+#1−µ CL(s)
+τ ,tα
+1
+1−α
+³
+P (s)
+τ ,t
+´ 1
+1−α
+⎤
+⎥⎥⎥⎥⎥⎦
++µ(τ )
+v,K,t
+h
+I(τ )
+v,t − δ(s)
+τ K(τ )
+v,t
+i
+The ﬁ rst order necessary conditions fo r the solution to this problem are
+w.r.t. R(τ )
+v,t :
+³
+1+ µ(τ )
+v,d,t
+´
+K(τ )
+v,t + µ(τ )
+v,d,t
+1
+µ
+α
+1 − α K(τ )
+v,t =0 ( 5 5 )
+w.r.t. I(τ )
+v,t : µ(τ )
+v,K,t − Q(τ )
+v,t =0 ( 5 6 )
+w.r.t. K(τ )
+v,t :
+³
+1+ µ(τ )
+v,d,t
+´
+R(τ )
+v,t − δ(s)
+τ µ(τ )
+v,K,t = rtµ(τ )
+v,K,t − ˙µ(τ )
+v,K,t (57)
+This yields
+µ(τ )
+v,d,t = − 1
+1+ 1
+µ
+α
+1−α
+(58)
+Q(τ )
+v,t = µ(τ )
+v,K,t (59)
+R(τ )
+v,t =
+⎛
+⎝ 1
+1+ µ(τ )
+v,d,t
+⎞
+⎠ Q(τ )
+v,t
+⎛
+⎝rt + δ(s)
+τ −
+˙Q(τ )
+v,t
+Q(τ )
+v,t
+⎞
+⎠ (60)
+Because
+1+ µ(τ )
+v,d,t =
+1
+µ
+α
+1−α
+1+ 1
+µ
+α
+1−α
+= η
+1+ η ,w h e r eη = 1
+µ
+α
+1 − α (61)
+W e obtain (18) when we substitute that Q(τ )
+v,t = Q(s)
+τ ,t.
+Derivation of equation (19):
+When we solve for the present discounted value of the monopolist pro ﬁ ts for the provider of technology vintage v of technology
+type τ ,w eo b t a i n
+M(τ )
+v,t = 1
+η
+Z ∞
+t
+e−
+R s
+t rs0 ds0
+K(τ )
+v,s Q(s)
+τ ,sUC (s)
+τ ,t ds (62)
+where K(τ )
+v,t corresponds to the capital demand of technology vintage v at time t evaluated at the pro ﬁ t maximizing rental price
+point. That is,
+K(τ )
+v,s = η
+1+ η
+³
+Z(τ )
+v
+´ 1
+µ
+∙R
+v0∈V (τ )
+t
+³
+Z(τ )
+v0
+´ 1
+µ
+¸1−µ CL(s)
+τ ,tα
+1
+1−α
+³
+P (s)
+τ ,t
+´ 1
+1−α 1
+Q(s)
+τ ,tUC (s)
+τ ,t
+(63)
+such that we can write the market value as
+M(τ )
+v,t =
+³
+Z(τ )
+v
+´ 1
+µ fM(s)
+τ ,t (64)
+where
+fM(s)
+τ ,t = 1
+1+ η
+Z ∞
+t
+e−
+R s
+t rs0 ds0 CL(s)
+τ ,sα
+1
+1−α
+³
+P (s)
+τ ,s
+´ 1
+1−α
+∙R
+v0∈V (τ )
+s
+³
+Z(τ )
+v0
+´ 1
+µ
+¸1−µ ds (65)
+Derivation of equation (23):
+T o t a lr e v e n u ep e rw o r k e rf o rt e c h n o l o g yt y p eτ equals
+P (s)
+τ ,t Y (s)
+τ ,t
+L(s)
+τ ,t
+=
+µ αη
+1+ η
+¶ α
+1−α ³
+P (s)
+τ ,t
+´ 1
+1−α
+⎛
+⎜⎝
+³
+Z(s)
+τ ,t
+´1−α
+³
+Q(s)
+τ ,tUC (s)
+τ ,t
+´α
+⎞
+⎟⎠
+1
+1−α
+(66)
+30
+
+PDF PAGE 32
+This implies that the free entry condition reads
+Wt =( 1 − α)
+µ αη
+1+ η
+¶ α
+1−α ³
+P (s)
+τ ,t
+´ 1
+1−α
+⎛
+⎜⎝
+³
+Z(s)
+τ ,t
+´1−α
+³
+Q(s)
+τ ,tUC (s)
+τ ,t
+´α
+⎞
+⎟⎠
+1
+1−α
+(67)
+Solving this we obtain that the price P (s)
+τ ,t equals
+P (s)
+τ ,t =
+µ 1
+(1 − α)
+¶1−α µ 1+ η
+αη
+¶α
+(Wt)1−α
+³
+Q(s)
+τ ,tUC (s)
+τ ,t
+´α
+⎡
+⎢⎣ 1
+³
+Z(s)
+τ ,t
+´1−α
+⎤
+⎥⎦ (68)
+which is equivalent to (23).
+Derivation of equation (25):
+When we substitute (23) into the CES price aggregate we can write
+Ps,t =
+⎡
+⎢⎣
+nX
+τ =1
+⎛
+⎝ 1
+P (s)
+τ ,t
+⎞
+⎠
+(θs−1)⎤
+⎥⎦
+− 1
+(θs−1)
+(69)
+=
+µ 1
+(1 − α)
+¶1−α µ 1+ η
+αη
+¶α
+⎡
+⎢⎢⎣
+nX
+τ =1
+⎛
+⎜⎝
+³
+Z(s)
+τ ,t
+´1−α
+³
+Q(s)
+τ ,tUC (s)
+τ ,t
+´α
+⎞
+⎟⎠
+(θs−1)⎤
+⎥⎥⎦
+− 1
+(θs−1)
+(Wt)1−α
+=
+µ 1
+(1 − α)
+¶1−α µ 1+ η
+αη
+¶α (Qs,tUCs,t)α
+(Zs,t)1−α (Wt)1−α
+where
+UCs,t =
+⎡
+⎢⎢⎢⎣
+nX
+τ =1
+⎛
+⎜⎜⎝
+⎡
+⎢⎢⎣
+³
+Z(s)
+τ ,t
+´1−αÁ ³
+Q(s)
+τ ,t
+´α
+(Zs,t)1−α
+.
+(Qs,t)α
+⎤
+⎥⎥⎦
+1³
+UC (s)
+τ ,t
+´α
+⎞
+⎟⎟⎠
+(θs−1)⎤
+⎥⎥⎥⎦
+− 1
+α(θs−1)
+(70)
+and
+Qs,t =
+⎡
+⎢⎣
+nX
+τ =1
+⎛
+⎝
+⎡
+⎣ Z(s)
+τ ,t
+Zs,t
+⎤
+⎦
+1−α ⎛
+⎝ 1
+Q(s)
+τ ,t
+⎞
+⎠
+α⎞
+⎠
+(θs−1)⎤
+⎥⎦
+− 1
+α(θs−1)
+(71)
+and Zs,t is as de ﬁ ned in the main text.
+Derivation of equation (30):
+This equation is derived by equating M(τ )
+v,t to A(τ )
+v,t . Before doing so, it is useful to rewrite
+M(τ )
+v,t =
+³
+Z(τ )
+v
+´ 1
+µ fM(s)
+τ ,t =
+⎛
+⎜⎜⎝
+Z(τ )
+v
+Z(τ )
+v(s)
+τ ,t
+⎞
+⎟⎟⎠
+1
+µ Ã
+Z(τ )
+v(s)
+τ ,t
+! 1
+µ
+fM(s)
+τ ,t (72)
+Equating this market value with the adoption cost yields
+⎛
+⎜⎜⎝
+Z(τ )
+v
+Z(τ )
+v(s)
+τ ,t
+⎞
+⎟⎟⎠
+1
+µ Ã
+Z(τ )
+v(s)
+τ ,t
+! 1
+µ
+fM(s)
+τ ,t =
+³
+1+ b(s)
+τ ,t
+´
+⎛
+⎝ Z(τ )
+v
+Zv(s)
+τ ,t
+⎞
+⎠
+1+ν
+µ µ
+Zv(s)
+τ ,t
+¶ 1
+µ
+fM(s)
+τ ,t (73)
+which simpliﬁ es to
+1=
+³
+1+ b(s)
+τ ,t
+´
+⎛
+⎝ Z(τ )
+v
+Zv(s)
+τ ,t
+⎞
+⎠
+ν
+µ
+=
+³
+1+ b(s)
+τ ,t
+´
+exp
+Ã
+− νγ (s)
+τ
+µ
+³
+v(s)
+τ ,t − v
+´!
+(74)
+such that ³
+v(s)
+τ ,t − v
+´
+= µ
+νγ (s)
+τ
+ln
+³
+1+ b(s)
+τ ,t
+´
+(75)
+which can be rewritten in the form (30).
+31
+
+PDF PAGE 33
+Derivation of equation (31):
+We c an writ e
+Ψ(τ )
+v,t =
+Z max
+n
+t−D(s)
+τ ,t,v
+o
+v
+S(τ )
+v0,tdv0 (76)
+=
+R max
+n
+t−D(s)
+τ ,t,v
+o
+v Z
+(τ ) 1
+µ
+v0 dv0
+R
+v00∈V (τ )
+t
+Z
+(τ ) 1
+µ
+v00 dv00
+= e
+γ(s)
+τ
+µ max
+n
+t−D(s)
+τ ,t,v
+o
+− e
+γ(s)
+τ
+µ v
+e
+γ(s)
+τ
+µ
+³
+t−D(s)
+τ ,t
+´
+− e
+γ(s)
+τ
+µ v(s)
+τ
+= 1 − e− γ(s)
+τ
+µ max
+n
+t−D(s)
+τ ,t−v,0
+o
+1 − e− γ(s)
+τ
+µ
+³
+t−D(s)
+τ ,t−v(s)
+τ
+´
+which equals (31).
+Derivation of equations (34) and (35):
+For the output measure, we obtain from the nested two level CES that
+Y (s)
+τ ,t = Yτ ,t
+Ys,t
+Ys,t
+Yt
+Yt =
+⎛
+⎝ P (s)
+τ ,t
+Ps,t
+⎞
+⎠
+−θs
+(Ps,t)−ρs Yt (77)
+while for the capital measure our model solution implies that
+K(s)
+τ ,t = α
+P (s)
+τ ,t Y (s)
+τ ,t
+R(s)
+τ ,t
+= αη
+1+ η
+1
+Q(s)
+τ ,tUC (s)
+τ ,t
+P (s)
+τ ,t Y (s)
+τ ,t
+Ps,tYs,t
+Ps,tYs,t
+Yt
+Yt (78)
+= αη
+1+ η
+1
+Q(s)
+τ ,tUC (s)
+τ ,t
+⎛
+⎝ P (s)
+τ ,t
+Ps,t
+⎞
+⎠
+1−θs
+(Ps,t)1−ρs Yt
+In terms of logarithms, this implies that
+y(s)
+τ ,t = −θs
+³
+p(s)
+τ ,t − ps,t
+´
+− ρsps,t + yt (79)
+and
+k(s)
+τ ,t =l n
+µ αη
+1+ η
+¶
++( 1 − θs)
+³
+p(s)
+τ ,t − ps,t
+´
++( 1 − ρs) ps,t − q(s)
+τ ,t − uc(s)
+τ ,t + yt (80)
+Equations (34) and (35) are obtained by substituting i n the logarithmic versions of (23) and (25), which imply
+³
+p(s)
+τ ,t − ps,t
+´
+= −
+h³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+− ((1 − α) zs,t − αqs,t − αucs,t)
+i
+(81)
+and
+ps,t = α [ln (1 + η) − ln η − ln α] − ((1 − α) zs,t − αqs,t − αucs,t)+( 1 − α)( yt − lt)( 8 2 )
+such that we can write the equations for y(s)
+τ ,t and k(s)
+τ ,t in the form of (34) and (35), where
+c(s)
+y = −ρsα [ln (1 + η) − ln η − ln α]( 8 3 )
+and
+c(s)
+k =l n
+µ αη
+1+ η
+¶
++( 1 − ρs) α [ln (1 + η) − ln η − ln α]( 8 4 )
+Derivation of equation (36):
+This follows from
+Z(s)
+τ ,t = C
+"Z
+v∈V (τ )
+t
+³
+Z(τ )
+v
+´ 1
+µ
+dv
+#µ
+= C
+⎡
+⎣
+Z t−D(s)
+τ ,t
+v(s)
+τ
+µ
+Z(τ )
+v(s)
+τ
+eγ(s)
+τ
+³
+v−v(s)
+τ
+´ ¶ 1
+µ
+dv
+⎤
+⎦
+µ
+(85)
+= CZ (τ )
+v(s)
+τ
+⎡
+⎣
+Z t−D(s)
+τ ,t
+v(s)
+τ
+e
+γ(s)
+τ
+µ
+³
+v−D(s)
+τ ,t
+´
+dv
+⎤
+⎦
+µ
+=
+Ã
+Cµ
+γ(s)
+τ
+!
+Z(τ )
+v(s)
+τ
+"
+e
+γ(s)
+τ
+µ
+³
+t−D(s)
+τ ,t−v(s)
+τ
+´
+− 1
+#
+=
+Ã
+Cµ
+γ(s)
+τ
+!
+Z(τ )
+v(s)
+τ
+e
+γ(s)
+τ
+µ
+³
+t−D(s)
+τ ,t−v(s)
+τ
+´ "
+1 − e− γ(s)
+τ
+µ
+³
+t−D(s)
+τ ,t−v(s)
+τ
+´ #
+32
+
+PDF PAGE 34
+Taking logarithms, we obtain (36) where
+c(s)
+τ ,z =l n C +l n µ − ln γ(s)
+τ (86)
+Derivation of equation (39):
+Linearization of (36) around D(s)
+τ ,t =0f o r t>v (s)
+τ yields
+z(s)
+τ ,t ≈ c(s)
+τ ,z + z(τ )
+v(s)
+τ
++ γ(s)
+τ
+³
+t − D(s)
+τ ,t − v(s)
+τ
+´
++ µ ln
+"
+1 − e− γ(s)
+τ
+µ
+³
+t−v(s)
+τ
+´ #
+− e− γ(s)
+τ
+µ
+³
+t−v(s)
+τ
+´
+1 − e− γ(s)
+τ
+µ
+³
+t−v(s)
+τ
+´ γ(s)
+τ D(s)
+τ ,t (87)
+=
+∙
+c(s)
+τ ,z + z(τ )
+v(s)
+τ
+¸
++ γ(s)
+τ
+³
+t − v(s)
+τ
+´
++ µ ln
+"
+1 − e− γ(s)
+τ
+µ
+³
+t−v(s)
+τ
+´ #
+− 1
+1 − e− γ(s)
+τ
+µ
+³
+t−v(s)
+τ
+´ γ(s)
+τ D(s)
+τ ,t
+= ec(s)
+τ ,z + γ(s)
+τ
+³
+t − v(s)
+τ
+´
+− µψ
+³
+t − vτ ; g(s)
+τ
+´
+− Ψ
+³
+t − vτ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t
+Derivation of equation (40):
+Because (34) can be written as
+y(s)
+τ ,t = c(s)
+y + θs
+nh
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+i
+− [(1 − α) zs,t − αqs,t − αucs,t]
+o
+(88)
++ρs [(1 − α) zs,t − αqs,t − αucs,t] − ρs (1 − α)( yt − lt)+ yt
+the ﬁ rst term, which re ﬂ ects relative demand within the sector, cancels when z(s)
+τ ,t = zs,t, q(s)
+τ ,t = qs,t,a n d uc(s)
+τ ,t = ucs,t,a n dw e
+obtain (40).
+In a similar way, we can rewrite (35) as
+k(s)
+τ ,t = c(s)
+k +( θs − 1)
+nh
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+i
+− [(1 − α) zs,t − αqs,t − αucs,t]
+o
+(89)
++( ρs − 1) [(1 − α) zs,t − αqs,t − αucs,t] − q(s)
+τ ,t − uc(s)
+τ ,t
+− (ρs − 1) (1 − α)( yt − lt)+ yt
+which, when z(s)
+τ ,t = zs,t, q(s)
+τ ,t = qs,t,a n d uc(s)
+τ ,t = ucs,t,s i m p l iﬁ es to
+³
+k(s)
+τ ,t − yt
+´
+= c(s)
+k +( ρs − 1)
+h
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t − (1 − α)( yt − lt)
+i
+− q(s)
+τ ,t − uc(s)
+τ ,t (90)
+where the last two terms re ﬂ ect the relative price of capital of technology type τ .
+Derivation of equation (41):
+Equation (34) can also be written as
+y(s)
+τ ,t = c(s)
+y + θs
+h
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+i
+(91)
++( ρs − θs)[ ( 1− α) zs,t − αqs,t − αucs,t] − ρs (1 − α)( yt − lt)+ yt
+such that because
+(ρs − θs)[ ( 1− α) zs,t − αqs,t − αucs,t] − ρs (1 − α)( yt − lt)+ yt (92)
+is the same for all technology types in the same sector. This is the case because the overall demand for output from the sector
+has the same e ﬀect on the demand for output of each of the technology types. This allows us to write y(s)
+τ ,t − y(s)
+τ 0,t as in (40).
+Moreover, in a similar way, we can derive
+³
+k(s)
+τ ,t − k(s)
+τ 0,t
+´
+=( θs − 1)
+h³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+−
+³
+(1 − α) z(s)
+τ 0,t − αq(s)
+τ 0,t − αuc(s)
+τ 0,t
+´i
+(93)
+as well as
+³
+y(s)
+τ ,t − k(s)
+τ 0,t
+´
+=
+³
+cy
+s − ck
+s
+´
++ θs
+h³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+−
+³
+(1 − α) z(s)
+τ 0,t − αq(s)
+τ 0,t − αuc(s)
+τ 0,t
+´i
+(94)
++
+³
+(1 − α) z(s)
+τ 0,t − αq(s)
+τ 0,t − αuc(s)
+τ 0,t
+´
++ q(s)
+τ 0,t + uc(s)
+τ 0,t − (1 − α)( yt − lt)
+33
+
+PDF PAGE 35
+Neither (40) nor either of the two equations above depend on zs,t.
+Derivation of equations (42):
+We will derive (42) in detail and then present the equations for
+³
+k(s)
+τ ,t − yt
+´
+,
+³
+y(s)
+τ ,t − y(s)
+τ 0,t
+´
+,
+³
+k(s)
+τ ,t − k(s)
+τ 0,t
+´
+and
+³
+y(s)
+τ ,t − k(s)
+τ 0,t
+´
+that can be derived in a similar manner.
+Equation (42) is obtained by substituting (37) and (39) and the condition that
+³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+= ((1 − α) zs,t − αqs,t − αucs,t)( 9 5 )
+into (40). This yields
+y(s)
+τ ,t = c(s)
+y + ρs ((1 − α) zs,t − αqs,t − αucs,t) − (1 − α) ρs (yt − lt)+ yt (96)
+≈
+h
+c(s)
+y + ρs
+³
+(1 − α) ec(s)
+τ ,z − αqs,v(s)
+τ
+− αuc(s)
+τ
+´i
++ ρs
+h
+(1 − α) γ(s)
+τ + q(s)
+τ
+i³
+t − v(s)
+τ
+´
+− ρsα³
+r + δ(s)
+τ + q(s)
+τ
+´ rt − (1 − α) ρs (yt − lt) − ρs (1 − α) µψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+−ρs (1 − α) Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t + yt
+When we de ﬁ ne
+η(1)
+c,τ = c(s)
+y + ρs
+³
+(1 − α) ec(s)
+τ ,z − αqs,v(s)
+τ
+− αuc(s)
+τ
+´
+(97)
+η(1)
+r,τ = ρsα/
+³
+r + δ(s)
+τ + q(s)
+τ
+´
+(98)
+η(1)
+T,τ = ρs
+h
+(1 − α) γ(s)
+τ + q(s)
+τ
+i
+, η(1)
+ψ =( 1 − α) ρs (99)
+we obtain (42), where u(1)
+τ ,t is the approximation error.
+The equation for
+³
+y(s)
+τ ,t − y(s)
+τ 0,t
+´
+is obtained by substituting (37) and (39) into (41). Doing so, we obtain
+³
+y(s)
+τ ,t − y(s)
+τ 0,t
+´
+= θs
+h³
+(1 − α) z(s)
+τ ,t − αq(s)
+τ ,t − αuc(s)
+τ ,t
+´
+−
+³
+(1 − α) z(s)
+τ 0,t − αq(s)
+τ 0,t − αuc(s)
+τ 0,t
+´i
+(100)
+= θs
+∙³
+(1 − α) ec(s)
+τ ,z − αqs,v(s)
+τ
+− αuc(s)
+τ
+´
+−
+µ
+(1 − α) ec(s)
+τ 0,z − αqs,v(s)
+τ 0
+− αuc(s)
+τ 0
+¶¸
++θs
+h
+(1 − α) γ(s)
+τ + q(s)
+τ − (1 − α) γ(s)
+τ 0 − q(s)
+τ 0
+i³
+t − v(s)
+τ
+´
++θsα
+⎡
+⎣ 1³
+r + δ(s)
+τ + q(s)
+τ
+´ − 1³
+r + δ(s)
+τ 0 + q(s)
+τ 0
+´
+⎤
+⎦ rt
+−θs (1 − α) µ
+h
+ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´i
+−θs (1 − α) Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t + θs (1 − α) Ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´
+γ(s)
+τ 0 D(s)
+τ 0,t
+which yields
+³
+y(s)
+τ ,t − y(s)
+τ 0,t
+´
+= η(2)
+c,τ + η(2)
+T,τ t + η(2)
+r,τ rt − η(2)
+ψ µ
+h
+ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´i
+(101)
+−Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+η(2)
+ψ γ(s)
+τ D(s)
+τ ,t + Ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´
+η(2)
+ψ γ(s)
+τ 0 D(s)
+τ 0,t + u(2)
+τ ,t
+where
+η(2)
+c,τ = θs
+∙³
+(1 − α) ec(s)
+τ ,z − αqs,v(s)
+τ
+− αuc(s)
+τ
+´
+−
+µ
+(1 − α) ec(s)
+τ 0,z − αqs,v(s)
+τ 0
+− αuc(s)
+τ 0
+¶¸
+(102)
+η(2)
+r,τ = θsα
+⎡
+⎣ 1³
+r + δ(s)
+τ + q(s)
+τ
+´ − 1³
+r + δ(s)
+τ 0 + q(s)
+τ 0
+´
+⎤
+⎦ (103)
+η(2)
+T,τ = θs
+h
+(1 − α) γ(s)
+τ + q(s)
+τ − (1 − α) γ(s)
+τ 0 − q(s)
+τ 0
+i
+, η(2)
+ψ =( 1 − α) θs (104)
+and u(2)
+τ ,t can be interpreted as the approximation and measurement error.
+34
+
+PDF PAGE 36
+In a similar manner, we can derive
+³
+k(s)
+τ ,t − yt
+´
+≈ η(3)
+c,τ + η(3)
+T,τ
+³
+t − v(s)
+τ
+´
++ η(3)
+r,τ rt − η(3)
+ψ µ
+h
+ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− (yt − lt)
+i
+(105)
+−η(3)
+ψ Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t + u(3)
+τ ,t
+while
+³
+k(s)
+τ ,t − k(s)
+τ 0,t
+´
+= η(4)
+c,τ + η(4)
+T,τ
+³
+t − v(s)
+τ
+´
++ η(4)
+r,τ rt −
+h
+η(4)
+ψ − (1 − α)
+i
+µ
+h
+ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´i
+(106)
+−η(4)
+ψ Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t + η(4)
+ψ Ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´
+γ(s)
+τ 0 D(s)
+τ 0,t + u(4)
+τ ,t
+and
+³
+y(s)
+τ ,t − k(s)
+τ 0,t
+´
+= η(5)
+c,τ + η(5)
+T,τ (t − vτ )+ η(5)
+r,τ rt +( 1 − α)
+h
+−µψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´
+− (yt − lt)
+i
+(107)
+−η(5)
+ψ µ
+h
+ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+− ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´i
+−η(5)
+ψ Ψ
+³
+t − v(s)
+τ ; g(s)
+τ
+´
+γ(s)
+τ D(s)
+τ ,t + η(5)
+ψ Ψ
+³
+t − v(s)
+τ 0 ; g(s)
+τ 0
+´
+γ(s)
+τ 0 D(s)
+τ 0,t + u(5)
+τ ,t
+which completes the set of ﬁ ve reduced form equations that we estimate for the di ﬀerent technology types.
+Calibration of µ
+We calibrate µ b a s e do np r oﬁ t rates. Our model implies that rental expenditures on capital goods make up a fraction α of
+revenue for each vintage, technology and sector. Of this fraction α, a fraction 1 /(1 + η) ﬂ o w sa sp r oﬁ ts to the capital goods
+producers. Thus, the fraction of total pro ﬁ ts in total revenue in this economy is
+sprof its = α
+1+ η = α
+1+ 1
+µ
+α
+1−α
+(108)
+The average share of corporate pro ﬁ ts in national income ( sprof its) in the US since 1945 has been approximately 10 percent.
+This yields an estimate of µ equal to
+µ = αsprof its
+(1 − α) ¡α − sprof its
+¢ = 0.3 × 0.1
+0.7 × 0.2 = 3
+14 (109)
+35
+
+PDF PAGE 37
+Table 1: Countries and technology measures covered in the data.
+j Country s τ v(s)
+τ Type Technology sector/type
+1. Australia I Passenger aviation
+2. Austria 1 1919 Y Aviation passeng ers (passenger kilometers, PKM)
+3. Belgium II Passenger transportation
+4. Canada 1 1825 Y Passenger tra ﬃc on railways (passenger kilometers, PKM)
+5. Denmark 2 1885 K Number of passenger cars
+6. Finland III Cargo aviation
+7. France 1 1919 Y Aviation cargo (ton kilometers, TKM)
+8. Germany IV Cargo transportation
+9. Greece 1 1825 Y Freight tra ﬃco nr a i l w a y s( t o nk i l o m e t e r s ,T K M )
+10. Ireland 2 1885 K Number of commercial trucks
+11. Italy V Merchant shipping
+12. Japan 1 1606 K Tonnage of sailships in merchant ﬂeet
+13. Netherlands 2 1788 K Tonnage of st eam- and motorships in merchant ﬂeet
+14. New Zealand VI Telecommunications
+15. Norway 1 1835 Y Telegrams sent
+16. Portugal 2 1876 K Number of mainline telephones
+17. Spain VII Radio
+18. Sweden 1 1920 K Number of radios
+19. Switzerland VIII Television
+20. United Kingdom 1 1924 K Number of televisions
+21. United States IX Personal computer
+1 1976 K Number of personal computers
+t Sample X Textiles
+1870 1 1779 K Number of mule spindles
+1998 2 1828 K Number of ring spindles
+XI Steel
+1 1867 Y Steel tonnage produced using Open Hearth furnaces
+2 1950 Y Steel tonnage produced using Blast Oxygen furnaces
+XII Robots
+1 1962 K Number of industrial robots in manufacturing
+XIII Electricity
+1 1879 Y KWHr produced
+36
+
+PDF PAGE 38
+Table 2: Explanatory variables
+Measure
+User cost of capital
+Real interest rate Description:
+Ex-post real interest rate: Average annual long bond yield minus
+inﬂation for the United States
+Source:
+Bond yields from Homer and Sylla (2005). In ﬂation from
+Mitchell (1998) and from Bureau of Labor Statistics’s CPI release
+(i) Human capital
+Primary enrollment rate Description: Fraction of eligible aged children enrolled in primary school
+Source: Comin and Hobijn (2004), Barro and Lee (1994)
+Secondary enrollment rate Description: Fraction of eligible aged children enrolled in secondary school
+Source: Comin and Hobijn (2004), Barro and Lee (1994)
+Tertiary enrollment rate Description: Fraction of eligible aged children enrolled in tertiary education
+Source: Comin and Hobijn (2004), Barro and Lee (1994)
+(ii) Trade and openness
+Openness Description: Sum of imports and exports as a fraction of GDP
+Source: Comin and Hobijn (2004)
+(iii) Relative overall advancement
+Log relative real GDP per capita Description: Log of real GDP per capita of country minus that of the U.S.
+Source: Comin and Hobijn (2004) and Maddison (1995)
+(iv ) Institutions
+Polity Score Description:
+Renormalized Polity IV score.
+0=f u l la u t o c r a c y ,1=f u l ld e m o c r a c y
+Source: Marshall and Jaggers (2002)
+37
+
+PDF PAGE 39
+T a b l e3 : S a m p l es i z ea n de s t i m a t e dc o eﬃcients (Transportation)
+s I II III IV V
+Passenger Passenger Cargo Cargo Merchant
+aviation transportation aviation transportation shipping
+Sample
+start 1920 1895 1931 1906 1870
+end 1993 1993 1991 1993 1991
+no. countries 21 17 21 17 13
+no. observations 1079 923 889 962 601
+Goodness of ﬁ t
+R2 .989 .976 .997 .989 .940
+R2 detrended .635 .596 .634 .641 .642
+Technology type
+τ Planes Trains Cars Planes Trains Trucks Sail Steam/Motor
+v(s)
+τ 1919 1825 1885 1919 1825 1885 1606 1788
+Growth rates of embodied technological change (annual percentage)
+γ(s)
+τ 1.17∗∗
+(0.16)
+0.55∗∗
+(0.10)
+0.18
+(0.28)
+1.89∗∗
+(0.10)
+1.07∗∗
+(0.08)
+2.86∗∗
+(0.20)
+0.14∗
+(0.06)
+0.58∗∗
+(0.15)
+Explanatory variables (marginal percentage embodiment gain)
+Primary enr. −0.72∗∗
+(0.13)
+0.00
+(0.15)
+0.00
+(0.00)
+0.08
+(0.83)
+0.03
+(0.40)
+0.03∗∗
+(0.04)
+0.00
+(0.84)
+0.00
+(0.00)
+Secondary enr. 0.45∗∗
+(0.08)
+0.00
+(0.39)
+0.00
+(0.02)
+0.11∗∗
+(0.03)
+−0.03
+(0.08)
+−0.03
+(0.07)
+−0.02
+(0.15)
+−0.02
+(0.17)
+Tertiary enr. 3.03∗∗
+(0.09)
+0.76∗∗
+(0.04)
+Openness 0.42∗∗
+(0.03)
+0.00
+(0.00)
+0.00
+(0.00)
+0.03∗∗
+(0.01)
+0.01
+(0.01)
+0.01
+(0.01)
+0.03∗∗
+(0.00)
+0.04∗∗
+(0.00)
+Polity 0.51∗∗
+(0.10)
+0.00∗∗
+(0.00)
+0.00∗
+(0.00)
+−0.11
+(0.10)
+0.00
+(0.01)
+0.00
+(0.01)
+−0.01
+(0.02)
+−0.01
+(0.02)
+Relative GDP p.c. 0.80∗∗
+(0.08)
+−0.00
+(0.00)
+−0.00
+(0.00)
+0.47∗∗
+(0.04)
+0.01
+(0.02)
+0.01
+(0.01)
+−0.01
+(0.02)
+−0.01
+(0.01)
+∗∗ denotes signi ﬁ cantly diﬀerent from 0 at a 1% signi ﬁ cance level, ∗ denotes the same for 5% signi ﬁ cance level
+38
+
+PDF PAGE 40
+Table 4: Sample size and estimated coe ﬃcients (Communication and Computers)
+s VI VII VIII IX
+Tele- Radio TV PC
+communication
+Sample
+start 1888 1926 1947 1980
+end 1993 1973 1993 1998
+no. countries 21 21 21 21
+no. observations 1287 566 728 233
+Goodness of ﬁ t
+R2 .989 .994 .975 .999
+R2 detrended .363 .375 .450 .778
+Technology type
+τ Telegrams Telephones Radios TVs PCs
+v(s)
+τ 1835 1876 1920 1924 1976
+Growth rates of embodied technological change (annual percentage)
+γ(s)
+τ 0.85∗∗
+(0.06)
+0.58∗∗
+(0.11)
+0.05
+(0.24)
+0.05
+(0.18)
+4.89∗∗
+(1.16)
+Explanatory variables (marginal percentage embodiment gain)
+Primary enr. 0.00
+(0.19)
+0.00∗∗
+(0.00)
+0.01
+(0.23)
+0.02
+(1.59)
+−0.77
+(0.50)
+Secondary enr. −0.00
+(0.29)
+−0.00
+(0.01)
+0.02
+(0.06)
+0.04
+(0.08)
+1.59∗∗
+(0.27)
+Tertiary enr. 0.63∗∗
+(0.12)
+Openness 0.00∗∗
+(0.00)
+0.00∗∗
+(0.00)
+0.06
+(0.07)
+−0.01
+(0.12)
+Polity 0.00
+(0.00)
+−0.00
+(0.00)
+0.01
+(0.24)
+0.03
+(0.35)
+Relative GDP p.c. −0.00
+(0.00)
+−0.00
+(0.00)
+0.05
+(0.29)
+0.11∗∗
+(0.02)
+0.43∗
+(0.18)
+∗∗ denotes signi ﬁ cantly diﬀerent from 0 at a 1% signi ﬁ cance level, ∗ denotes the same for 5% signi ﬁ cance level39
+39
+
+PDF PAGE 41
+T a b l e5 : S a m p l es i z ea n de s t i m a t e dc o eﬃcients (Manufacturing and electricity)
+s XX I X I I X I I I
+Textiles Steel Robots Electricity
+Sample
+start 1908 1960 1981 1879
+end 1954 1993 1998 1993
+no. countries 18 14 17 21
+no. observations 157 185 240 1300
+Goodness of ﬁ t
+R2 .959 .930 .998 .980
+R2 detrended .942 .730 .762 .671
+Technology type
+τ Mule Ring OHF BOF Robots KWHr
+v(s)
+τ 1770 1828 1867 1950 1962 1879
+Growth rates of embodied technological change (annual percentage)
+γ(s)
+τ 0.03
+(0.04)
+0.06
+(0.06)
+1.73∗∗
+(0.38)
+1.62∗∗
+(0.57)
+2.13∗∗
+(0.69)
+1.26∗∗
+(0.04)
+Explanatory variables (marginal percentage embodiment gain)
+Primary enr. −0.00
+(2.41)
+−0.00
+(0.00)
+−0.00
+(0.25)
+−0.00∗
+(0.00)
+1.62
+(8.85)
+−0.31
+(3.11)
+Secondary enr. 0.00
+(0.53)
+0.00
+(0.52)
+−0.00
+(147.36)
+−0.00
+(0.03)
+3.56∗∗
+(0.18)
+2.11∗∗
+(0.18)
+Tertiary enr. −0.31
+(0.30)
+Openness −0.00
+(0.07)
+−0.00
+(0.03)
+−0.00
+(0.00)
+0.00
+(0.00)
+−0.77∗∗
+(0.16)
+Polity 0.00
+(0.00)
+0.00
+(0.00)
+0.21
+(0.12)
+Relative GDP p.c. −0.00
+(0.30)
+−0.00
+(0.17)
+−0.00
+(0.00)
+0.00
+(0.00)
+0.57
+(0.37)
+−1.04∗∗
+(0.12)
+∗∗ denotes signi ﬁ cantly diﬀerent from 0 at a 1% signi ﬁ cance level, ∗ denotes the same for 5% signi ﬁ cance level
+40
+
+PDF PAGE 42
+Table 6: Growth rate of the productivity embodied in each technology type and its decomposition
+Technology Perio d ∆z Embodiment Variety
+Frontier Catch up Frontier Lags
+Aviation cargo 1937-90 0.041 0.019 0.012 0.019 -0.009
+Aviation passengers 1937-9 0 0.066 0.012 0.040 0.013 0.001
+Train passengers 1913-90 0.013 0.005 0.000 0.006 0.001
+Train cargo 1913-90 0.021 0.011 0.000 0.011 0.000
+Cars 1930-90 0.006 0.002 0.000 0.004 0.000
+Trucks 1930-90 0.055 0.029 0.000 0.027 0.000
+Sail ships 1913-90 0.003 0.001 0.000 0.002 0.000
+Steam/motor ships 1913-90 0.011 0.006 0.000 0.006 0.000
+Telegrams 1913-90 0.018 0.009 0.000 0.008 0.001
+Telephones 1913-90 0.013 0.006 0.000 0.007 0.000
+Radios 1930-90 0.038 0.001 0.001 0.007 0.030
+TV’s 1950-90 0.129 0.001 0.002 0.005 0.122
+PC’s 1980-93 0.237 0.049 0.015 0.053 0.120
+Robots 1975-93 0.483 0.021 0.040 0.024 0.399
+Electricity 1930-90 0.146 0.001 0.010 0.003 0.132
+Steel open hearth 1930-88 0.048 0.017 0.000 0.017 0.014
+Steel blast oxygen 1961-90 0.034 0.016 0.000 0.019 -0.002
+Mule spindles 1913-70 0.006 0.003 0.000 0.003 0.000
+Ring spindles 1913-70 0.013 0.007 0.000 0.007 0.000
+Average 0.073 0.017
+∆z denotes the average annual growth rate in embodied productivity for the technology over the period.
+41
+
+PDF PAGE 43
+Table 7: Descriptive statistics of estimated lev el of Z due to embodiment and variety mechanisms
+Technology typ e Cross section
+initial year
+Cross section
+ﬁnal year
+year Std(z) Std(z)
+Std(y−l) year Std(z) Std(z)
+Std(y−l)
+Aviation cargo 1937 0.530 1.755 1990 0.204 0.977
+Aviation passengers 1937 0.938 3.029 1990 0.511 2.443
+Train passengers 1913 0.001 0.002 1990 0.000 0.002
+Train cargo 1913 0.012 0.031 1990 0.005 0.026
+Cars 1930 0.001 0.002 1990 0.000 0.001
+Trucks 1930 0.009 0.026 1990 0.005 0.026
+Sail ships 1913 0.024 0.063 1990 0.011 0.052
+Steam/motor ships 1913 0.024 0.063 1990 0.011 0.053
+Telegrams 1913 0.001 0.003 1990 0.001 0.003
+Telephones 1913 0.001 0.004 1990 0.001 0.003
+Radios 1930 0.966 2.675 1990 0.120 0.572
+TV’s 1950 1.153 2.396 1990 0.157 0.752
+PC’s 1980 0.461 2.031 1993 0.326 1.642
+Robots 1975 0.740 3.085 1993 0.432 2.178
+Electricity 1930 0.946 2.618 1990 0.256 1.223
+Steel open hearth 1930 0.001 0.001 1988 0.000 0.001
+Steel blast oxygen 1961 0.001 0.001 1993 0.000 0.001
+Mule spindles 1913 0.002 0.005 1970 0.001 0.002
+Ring spindles 1913 0.002 0.005 1970 0.001 0.002
+Std denotes standard deviation. (y − l) is log real GDP per capita.
+42
+
+PDF PAGE 44
+Figure 1: Decomposition of technology type total factor productivity level
+43
+
+PDF PAGE 45
+Figure 2: Approximation of adoption l ags around immediation adoption path
+44
+
+PDF PAGE 46
+Figure 3: Actual and ﬁ tted adoption paths for personal computers
+45
+
+PDF PAGE 47
+Figure 4: Actual and ﬁ tted adoption paths for electricity
+46
+
+PDF PAGE 48
+Figure 5: Actual and ﬁ tted adoption paths for telecommunications
+47
+
+PDF PAGE 49
+Figure 6: Actual and ﬁ tted adoption paths for cargo aviation
+48
+
+PDF PAGE 50
+Figure 7: Actual and ﬁ tted adoption paths for merchant shipping
+49

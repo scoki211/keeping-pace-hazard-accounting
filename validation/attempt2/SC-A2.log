@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "unique_normalized_trajectories": 268,
+  "endpoint_rows": 840,
+  "terminal_rows": 32,
+  "grid_pair_rows": 504,
+  "terminal_pair_rows": 10,
+  "retained_path_rows": 16800,
+  "decomposition_rows": 36,
+  "decomposition_step_rows": 14400,
+  "witness_rows": 22,
+  "max_retained_recovery_error": 0.0,
+  "retained_bitwise_recovered_path_rows": 16800,
+  "max_decomposition_closure_error": 1.3877787807814457e-17,
+  "SC_A1_migration_cases": 24,
+  "original_Figure3_recovered_rows": 1200,
+  "scientific_randomness": false,
+  "source_checks": {
+    "source_files": 74,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS"
+  },
+  "config_SHA256": "f1ea643e526388648f02e04bfc9307cd58e670482165d4d68a634d3d7beef9cb",
+  "implementation_lock": "2f199895515bcdcd4c10e3b96e0d5db8c56400d4",
+  "imports_seconds": 0.49586416699457914,
+  "input_census_seconds": 0.3178940829820931,
+  "numerical_seconds": 3.022018540999852,
+  "serialization_seconds": 0.25025220902170986,
+  "total_imports_through_reporting_seconds": 4.104991416999837,
+  "peak_RSS_MiB": 170.40625,
+  "extra_tail_steps": 0,
+  "integer_count_cache": {
+    "hits": 259,
+    "misses": 9,
+    "maxsize": 64,
+    "currsize": 9
+  }
+}
+{
+  "status": "PASS",
+  "row_counts": {
+    "endpoints": 840,
+    "terminal_bounds": 32,
+    "terminal_pairs": 10,
+    "grid_pairs": 504,
+    "decomposition": 36,
+    "decomposition_steps": 14400,
+    "retained_paths": 16800,
+    "witnesses": 22
+  },
+  "max_saved_allocation_closure_error": 1.3877787807814457e-17,
+  "source_checks": {
+    "source_files": 74,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS"
+  },
+  "endpoint_Lambda_directions": {
+    "T400": {
+      "increase": 60,
+      "numerical_zero": 12,
+      "decrease": 96
+    },
+    "T1000": {
+      "increase": 60,
+      "numerical_zero": 12,
+      "decrease": 96
+    },
+    "destination": {
+      "increase": 60,
+      "decrease": 108
+    }
+  },
+  "terminal_directions": {
+    "increase": 7,
+    "decrease": 3
+  },
+  "validation_scope": "Stored CSV algebra, endpoints, gates, bounds, count representation and preserved-source hashes; no new trajectories"
+}

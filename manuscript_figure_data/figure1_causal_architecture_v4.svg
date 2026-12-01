@@ -1,0 +1,1332 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1800"
+   height="1640"
+   viewBox="0 0 1800 1640"
+   role="img"
+   aria-labelledby="figure-title figure-description"
+   version="1.1"
+   id="svg372"
+   sodipodi:docname="figure1_causal_architecture_v4.svg"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   inkscape:export-filename="figure1_causal_architecture_v5.png"
+   inkscape:export-xdpi="192"
+   inkscape:export-ydpi="192"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview374"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.64207317"
+     inkscape:cx="1397.8158"
+     inkscape:cy="649.45869"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="2552"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="background"
+     showguides="false" />
+  <title
+     id="figure-title">Capability, safety clocks, exposure, persistence and safety reach</title>
+  <desc
+     id="figure-description">Solid arrows show core risk accounting; dashed arrows show family-specific couplings and stock or selection mechanisms. Safety has autonomous and capability-linked inputs. Removable and persistent opportunities supply distinct conditional dangers; persistent safety uptake and selection are separate. Exposure and encounter danger combine under a specified encounter law into hazard and survival. Creation precedes exposure and remediation follows survival in the retained stock family.</desc>
+  <defs
+     id="defs9">
+    <style
+       id="style4">text { font-family: Arial, Helvetica, sans-serif; } path, rect, line { vector-effect: non-scaling-stroke; }</style>
+    <marker
+       id="arrowhead"
+       markerWidth="7"
+       markerHeight="7"
+       refX="6"
+       refY="3.5"
+       orient="auto"
+       markerUnits="strokeWidth">
+      <path
+         d="M 0,0 7,3.5 0,7 Z"
+         fill="#17212b"
+         id="path6" />
+    </marker>
+    <marker
+       id="arrowhead-9"
+       markerWidth="7"
+       markerHeight="7"
+       refX="6"
+       refY="3.5"
+       orient="auto"
+       markerUnits="strokeWidth">
+      <path
+         d="M 0,0 7,3.5 0,7 Z"
+         fill="#17212b"
+         id="path6-5" />
+    </marker>
+  </defs>
+  <g
+     id="background"
+     inkscape:groupmode="layer"
+     inkscape:label="Background">
+    <rect
+       x="29.184103"
+       y="1.1680912"
+       width="1769.1639"
+       height="1518.8584"
+       fill="#ffffff"
+       id="rect11"
+       style="stroke-width:0.954079" />
+    <line
+       x1="68.672363"
+       y1="1144.7483"
+       x2="1740.6724"
+       y2="1144.7483"
+       stroke="#d7e0e7"
+       stroke-width="3"
+       id="line13"
+       style="fill:#000000;stroke:#000000;stroke-opacity:1.0" />
+  </g>
+  <g
+     id="architecture"
+     inkscape:groupmode="layer"
+     inkscape:label="A Causal architecture">
+    <text
+       x="64"
+       y="72"
+       fill="#17212B"
+       font-size="35"
+       font-weight="700"
+       id="text16">A</text>
+    <text
+       x="112"
+       y="72"
+       fill="#17212B"
+       font-size="31"
+       font-weight="700"
+       id="text18">How risk accumulates</text>
+    <g
+       id="architecture-connectors">
+      <path
+         id="autonomous-safety-input"
+         d="M 85.305214,207 H 310.29176"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="3.72093"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="capability-to-safety"
+         d="M 480.0,470.0 L 480.0,280.0"
+         fill="none"
+         stroke="#17212B"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-dasharray="12 10"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="capability-to-danger"
+         d="m 630,525 107.88584,-0.68327"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="cc" />
+      <path
+         id="capability-to-opportunities"
+         d="M 480.0,625.0 L 480.0,835.0"
+         fill="none"
+         stroke="#17212B"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)"
+         style="stroke-dasharray:12,12;stroke-dashoffset:0" />
+      <path
+         id="capability-to-exposure"
+         d="M 630.0,577.0 L 720.0,577.0 L 720.0,755.0 L 940.0,755.0 L 940.0,835.0"
+         fill="none"
+         stroke="#17212B"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-dasharray="12 10"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="stock-to-exposure"
+         d="M 660.0,920.0 L 830.0,920.0"
+         fill="none"
+         stroke="#17212B"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="danger-to-aggregate"
+         d="m 1260,340 69.1669,-0.0688 -0.7316,202.30355 36.1136,-0.15495"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="cccc" />
+      <path
+         id="exposure-to-aggregate"
+         d="m 1250,920 h 74.5378 l 3.0285,-336.46896 37.2026,0.55064"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="cccc" />
+      <path
+         id="dependence-to-aggregate"
+         d="M 1554.0984,296.33393 V 467.50639"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4.34603"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="cc" />
+      <path
+         id="dependence-to-aggregate-1"
+         d="M 1551.4198,666.35671 V 837.52917"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4.34603"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead-9)"
+         sodipodi:nodetypes="cc"
+         style="vector-effect:non-scaling-stroke;marker-end:url(#arrowhead-9)" />
+      <path
+         id="legend-core"
+         d="m 339.34473,1090.6743 h 85"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="legend-optional"
+         d="m 846.65717,1092.6211 h 85"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-dasharray="12, 10"
+         marker-end="url(#arrowhead)" />
+    </g>
+    <g
+       id="architecture-nodes">
+      <g
+         id="safety"
+         class="node">
+        <rect
+           x="330"
+           y="135"
+           width="300"
+           height="145"
+           rx="22"
+           fill="#F3F7F8"
+           stroke="#3B6F73"
+           stroke-width="3"
+           id="rect33" />
+        <text
+           x="480.0"
+           y="198.18"
+           fill="#17212B"
+           font-size="29"
+           font-weight="700"
+           text-anchor="middle"
+           id="text37"><tspan
+             x="480.0"
+             dy="0"
+             id="tspan35">Safety</tspan></text>
+        <text
+           x="482.13333"
+           y="244.67923"
+           fill="#3b6f73"
+           font-size="34.8065px"
+           font-weight="500"
+           text-anchor="middle"
+           font-style="italic"
+           font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+           id="text41"
+           style="stroke-width:1.16022"><tspan
+             x="482.13333"
+             dy="0"
+             id="tspan39"
+             style="stroke-width:1.16022">Qₜ</tspan></text>
+      </g>
+      <g
+         id="capability"
+         class="node">
+        <rect
+           x="330"
+           y="470"
+           width="300"
+           height="155"
+           rx="22"
+           fill="#F3F7F8"
+           stroke="#3B6F73"
+           stroke-width="3"
+           id="rect44" />
+        <text
+           x="480.0"
+           y="538.1800000000001"
+           fill="#17212B"
+           font-size="29"
+           font-weight="700"
+           text-anchor="middle"
+           id="text48"><tspan
+             x="480.0"
+             dy="0"
+             id="tspan46">Capability</tspan></text>
+        <text
+           x="482.5925"
+           y="585.70099"
+           fill="#3b6f73"
+           font-size="36.2099px"
+           font-weight="500"
+           text-anchor="middle"
+           font-style="italic"
+           font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+           id="text52"
+           style="stroke-width:1.207"><tspan
+             x="482.5925"
+             dy="0"
+             id="tspan50"
+             style="stroke-width:1.207">Cₜ</tspan></text>
+      </g>
+      <g
+         id="realized-exposure"
+         class="node">
+        <rect
+           x="830"
+           y="835"
+           width="420"
+           height="170"
+           rx="22"
+           fill="#EDF4F7"
+           stroke="#4F7487"
+           stroke-width="3"
+           id="rect55" />
+        <text
+           x="1040"
+           y="907.17999"
+           fill="#17212b"
+           font-size="29px"
+           font-weight="700"
+           text-anchor="middle"
+           id="text59"><tspan
+             x="1040"
+             dy="0"
+             id="tspan57">Realised exposure</tspan></text>
+        <text
+           x="1040"
+           y="940.961"
+           fill="#52606d"
+           font-size="25px"
+           font-weight="400"
+           text-anchor="middle"
+           id="text63"><tspan
+             x="1040"
+             dy="0"
+             id="tspan61">Encounter load × availability</tspan></text>
+      </g>
+      <g
+         id="aggregate-step-hazard"
+         class="node"
+         transform="translate(1.8423556e-8,180.66477)">
+        <rect
+           x="1370"
+           y="295"
+           width="360"
+           height="190"
+           rx="22"
+           fill="#f8e9e5"
+           stroke="#a64b3e"
+           stroke-width="3"
+           id="rect66" />
+        <text
+           x="1550"
+           y="336.70001"
+           fill="#17212b"
+           font-size="28px"
+           font-weight="700"
+           text-anchor="middle"
+           id="text70"><tspan
+             x="1550"
+             dy="0"
+             id="tspan68">Aggregate step hazard</tspan></text>
+        <text
+           x="1550"
+           y="377.38"
+           fill="#52606d"
+           font-size="27px"
+           font-weight="400"
+           text-anchor="middle"
+           id="text76"><tspan
+             x="1550"
+             dy="0"
+             id="tspan72">Risk incurred</tspan><tspan
+             x="1550"
+             dy="34.560001"
+             id="tspan74">during this step</tspan></text>
+        <text
+           x="1555.6024"
+           y="457.92157"
+           fill="#a64b3e"
+           font-size="43.3962px"
+           font-weight="500"
+           text-anchor="middle"
+           font-style="italic"
+           font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+           id="text80"
+           style="stroke-width:1.44654"><tspan
+             x="1555.6024"
+             dy="0"
+             id="tspan78"
+             style="stroke-width:1.44654">λₜ</tspan></text>
+      </g>
+      <g
+         id="dependence"
+         class="node"
+         transform="translate(-2.3361821,-489.81957)">
+        <rect
+           x="1370"
+           y="630"
+           width="360"
+           height="155"
+           rx="22"
+           fill="#f3f7f8"
+           stroke="#3b6f73"
+           stroke-width="3"
+           id="rect83" />
+        <text
+           x="1550"
+           y="672.56"
+           fill="#17212b"
+           font-size="26px"
+           font-weight="700"
+           text-anchor="middle"
+           id="text87"><tspan
+             x="1550"
+             dy="0"
+             id="tspan85">Encounter dependence</tspan></text>
+        <text
+           x="1550"
+           y="711.62"
+           fill="#52606d"
+           font-size="24px"
+           font-weight="400"
+           text-anchor="middle"
+           id="text91"><tspan
+             x="1550"
+             dy="0"
+             id="tspan89">Which failures are shared?</tspan></text>
+        <text
+           x="1554.5496"
+           y="756.08942"
+           fill="#3b6f73"
+           font-size="45.5763px"
+           font-weight="500"
+           text-anchor="middle"
+           font-style="italic"
+           font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+           id="text95"
+           style="stroke-width:1.51921"><tspan
+             x="1554.5496"
+             dy="0"
+             id="tspan93"
+             style="stroke-width:1.51921">uₜ</tspan></text>
+      </g>
+      <g
+         id="cumulative-hazard-and-survival"
+         class="node">
+        <rect
+           x="1370"
+           y="850"
+           width="360"
+           height="155"
+           rx="22"
+           fill="#EAF0F6"
+           stroke="#36566F"
+           stroke-width="3"
+           id="rect98" />
+        <text
+           x="1550.0"
+           y="901.36"
+           fill="#17212B"
+           font-size="29"
+           font-weight="700"
+           text-anchor="middle"
+           id="text104"><tspan
+             x="1550.0"
+             dy="0"
+             id="tspan100">Cumulative hazard</tspan><tspan
+             x="1550.0"
+             dy="33.64"
+             id="tspan102">and survival</tspan></text>
+        <text
+           x="1550.1377"
+           y="980.15405"
+           fill="#36566f"
+           font-size="35.098px"
+           font-weight="500"
+           text-anchor="middle"
+           font-style="italic"
+           font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+           id="text108"
+           style="stroke-width:1.16993"><tspan
+             x="1550.1377"
+             dy="0"
+             id="tspan106"
+             style="stroke-width:1.16993">Λₜ, Sₜ</tspan></text>
+      </g>
+      <g
+         id="opportunity-stock">
+        <rect
+           x="330"
+           y="835"
+           width="330"
+           height="170"
+           rx="22"
+           fill="#F3F7F8"
+           stroke="#3B6F73"
+           stroke-width="3"
+           id="rect111" />
+        <text
+           x="495"
+           y="874"
+           fill="#17212B"
+           font-size="25"
+           font-weight="700"
+           text-anchor="middle"
+           id="text115"><tspan
+             x="495"
+             dy="0"
+             id="tspan113">Opportunity stock</tspan></text>
+        <line
+           x1="495"
+           y1="895"
+           x2="495"
+           y2="985"
+           stroke="#D7E0E7"
+           stroke-width="2"
+           id="line117" />
+        <text
+           x="412"
+           y="927"
+           fill="#52606D"
+           font-size="24"
+           font-weight="400"
+           text-anchor="middle"
+           id="text121"><tspan
+             x="412"
+             dy="0"
+             id="tspan119">Removable</tspan></text>
+        <text
+           x="578"
+           y="927"
+           fill="#52606D"
+           font-size="24"
+           font-weight="400"
+           text-anchor="middle"
+           id="text125"><tspan
+             x="578"
+             dy="0"
+             id="tspan123">Persistent</tspan></text>
+        <text
+           x="412"
+           y="970"
+           fill="#4F7487"
+           font-size="30"
+           text-anchor="middle"
+           font-family="DejaVu Serif, serif"
+           id="text131"><tspan
+             id="tspan127">R</tspan><tspan
+             baseline-shift="sub"
+             font-size="21.599999999999998"
+             id="tspan129">t</tspan></text>
+        <text
+           x="578"
+           y="970"
+           fill="#4F7487"
+           font-size="30"
+           text-anchor="middle"
+           font-family="DejaVu Serif, serif"
+           id="text137"><tspan
+             id="tspan133">P</tspan><tspan
+             baseline-shift="sub"
+             font-size="21.599999999999998"
+             id="tspan135">t</tspan></text>
+      </g>
+      <text
+         x="1040.3025"
+         y="978.40485"
+         fill="#4f7487"
+         font-size="31.347px"
+         text-anchor="middle"
+         font-family="DejaVu Serif, serif"
+         id="text158"
+         style="stroke-width:1.08093"><tspan
+           id="tspan140"
+           style="stroke-width:1.08093">E</tspan><tspan
+           baseline-shift="sub"
+           font-size="22.5698px"
+           id="tspan142"
+           style="stroke-width:1.16841">t</tspan><tspan
+           id="tspan144"
+           style="stroke-width:1.08093">= L</tspan><tspan
+           baseline-shift="sub"
+           font-size="22.5698px"
+           id="tspan146"
+           style="stroke-width:1.16841">t</tspan><tspan
+           id="tspan148"
+           style="stroke-width:1.08093">Γ(R</tspan><tspan
+           baseline-shift="sub"
+           font-size="22.5698px"
+           id="tspan150"
+           style="stroke-width:1.16841">t</tspan><tspan
+           id="tspan152"
+           style="stroke-width:1.08093">, P</tspan><tspan
+           baseline-shift="sub"
+           font-size="22.5698px"
+           id="tspan154"
+           style="stroke-width:1.16841">t</tspan><tspan
+           id="tspan156"
+           style="stroke-width:1.08093">)</tspan></text>
+      <g
+         id="danger-per-encounter">
+        <rect
+           x="750"
+           y="135"
+           width="510"
+           height="490"
+           rx="22"
+           fill="#EDF4F7"
+           stroke="#4F7487"
+           stroke-width="3"
+           id="rect160" />
+        <text
+           x="1005"
+           y="177"
+           fill="#17212B"
+           font-size="30"
+           font-weight="700"
+           text-anchor="middle"
+           id="text164"><tspan
+             x="1005"
+             dy="0"
+             id="tspan162">Danger per encounter</tspan></text>
+        <text
+           x="1009.0703"
+           y="225.33318"
+           fill="#4f7487"
+           font-size="44.0385px"
+           text-anchor="middle"
+           font-family="DejaVu Serif, serif"
+           id="text170"
+           style="stroke-width:1.42059"><tspan
+             id="tspan166"
+             style="stroke-width:1.42059">h</tspan><tspan
+             baseline-shift="sub"
+             font-size="31.7076px"
+             id="tspan168"
+             style="stroke-width:1.91389">t</tspan></text>
+        <g
+           id="optional-safety-reach-inset">
+          <rect
+             x="773.78912"
+             y="250.01872"
+             width="467.09436"
+             height="344.96255"
+             rx="16.607801"
+             fill="#ffffff"
+             stroke="#4f7487"
+             stroke-width="2.0134"
+             stroke-dasharray="10, 8"
+             id="rect172" />
+          <text
+             x="1005"
+             y="282"
+             fill="#52606D"
+             font-size="23"
+             font-weight="400"
+             text-anchor="middle"
+             id="text176"><tspan
+               x="1005"
+               dy="0"
+               id="tspan174">Safety-reach comparison only</tspan></text>
+          <g
+             id="frontier-danger"
+             transform="translate(1.1012869,-13.215443)">
+            <rect
+               x="810"
+               y="310"
+               width="195"
+               height="88"
+               rx="12"
+               fill="#edf4f7"
+               stroke="#4f7487"
+               stroke-width="2"
+               id="rect178" />
+            <text
+               x="907.5"
+               y="341"
+               fill="#17212b"
+               font-size="24px"
+               font-weight="700"
+               text-anchor="middle"
+               id="text182"><tspan
+                 x="907.5"
+                 dy="0"
+                 id="tspan180">Frontier</tspan></text>
+            <text
+               x="906.80469"
+               y="383.19476"
+               fill="#4f7487"
+               font-size="33.951px"
+               text-anchor="middle"
+               font-family="DejaVu Serif, serif"
+               id="text190"
+               style="stroke-width:1.25744"><tspan
+                 id="tspan184"
+                 style="stroke-width:1.25744">h</tspan><tspan
+                 baseline-shift="super"
+                 font-size="24.4447px"
+                 id="tspan186"
+                 style="stroke-width:1.58117">R</tspan><tspan
+                 baseline-shift="sub"
+                 font-size="24.4447px"
+                 id="tspan188"
+                 style="stroke-width:1.58117">t</tspan></text>
+          </g>
+          <g
+             id="persistent-danger"
+             transform="translate(1.1012869,-13.215443)">
+            <rect
+               x="810"
+               y="450"
+               width="195"
+               height="88"
+               rx="12"
+               fill="#edf4f7"
+               stroke="#4f7487"
+               stroke-width="2"
+               id="rect193" />
+            <text
+               x="907.5"
+               y="481"
+               fill="#17212b"
+               font-size="24px"
+               font-weight="700"
+               text-anchor="middle"
+               id="text197"><tspan
+                 x="907.5"
+                 dy="0"
+                 id="tspan195">Persistent</tspan></text>
+            <text
+               x="905.30658"
+               y="522.87665"
+               fill="#4f7487"
+               font-size="33.6034px"
+               text-anchor="middle"
+               font-family="DejaVu Serif, serif"
+               id="text205"
+               style="stroke-width:1.24457"><tspan
+                 id="tspan199"
+                 style="stroke-width:1.24457">h</tspan><tspan
+                 baseline-shift="super"
+                 font-size="24.1945px"
+                 id="tspan201"
+                 style="stroke-width:1.54896">P</tspan><tspan
+                 baseline-shift="sub"
+                 font-size="24.1945px"
+                 id="tspan203"
+                 style="stroke-width:1.54896">t</tspan></text>
+          </g>
+          <g
+             id="selection-weight"
+             transform="translate(1.1012869,-13.215443)">
+            <rect
+               x="1050"
+               y="372"
+               width="150"
+               height="95"
+               rx="12"
+               fill="#f3f7f8"
+               stroke="#3b6f73"
+               stroke-width="2"
+               id="rect208" />
+            <text
+               x="1125"
+               y="405"
+               fill="#17212b"
+               font-size="23px"
+               font-weight="700"
+               text-anchor="middle"
+               id="text212"><tspan
+                 x="1125"
+                 dy="0"
+                 id="tspan210">Selection</tspan></text>
+            <text
+               x="1125.0078"
+               y="438.84921"
+               fill="#4f7487"
+               font-size="35.7424px"
+               text-anchor="middle"
+               font-family="DejaVu Serif, serif"
+               id="text218"
+               style="stroke-width:1.2325"><tspan
+                 id="tspan214"
+                 style="stroke-width:1.2325">w</tspan><tspan
+                 baseline-shift="sub"
+                 font-size="25.7345px"
+                 id="tspan216"
+                 style="stroke-width:1.51905">P,t</tspan></text>
+          </g>
+          <g
+             id="reach-mixture-connectors"
+             transform="translate(1.1012869,-13.215443)">
+            <path
+               id="frontier-to-mixture"
+               d="m 1005.8722,354.49991 39.4793,32.32676"
+               fill="none"
+               stroke="#17212b"
+               stroke-width="4"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               stroke-dasharray="12, 10"
+               marker-end="url(#arrowhead)"
+               sodipodi:nodetypes="cc" />
+            <path
+               id="persistent-to-mixture"
+               d="m 1005.3419,493.19271 40.4873,-32.53887"
+               fill="none"
+               stroke="#17212b"
+               stroke-width="4"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               stroke-dasharray="12, 10"
+               marker-end="url(#arrowhead)"
+               sodipodi:nodetypes="cc" />
+            <path
+               id="selection-to-encounter-danger"
+               d="m 1125,467 v 76.15954"
+               fill="none"
+               stroke="#17212b"
+               stroke-width="4"
+               stroke-linecap="round"
+               stroke-linejoin="round"
+               stroke-dasharray="12, 10"
+               marker-end="url(#arrowhead)"
+               sodipodi:nodetypes="cc" />
+          </g>
+          <text
+             x="1019.7054"
+             y="571.70563"
+             fill="#4f7487"
+             font-size="31.3448px"
+             text-anchor="middle"
+             font-family="DejaVu Serif, serif"
+             id="text249"
+             style="stroke-width:1.20557"><tspan
+               id="tspan225"
+               style="stroke-width:1.20557">h</tspan><tspan
+               baseline-shift="sub"
+               font-size="22.5683px"
+               id="tspan227"
+               style="stroke-width:1.4534">t</tspan><tspan
+               id="tspan229"
+               style="stroke-width:1.20557">= (1 − w</tspan><tspan
+               baseline-shift="sub"
+               font-size="22.5683px"
+               id="tspan231"
+               style="stroke-width:1.4534">P,t</tspan><tspan
+               id="tspan233"
+               style="stroke-width:1.20557">)h</tspan><tspan
+               baseline-shift="super"
+               font-size="22.5683px"
+               id="tspan235"
+               style="stroke-width:1.4534">R</tspan><tspan
+               baseline-shift="sub"
+               font-size="22.5683px"
+               id="tspan237"
+               style="stroke-width:1.4534">t</tspan><tspan
+               id="tspan239"
+               style="stroke-width:1.20557">+ w</tspan><tspan
+               baseline-shift="sub"
+               font-size="22.5683px"
+               id="tspan241"
+               style="stroke-width:1.4534">P,t</tspan><tspan
+               id="tspan243"
+               style="stroke-width:1.20557">h</tspan><tspan
+               baseline-shift="super"
+               font-size="22.5683px"
+               id="tspan245"
+               style="stroke-width:1.4534">P</tspan><tspan
+               baseline-shift="sub"
+               font-size="22.5683px"
+               id="tspan247"
+               style="stroke-width:1.4534">t</tspan></text>
+        </g>
+      </g>
+    </g>
+    <g
+       id="architecture-labels">
+      <text
+         x="190"
+         y="151.55745"
+         fill="#52606d"
+         font-size="26px"
+         font-weight="400"
+         text-anchor="middle"
+         id="text258"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Arial, Helvetica, sans-serif;-inkscape-font-specification:'Arial, Helvetica, sans-serif';white-space:pre;inline-size:154.625;display:inline"
+         transform="translate(-2.7923506,7.3425682)"
+         xml:space="preserve"><tspan
+           x="190"
+           y="151.55745"
+           id="tspan15200">Autonomous<tspan
+   y="151.55745"
+   id="tspan15202"> </tspan></tspan><tspan
+           x="190"
+           y="184.12061"
+           id="tspan15208">safety <tspan
+   style="font-style:italic"
+   id="tspan15204">q</tspan><tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan15206">aut</tspan></tspan></text>
+      <text
+         x="455"
+         y="363"
+         fill="#52606d"
+         font-size="24px"
+         font-weight="400"
+         text-anchor="end"
+         id="text264"><tspan
+           x="455"
+           dy="0"
+           id="tspan260">θ - capability-</tspan><tspan
+           x="455"
+           dy="29.280001"
+           id="tspan262">linked safety</tspan></text>
+      <text
+         x="307.27478"
+         y="728.25964"
+         fill="#52606d"
+         font-size="25px"
+         font-weight="400"
+         text-anchor="start"
+         id="text270"><tspan
+           x="307.27478"
+           dy="0"
+           id="tspan266">κ - opportunity</tspan><tspan
+           x="307.27478"
+           dy="30.5"
+           id="tspan268">creation</tspan></text>
+      <text
+         x="844.65027"
+         y="739.89874"
+         fill="#52606d"
+         font-size="25px"
+         font-weight="400"
+         text-anchor="middle"
+         id="text274"><tspan
+           x="844.65027"
+           dy="0"
+           id="tspan272">ψ - exposure growth</tspan></text>
+      <path
+         id="stock-to-selection"
+         d="M 630,835 V 675 h 670 V 420 l -92.4131,-0.11404"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-dasharray="12, 10"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="ccccc" />
+      <text
+         x="1010"
+         y="660"
+         fill="#52606D"
+         font-size="25"
+         font-weight="400"
+         text-anchor="middle"
+         id="text279"><tspan
+           x="1010"
+           dy="0"
+           id="tspan277">Stock determines selection</tspan></text>
+      <path
+         id="safety-to-frontier-danger"
+         d="m 630,205 h 55 v 149 l 58.92279,-0.27532"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="cccc" />
+      <path
+         id="safety-reach-to-persistent-danger"
+         d="m 630,248 h 25 v 246 h 148.39228"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="4"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         stroke-dasharray="12, 10"
+         marker-end="url(#arrowhead)"
+         sodipodi:nodetypes="cccc" />
+      <text
+         x="619.07208"
+         y="425.77039"
+         fill="#52606d"
+         font-size="27px"
+         text-anchor="middle"
+         font-family="DejaVu Serif, serif"
+         id="text287"><tspan
+           id="tspan283">a</tspan><tspan
+           baseline-shift="sub"
+           font-size="19.44px"
+           id="tspan285">tr</tspan></text>
+      <text
+         x="615.18695"
+         y="375.57666"
+         fill="#52606d"
+         font-size="22px"
+         font-weight="400"
+         text-anchor="middle"
+         id="text291"><tspan
+           sodipodi:role="line"
+           id="tspan1577"
+           x="615.18695"
+           y="375.57666"><tspan
+             x="615.18695"
+             dy="0"
+             id="tspan289">Safety</tspan></tspan><tspan
+           sodipodi:role="line"
+           id="tspan1579"
+           x="615.18695"
+           y="403.07666"><tspan
+             x="615.18695"
+             id="tspan1581">reach</tspan></tspan></text>
+      <text
+         x="444.34473"
+         y="1099.6743"
+         fill="#52606d"
+         font-size="25px"
+         font-weight="400"
+         text-anchor="start"
+         id="text295"
+         style="font-size:26.6667px"><tspan
+           x="444.34473"
+           dy="0"
+           id="tspan293"
+           style="font-size:26.6667px">Core accounting</tspan></text>
+      <text
+         x="951.65717"
+         y="1101.6211"
+         fill="#52606d"
+         font-size="25px"
+         font-weight="400"
+         text-anchor="start"
+         id="text299"
+         style="font-size:26.6667px"><tspan
+           x="951.65717"
+           dy="0"
+           id="tspan297"
+           style="font-size:26.6667px">Family-specific mechanisms</tspan></text>
+    </g>
+  </g>
+  <g
+     id="step-order"
+     inkscape:groupmode="layer"
+     inkscape:label="B Within-step ordering">
+    <text
+       x="59.327637"
+       y="1220.3229"
+       fill="#17212b"
+       font-size="35px"
+       font-weight="700"
+       id="text303">B</text>
+    <text
+       x="107.32764"
+       y="1220.3229"
+       fill="#17212b"
+       font-size="31px"
+       font-weight="700"
+       id="text305">Within-step ordering in the retained stock family</text>
+    <g
+       id="state-at-start"
+       class="node"
+       transform="translate(-4.6723647,-99.677113)">
+      <rect
+         x="70"
+         y="1370"
+         width="270"
+         height="155"
+         rx="22"
+         fill="#f7f8fa"
+         stroke="#4f7487"
+         stroke-width="3"
+         id="rect307" />
+      <text
+         x="205"
+         y="1413"
+         fill="#17212b"
+         font-size="25px"
+         font-weight="700"
+         text-anchor="middle"
+         id="text311"><tspan
+           x="205"
+           dy="0"
+           id="tspan309">State at step start</tspan></text>
+      <text
+         x="205"
+         y="1451.25"
+         fill="#52606d"
+         font-size="25px"
+         font-weight="400"
+         text-anchor="middle"
+         id="text315"><tspan
+           x="205"
+           dy="0"
+           id="tspan313">New stock created</tspan></text>
+      <text
+         x="201.72951"
+         y="1498.6471"
+         fill="#4f7487"
+         font-size="37.3337px"
+         font-weight="500"
+         text-anchor="middle"
+         font-style="italic"
+         font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+         id="text319"
+         style="stroke-width:1.38273"><tspan
+           x="201.72951"
+           dy="0"
+           id="tspan317"
+           style="stroke-width:1.38273">Xₜ</tspan></text>
+    </g>
+    <g
+       id="exposure-and-hazard"
+       class="node"
+       transform="translate(-4.6723647,-99.677113)">
+      <rect
+         x="405"
+         y="1370"
+         width="270"
+         height="155"
+         rx="22"
+         fill="#f8e9e5"
+         stroke="#a64b3e"
+         stroke-width="3"
+         id="rect322" />
+      <text
+         x="540"
+         y="1443.1801"
+         fill="#17212b"
+         font-size="27px"
+         font-weight="700"
+         text-anchor="middle"
+         id="text328"><tspan
+           x="540"
+           dy="0"
+           id="tspan324">Exposure and</tspan><tspan
+           x="540"
+           dy="31.32"
+           id="tspan326">hazard</tspan></text>
+    </g>
+    <g
+       id="survive-or-absorb"
+       class="node"
+       transform="translate(-4.6723647,-99.677113)">
+      <rect
+         x="740"
+         y="1370"
+         width="270"
+         height="155"
+         rx="22"
+         fill="#f7f8fa"
+         stroke="#4f7487"
+         stroke-width="3"
+         id="rect331" />
+      <text
+         x="875"
+         y="1443.1801"
+         fill="#17212b"
+         font-size="27px"
+         font-weight="700"
+         text-anchor="middle"
+         id="text337"><tspan
+           x="875"
+           dy="0"
+           id="tspan333">Survive or</tspan><tspan
+           x="875"
+           dy="31.32"
+           id="tspan335">absorb</tspan></text>
+    </g>
+    <g
+       id="remediation"
+       class="node"
+       transform="translate(-4.6723647,-99.677113)">
+      <rect
+         x="1075"
+         y="1370"
+         width="310"
+         height="155"
+         rx="22"
+         fill="#fbf7ef"
+         stroke="#c69a52"
+         stroke-width="3"
+         id="rect340" />
+      <text
+         x="1230"
+         y="1434.26"
+         fill="#17212b"
+         font-size="28px"
+         font-weight="700"
+         text-anchor="middle"
+         id="text344"><tspan
+           x="1230"
+           dy="0"
+           id="tspan342">Remediation</tspan></text>
+      <text
+         x="1230"
+         y="1474.9399"
+         fill="#52606d"
+         font-size="25px"
+         font-weight="400"
+         text-anchor="middle"
+         id="text348"><tspan
+           x="1230"
+           dy="0"
+           id="tspan346">Surviving paths only</tspan></text>
+    </g>
+    <g
+       id="next-step-state"
+       class="node"
+       transform="translate(-4.6723647,-99.677113)">
+      <rect
+         x="1450"
+         y="1370"
+         width="295"
+         height="155"
+         rx="22"
+         fill="#f7f8fa"
+         stroke="#4f7487"
+         stroke-width="3"
+         id="rect351" />
+      <text
+         x="1597.5"
+         y="1437.84"
+         fill="#17212b"
+         font-size="27px"
+         font-weight="700"
+         text-anchor="middle"
+         id="text355"><tspan
+           x="1597.5"
+           dy="0"
+           id="tspan353">Next-step state</tspan></text>
+      <text
+         x="1607.7729"
+         y="1487.235"
+         fill="#4f7487"
+         font-size="39.3309px"
+         font-weight="500"
+         text-anchor="middle"
+         font-style="italic"
+         font-family="STIX Two Math, Cambria Math, DejaVu Serif, serif"
+         id="text359"
+         style="stroke-width:1.35624"><tspan
+           x="1607.7729"
+           dy="0"
+           id="tspan357"
+           style="stroke-width:1.35624">Xₜ₊₁</tspan></text>
+    </g>
+    <g
+       id="step-order-connectors"
+       transform="translate(-4.6723647,-99.677113)">
+      <path
+         id="step-order-1"
+         d="m 339.76733,1447.5 h 57.43835"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="3.76014"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="step-order-2"
+         d="m 674.79836,1447.5 h 58.44656"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="3.793"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="step-order-3"
+         d="m 1009.7518,1447.5 h 56.9343"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="3.74361"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+      <path
+         id="step-order-4"
+         d="m 1384.7518,1447.5 h 56.9343"
+         fill="none"
+         stroke="#17212b"
+         stroke-width="3.74361"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         marker-end="url(#arrowhead)" />
+    </g>
+    <text
+       x="481.04465"
+       y="1477.5356"
+       fill="#a64b3e"
+       font-size="28px"
+       font-weight="700"
+       text-anchor="middle"
+       id="text369"><tspan
+         x="481.04465"
+         dy="0"
+         id="tspan367"
+         style="fill:#050303;fill-opacity:1">Current-step hazard is incurred before same-step remediation.</tspan></text>
+  </g>
+  <metadata
+     id="metadata1888">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Capability, safety clocks, exposure, persistence and safety reach</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

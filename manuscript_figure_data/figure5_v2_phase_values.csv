@@ -1,0 +1,9 @@
+encounter_law,endpoint,g,probability_percent,lower_percent,upper_percent,source_csv,case_id
+independent,terminal,0.04,13.3962369428152600,13.3962369427286500,13.3962369429018700,sc_a2/outputs/terminal_bounds.csv,g0.04_theta1.5_psi0.7_independent_q0.03
+independent,terminal,0.08,100.0,100.0,100.0,sc_a2/outputs/terminal_bounds.csv,g0.08_theta1.5_psi0.7_independent_q0.03
+independent,destination,0.04,8.9720664515198900,8.9720664515198900,8.9720664515198900,sc_a2/outputs/endpoints.csv,g0.04_theta1.5_psi0.7_independent_q0.03
+independent,destination,0.08,9.5023827750098100,9.5023827750098100,9.5023827750098100,sc_a2/outputs/endpoints.csv,g0.08_theta1.5_psi0.7_independent_q0.03
+perfect_common,terminal,0.04,0.2803566126781000,0.2803566126282400,0.2803566127279600,sc_a2/outputs/terminal_bounds.csv,g0.04_theta1.5_psi0.7_perfect_common_q0.03
+perfect_common,terminal,0.08,0.1989291938172600,0.1989291937673600,0.1989291938671600,sc_a2/outputs/terminal_bounds.csv,g0.08_theta1.5_psi0.7_perfect_common_q0.03
+perfect_common,destination,0.04,0.2788875254205100,0.2788875254205100,0.2788875254205100,sc_a2/outputs/endpoints.csv,g0.04_theta1.5_psi0.7_perfect_common_q0.03
+perfect_common,destination,0.08,0.1938914686352700,0.1938914686352700,0.1938914686352700,sc_a2/outputs/endpoints.csv,g0.08_theta1.5_psi0.7_perfect_common_q0.03

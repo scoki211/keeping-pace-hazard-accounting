@@ -1,0 +1,5 @@
+{
+  "head": "361a514ceaca1b1a8a940008f3a403fd8359cb8d\n",
+  "status": " M REPLICATION_MANIFEST.json\n M replication/prepare_outputs.py\n M replication/verify_retained.py\n?? environment.yml\n?? manuscript_figure_data/figure1_causal_architecture_v4.svg\n?? manuscript_figure_data/final_artwork/\n?? release/\n?? replication/render_original_figures.py\n?? replication/replay_profiles_complete.py\n?? requirements-validation-environment.txt\n",
+  "remotes": ""
+}

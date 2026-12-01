@@ -1,0 +1,1515 @@
+[
+  {
+    "check_id": "inventory.F2",
+    "table": "supplement_table_1",
+    "declared": [
+      12,
+      1200
+    ],
+    "independent_value": [
+      12,
+      1200
+    ],
+    "source": "F2 frozen config cells/horizon;M2 complete case comparisons",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.G2",
+    "table": "supplement_table_1",
+    "declared": [
+      14,
+      1599
+    ],
+    "independent_value": [
+      14,
+      1599
+    ],
+    "source": "G2 frozen config cells/horizon;M2 complete case comparisons",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.H2",
+    "table": "supplement_table_1",
+    "declared": [
+      7,
+      1200
+    ],
+    "independent_value": [
+      7,
+      1200
+    ],
+    "source": "H2 frozen config cells/horizon;M2 complete case comparisons",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.I2",
+    "table": "supplement_table_1",
+    "declared": [
+      3,
+      80
+    ],
+    "independent_value": [
+      3,
+      80
+    ],
+    "source": "I2 frozen config cells/horizon;M2 complete case comparisons",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.J2",
+    "table": "supplement_table_1",
+    "declared": [
+      3,
+      80
+    ],
+    "independent_value": [
+      3,
+      80
+    ],
+    "source": "J2 frozen config cells/horizon;M2 complete case comparisons",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.A1",
+    "table": "supplement_table_1",
+    "declared": [
+      144,
+      12
+    ],
+    "independent_value": [
+      144,
+      12
+    ],
+    "source": "SC-A1 independent Cartesian enumeration;M3",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.A2",
+    "table": "supplement_table_1",
+    "declared": [
+      252,
+      12,
+      4,
+      12
+    ],
+    "independent_value": [
+      252,
+      12,
+      4,
+      12
+    ],
+    "source": "SC-A2 frozen config,overlapping review slice kept separate",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.A2.endpoints",
+    "table": "supplement_table_1",
+    "declared": 840,
+    "independent_value": 840,
+    "source": "M3 newly produced endpoint rows",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.logistic",
+    "table": "supplement_table_1",
+    "declared": 36,
+    "independent_value": 36,
+    "source": "SC-A4 independent grid",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "inventory.profiles_reach",
+    "table": "supplement_table_1",
+    "declared": [
+      84,
+      504
+    ],
+    "independent_value": [
+      84,
+      504
+    ],
+    "source": "Original grids and M3/M4 generated IDs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.ALPHA",
+    "table": "supplement_table_2",
+    "declared": 0.7,
+    "independent_value": 0.7,
+    "source": "absorption_dynamics.py literal ALPHA;exact_g.py direct delegation",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.M0",
+    "table": "supplement_table_2",
+    "declared": 20,
+    "independent_value": 20,
+    "source": "absorption_dynamics.py literal M0;exact_g.py direct delegation",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.KAPPA",
+    "table": "supplement_table_2",
+    "declared": 0.8,
+    "independent_value": 0.8,
+    "source": "absorption_dynamics.py literal KAPPA;exact_g.py direct delegation",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.BARRIER_QUANTILE",
+    "table": "supplement_table_2",
+    "declared": 0.9999,
+    "independent_value": 0.9999,
+    "source": "absorption_dynamics.py literal BARRIER_QUANTILE;exact_g.py direct delegation",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.barrier.rounding",
+    "table": "supplement_table_2",
+    "declared": "517947.4679232027",
+    "independent_value": "517947.4679232027",
+    "source": "Independent evaluation of frozen quantile expression;not a simulation",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.barrier.main",
+    "table": "main_table_2",
+    "declared": "517947.47",
+    "independent_value": "517947.47",
+    "source": "Same exact expression,main Table2 printed precision",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "shared.h_reference",
+    "table": "supplement_table_2",
+    "declared": true,
+    "independent_value": true,
+    "source": "Implied reference hazard;approximately1e-4,not independently specified",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.horizons_onsets",
+    "table": "supplement_table_2",
+    "declared": [
+      1200,
+      200,
+      1200,
+      200,
+      1599
+    ],
+    "independent_value": [
+      1200,
+      200,
+      1200,
+      200,
+      1599
+    ],
+    "source": "F2/H2/G2 frozen config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.prehistory",
+    "table": "supplement_table_2",
+    "declared": 0.02,
+    "independent_value": 0.02,
+    "source": "F2 prehistory_g",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.freeze_growth_safety",
+    "table": "supplement_table_2",
+    "declared": [
+      0.0,
+      0.009902102579427792
+    ],
+    "independent_value": [
+      0.0,
+      0.009902102579427792
+    ],
+    "source": "Frozen F2 representative,all freeze cells share these rates",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.beta",
+    "table": "supplement_table_2",
+    "declared": 0.006931471805599453,
+    "independent_value": 0.006931471805599453,
+    "source": "F2 beta target;original matched-rate guard",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.arrivals",
+    "table": "supplement_table_2",
+    "declared": [
+      1,
+      200
+    ],
+    "independent_value": [
+      1,
+      200
+    ],
+    "source": "F2 steady arrivals config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.dyadic",
+    "table": "supplement_table_2",
+    "declared": [
+      200,
+      50
+    ],
+    "independent_value": [
+      200,
+      50
+    ],
+    "source": "F2 D/E integer schedule",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.critical",
+    "table": "supplement_table_2",
+    "declared": [
+      [
+        100,
+        1,
+        100
+      ],
+      [
+        100,
+        2,
+        100
+      ]
+    ],
+    "independent_value": [
+      [
+        100,
+        1,
+        100
+      ],
+      [
+        100,
+        2,
+        100
+      ]
+    ],
+    "source": "F2 critical residual schedules",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.otherloads",
+    "table": "supplement_table_2",
+    "declared": [
+      1,
+      4,
+      2
+    ],
+    "independent_value": [
+      1,
+      4,
+      2
+    ],
+    "source": "F2 one/constant/polynomial specs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.growth_slice",
+    "table": "supplement_table_2",
+    "declared": [
+      0.01,
+      0.019902102579427792
+    ],
+    "independent_value": [
+      0.01,
+      0.019902102579427792
+    ],
+    "source": "F2 growing corroboration config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.q_rounded",
+    "table": "main_table_2",
+    "declared": [
+      "0.0099",
+      "0.0198"
+    ],
+    "independent_value": [
+      "0.0099",
+      "0.0198"
+    ],
+    "source": "Native rates rounded to4decimals",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.Hshares",
+    "table": "supplement_table_2",
+    "declared": [
+      1.0,
+      0.5,
+      0.0
+    ],
+    "independent_value": [
+      1.0,
+      0.5,
+      0.0
+    ],
+    "source": "H2 fixed shares in declared matched order",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "found.Hhalving",
+    "table": "supplement_table_2",
+    "declared": [
+      200,
+      100,
+      50
+    ],
+    "independent_value": [
+      200,
+      100,
+      50
+    ],
+    "source": "H2 declining schedules",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.polynomial_degrees",
+    "table": "supplement_table_2",
+    "declared": [
+      0,
+      1,
+      2
+    ],
+    "independent_value": [
+      0,
+      1,
+      2
+    ],
+    "source": "G2 polynomial cell specs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.polycut_rate",
+    "table": "supplement_table_2",
+    "declared": [
+      [
+        100,
+        101,
+        0.0,
+        0.019804205158855583
+      ],
+      [
+        100,
+        101,
+        0.0,
+        0.019804205158855583
+      ],
+      [
+        100,
+        101,
+        0.0,
+        0.019804205158855583
+      ]
+    ],
+    "independent_value": [
+      [
+        100,
+        101,
+        0.0,
+        0.019804205158855583
+      ],
+      [
+        100,
+        101,
+        0.0,
+        0.019804205158855583
+      ],
+      [
+        100,
+        101,
+        0.0,
+        0.019804205158855583
+      ]
+    ],
+    "source": "All3G2 polynomial frozen cells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.polyarrival",
+    "table": "supplement_table_2",
+    "declared": [
+      [
+        100,
+        1
+      ],
+      [
+        100,
+        1
+      ],
+      [
+        100,
+        1
+      ]
+    ],
+    "independent_value": [
+      [
+        100,
+        1
+      ],
+      [
+        100,
+        1
+      ],
+      [
+        100,
+        1
+      ]
+    ],
+    "source": "G2 arrivals",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.epsilon",
+    "table": "supplement_table_2",
+    "declared": 1e-12,
+    "independent_value": 1e-12,
+    "source": "Constant-series remainder cutoff only",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.DecimalPrecision",
+    "table": "supplement_table_2",
+    "declared": true,
+    "independent_value": true,
+    "source": "Original source default24digits",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.other_rate.A",
+    "table": "supplement_table_2",
+    "declared": [
+      0.019804205158855583,
+      0.019804205158855583
+    ],
+    "independent_value": [
+      0.019804205158855583,
+      0.019804205158855583
+    ],
+    "source": "G2 locked Acells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.other_rate.B",
+    "table": "supplement_table_2",
+    "declared": [
+      0.019804205158855583,
+      0.019804205158855583
+    ],
+    "independent_value": [
+      0.019804205158855583,
+      0.019804205158855583
+    ],
+    "source": "G2 locked Bcells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.other_rate.C",
+    "table": "supplement_table_2",
+    "declared": [
+      0.019804205158855583,
+      0.014853153869141687,
+      0.01237762822428474
+    ],
+    "independent_value": [
+      0.019804205158855583,
+      0.014853153869141687,
+      0.01237762822428474
+    ],
+    "source": "G2 locked Ccells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.other_rate.E",
+    "table": "supplement_table_2",
+    "declared": [
+      0.009902102579427792,
+      0.009902102579427792
+    ],
+    "independent_value": [
+      0.009902102579427792,
+      0.009902102579427792
+    ],
+    "source": "G2 locked Ecells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.other_rate.F",
+    "table": "supplement_table_2",
+    "declared": [
+      0.0,
+      0.0
+    ],
+    "independent_value": [
+      0.0,
+      0.0
+    ],
+    "source": "G2 locked Fcells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "G.Fcuts",
+    "table": "supplement_table_2",
+    "declared": [
+      [
+        21,
+        1
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "independent_value": [
+      [
+        21,
+        1
+      ],
+      [
+        21,
+        1
+      ]
+    ],
+    "source": "G2 finite exposure timing constructions",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "stock.I2",
+    "table": "supplement_table_3",
+    "declared": [
+      0.7,
+      0.8,
+      12,
+      80,
+      1e-12,
+      18
+    ],
+    "independent_value": [
+      0.7,
+      0.8,
+      12,
+      80,
+      1e-12,
+      18
+    ],
+    "source": "I2 frozen config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "stock.J2",
+    "table": "supplement_table_3",
+    "declared": [
+      0.7,
+      0.8,
+      12,
+      80,
+      1e-12,
+      18
+    ],
+    "independent_value": [
+      0.7,
+      0.8,
+      12,
+      80,
+      1e-12,
+      18
+    ],
+    "source": "J2 frozen config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "stock.I2rates",
+    "table": "supplement_table_3",
+    "declared": [
+      0.0,
+      0.0,
+      0.04
+    ],
+    "independent_value": [
+      0.0,
+      0.0,
+      0.04
+    ],
+    "source": "I2 autonomous safety cells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "stock.J2rates",
+    "table": "supplement_table_3",
+    "declared": 0.0,
+    "independent_value": 0.0,
+    "source": "J2 q fixed",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "stock.J2quotas",
+    "table": "supplement_table_3",
+    "declared": [
+      1,
+      4,
+      1
+    ],
+    "independent_value": [
+      1,
+      4,
+      1
+    ],
+    "source": "J2 retained3cells",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "stock.J2qualification",
+    "table": "supplement_table_3",
+    "declared": 4,
+    "independent_value": 4,
+    "source": "Frozen historical qualification,not fourth retained case",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.common.A1",
+    "table": "supplement_table_4",
+    "declared": [
+      0.7,
+      1,
+      1,
+      0.0001,
+      10,
+      0.03,
+      0
+    ],
+    "independent_value": [
+      0.7,
+      1,
+      1,
+      0.0001,
+      10,
+      0.03,
+      0
+    ],
+    "source": "A1 original config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.common.A2",
+    "table": "supplement_table_4",
+    "declared": [
+      0.7,
+      1,
+      1,
+      0.0001,
+      10,
+      0.03,
+      0
+    ],
+    "independent_value": [
+      0.7,
+      1,
+      1,
+      0.0001,
+      10,
+      0.03,
+      0
+    ],
+    "source": "A2 original config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.common.logistic",
+    "table": "supplement_table_4",
+    "declared": [
+      0.7,
+      1,
+      1,
+      0.0001,
+      10,
+      0.03,
+      0
+    ],
+    "independent_value": [
+      0.7,
+      1,
+      1,
+      0.0001,
+      10,
+      0.03,
+      0
+    ],
+    "source": "logistic original config",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.g",
+    "table": "supplement_table_4",
+    "declared": [
+      0.01,
+      0.02,
+      0.03
+    ],
+    "independent_value": [
+      0.01,
+      0.02,
+      0.03
+    ],
+    "source": "SC-A2 grid growth;SC-A1/logistic same grid",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.exemplar",
+    "table": "supplement_table_4",
+    "declared": [
+      0.04,
+      0.08
+    ],
+    "independent_value": [
+      0.04,
+      0.08
+    ],
+    "source": "SC-A2 exemplar grid",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.A1theta",
+    "table": "supplement_table_4",
+    "declared": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5
+    ],
+    "independent_value": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.A2theta",
+    "table": "supplement_table_4",
+    "declared": [
+      0.75,
+      1,
+      1.25,
+      1.5,
+      1.75,
+      2,
+      2.25
+    ],
+    "independent_value": [
+      0.75,
+      1,
+      1.25,
+      1.5,
+      1.75,
+      2,
+      2.25
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.reviewtheta",
+    "table": "supplement_table_4",
+    "declared": 1.5,
+    "independent_value": 1.5,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.controltheta",
+    "table": "supplement_table_4",
+    "declared": [
+      1,
+      1.5
+    ],
+    "independent_value": [
+      1,
+      1.5
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.A1psi",
+    "table": "supplement_table_4",
+    "declared": [
+      0,
+      0.7
+    ],
+    "independent_value": [
+      0,
+      0.7
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.A2psi",
+    "table": "supplement_table_4",
+    "declared": [
+      0,
+      0.35,
+      0.7
+    ],
+    "independent_value": [
+      0,
+      0.35,
+      0.7
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.reviewpsi",
+    "table": "supplement_table_4",
+    "declared": 0.7,
+    "independent_value": 0.7,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.logistictheta",
+    "table": "supplement_table_4",
+    "declared": 1.5,
+    "independent_value": 1.5,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.logisticpsi",
+    "table": "supplement_table_4",
+    "declared": 0.7,
+    "independent_value": 0.7,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.K",
+    "table": "supplement_table_4",
+    "declared": [
+      100,
+      1000,
+      10000
+    ],
+    "independent_value": [
+      100,
+      1000,
+      10000
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.checkpoints",
+    "table": "supplement_table_4",
+    "declared": [
+      400,
+      1000
+    ],
+    "independent_value": [
+      400,
+      1000
+    ],
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.destination",
+    "table": "supplement_table_4",
+    "declared": 6,
+    "independent_value": 6,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.destination_tolerance",
+    "table": "supplement_table_4",
+    "declared": 1e-12,
+    "independent_value": 1e-12,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.DecimalCountPrecision",
+    "table": "supplement_table_4",
+    "declared": 80,
+    "independent_value": 80,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.logisticCountPrecision",
+    "table": "supplement_table_4",
+    "declared": 80,
+    "independent_value": 80,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.boundPadding",
+    "table": "supplement_table_4",
+    "declared": 1e-12,
+    "independent_value": 1e-12,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.pair_atol",
+    "table": "supplement_table_4",
+    "declared": 1e-12,
+    "independent_value": 1e-12,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.pair_rtol",
+    "table": "supplement_table_4",
+    "declared": 1e-10,
+    "independent_value": 1e-10,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.decliningxi",
+    "table": "supplement_table_4",
+    "declared": 0.01,
+    "independent_value": 0.01,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.control_q",
+    "table": "supplement_table_4",
+    "declared": 0,
+    "independent_value": 0,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.control_psi",
+    "table": "supplement_table_4",
+    "declared": 0,
+    "independent_value": 0,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.initial_index",
+    "table": "supplement_table_4",
+    "declared": 0,
+    "independent_value": 0,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.first_exposed",
+    "table": "supplement_table_4",
+    "declared": 1,
+    "independent_value": 1,
+    "source": "Frozen SC-A1/SC-A2/SC-A4 config;M3/M4 full outputs",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "clock.binary64_A1",
+    "table": "supplement_table_4",
+    "declared": true,
+    "independent_value": true,
+    "source": "Original SC-A1 declared count convention,not replaced by Decimal",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.alpha",
+    "table": "supplement_table_5",
+    "declared": 0.7,
+    "independent_value": 0.7,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.M0",
+    "table": "supplement_table_5",
+    "declared": 20,
+    "independent_value": 20,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.kappa",
+    "table": "supplement_table_5",
+    "declared": 0.8,
+    "independent_value": 0.8,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.cap",
+    "table": "supplement_table_5",
+    "declared": 1152921504606846976,
+    "independent_value": 1152921504606846976,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.g0",
+    "table": "supplement_table_5",
+    "declared": 0.02,
+    "independent_value": 0.02,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.qaut",
+    "table": "supplement_table_5",
+    "declared": 0.01,
+    "independent_value": 0.01,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.theta",
+    "table": "supplement_table_5",
+    "declared": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5
+    ],
+    "independent_value": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5
+    ],
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.onset",
+    "table": "supplement_table_5",
+    "declared": 100,
+    "independent_value": 100,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.profiles",
+    "table": "supplement_table_5",
+    "declared": [
+      [
+        0.0,
+        20
+      ],
+      [
+        0.5,
+        40
+      ],
+      [
+        0.75,
+        80
+      ]
+    ],
+    "independent_value": [
+      [
+        0.0,
+        20
+      ],
+      [
+        0.5,
+        40
+      ],
+      [
+        0.75,
+        80
+      ]
+    ],
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.D_eq",
+    "table": "supplement_table_5",
+    "declared": 20,
+    "independent_value": 20,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.E_Q",
+    "table": "supplement_table_5",
+    "declared": 0.16,
+    "independent_value": 0.16,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.T",
+    "table": "supplement_table_5",
+    "declared": 400,
+    "independent_value": 400,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.uptake",
+    "table": "supplement_table_5",
+    "declared": [
+      0,
+      0.5,
+      1
+    ],
+    "independent_value": [
+      0,
+      0.5,
+      1
+    ],
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.birth",
+    "table": "supplement_table_5",
+    "declared": [
+      21,
+      20,
+      1
+    ],
+    "independent_value": [
+      21,
+      20,
+      1
+    ],
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.recoveryatol",
+    "table": "supplement_table_5",
+    "declared": 1e-12,
+    "independent_value": 1e-12,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.recoveryrtol",
+    "table": "supplement_table_5",
+    "declared": 1e-12,
+    "independent_value": 1e-12,
+    "source": "Frozen profile/reach configs;M3/M4 source-recovery and full arrays",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.dq",
+    "table": "supplement_table_5",
+    "declared": [
+      0.008,
+      0.004,
+      0.002
+    ],
+    "independent_value": [
+      0.008,
+      0.004,
+      0.002
+    ],
+    "source": "Independent matched area/duration calculation;capability-only increment0by definition",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "profiles.match_delay",
+    "table": "supplement_table_5",
+    "declared": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "independent_value": [
+      20.0,
+      20.0,
+      20.0
+    ],
+    "source": "Independent window equivalence",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "reach.stock_gamma",
+    "table": "supplement_table_8",
+    "declared": 0.016,
+    "independent_value": 0.016,
+    "source": "Independent asymptotic created-stock exponent;M4all72tail derivations",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "main4.B_C_persistent_no_safety",
+    "table": "main_table_4",
+    "declared": [
+      "0.00800",
+      "0.99203",
+      "zero"
+    ],
+    "independent_value": [
+      "0.00800",
+      "0.99203",
+      "zero"
+    ],
+    "source": "Regenerated I2 endpoint and independent phase certificate",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "main4.D_persistent_safety_growth",
+    "table": "main_table_4",
+    "declared": [
+      "0.00315",
+      "0.99686",
+      "positive"
+    ],
+    "independent_value": [
+      "0.00315",
+      "0.99686",
+      "positive"
+    ],
+    "source": "Regenerated I2 endpoint and independent phase certificate",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "main5.1.maintained_half",
+    "table": "main_table_5",
+    "declared": [
+      "0.0134",
+      "1.3"
+    ],
+    "independent_value": [
+      "0.0134",
+      "1.3"
+    ],
+    "source": "Regenerated SC-A4 finite case,same-theta selector-specific baseline",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "main5.0.uniform_units",
+    "table": "main_table_5",
+    "declared": [
+      "0.0208",
+      "2.1"
+    ],
+    "independent_value": [
+      "0.0208",
+      "2.1"
+    ],
+    "source": "Regenerated SC-A4 finite case,same-theta selector-specific baseline",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "main5.0.maintained_half",
+    "table": "main_table_5",
+    "declared": [
+      "0.959",
+      "61.7"
+    ],
+    "independent_value": [
+      "0.959",
+      "61.7"
+    ],
+    "source": "Regenerated SC-A4 finite case,same-theta selector-specific baseline",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "supp7.A_unit_fully_retirable",
+    "table": "supplement_table_7",
+    "declared": [
+      "0.00120006",
+      "0.99880066",
+      1,
+      12,
+      13
+    ],
+    "independent_value": [
+      "0.00120006",
+      "0.99880066",
+      1,
+      12,
+      13
+    ],
+    "source": "Original M5extraction,validated six retained paths plus explicitly reconstructed frozen qualification",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "supp7.B_fast_fully_retirable",
+    "table": "supplement_table_7",
+    "declared": [
+      "0.00030002",
+      "0.99970003",
+      4,
+      3,
+      4
+    ],
+    "independent_value": [
+      "0.00030002",
+      "0.99970003",
+      4,
+      3,
+      4
+    ],
+    "source": "Original M5extraction,validated six retained paths plus explicitly reconstructed frozen qualification",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "supp7.C_unit_persistent",
+    "table": "supplement_table_7",
+    "declared": [
+      "0.00800040",
+      "0.99203152",
+      1,
+      11,
+      -1
+    ],
+    "independent_value": [
+      "0.00800040",
+      "0.99203152",
+      1,
+      11,
+      -1
+    ],
+    "source": "Original M5extraction,validated six retained paths plus explicitly reconstructed frozen qualification",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  },
+  {
+    "check_id": "supp7.qualification_fast_persistent_capacity_4",
+    "table": "supplement_table_7",
+    "declared": [
+      "0.00800040",
+      "0.99203152",
+      4,
+      3,
+      -1
+    ],
+    "independent_value": [
+      "0.00800040",
+      "0.99203152",
+      4,
+      3,
+      -1
+    ],
+    "source": "Original M5extraction,validated six retained paths plus explicitly reconstructed frozen qualification",
+    "comparison": "exact frozen specification / independently validated output",
+    "outcome": "passed"
+  }
+]

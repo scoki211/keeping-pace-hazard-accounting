@@ -1,0 +1,34 @@
+[
+  {
+    "path": "sc_a1/sources/casper_open_weight.pdf",
+    "sha256": "a70258bbeaaf0a84bc9e4d1a7148575730ec30d103bfdfd3af96d6d1df07c7df"
+  },
+  {
+    "path": "sc_a1/sources/casper_open_weight.txt",
+    "sha256": "2d2bbe030b38897399832251f5efb99b3b14580013c46728c962956adc3fbf8c"
+  },
+  {
+    "path": "sc_a1/sources/comin_hobijn_vintages.pdf",
+    "sha256": "59984e77467298c5b27b9e5b1734c711fc55cf8524445b5498ebbf75766cfe22"
+  },
+  {
+    "path": "sc_a1/sources/comin_hobijn_vintages.txt",
+    "sha256": "f97d1cf32cfebb51f1e28039a8190493053dac104d5e88193d085759e1fb33ec"
+  },
+  {
+    "path": "sc_a1/sources/nappa_patching.pdf",
+    "sha256": "dda3b6f93643b8ce3c20bfa98317b8fe4dbffeeed3f0ec337ecaa2c4379a2ced"
+  },
+  {
+    "path": "sc_a1/sources/nappa_patching.txt",
+    "sha256": "5c470f6a397a63c9160cb4a3b087f8de213072e8ce671382b6153ff3b9ecc34e"
+  },
+  {
+    "path": "sc_a1/sources/trammell_aschenbrenner_2026-01-05.pdf",
+    "sha256": "ed2afa03088c58ecfe7de24f094c996a4afb698ac90746100873b5cca4d92e84"
+  },
+  {
+    "path": "sc_a1/sources/trammell_aschenbrenner_2026-01-05.txt",
+    "sha256": "4421afebc2fd96ec183ffb847651eff943b27222ba6d3af23e5656686a63d2bf"
+  }
+]

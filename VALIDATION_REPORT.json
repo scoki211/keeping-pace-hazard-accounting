@@ -1,0 +1,8 @@
+{
+  "outcome": "passed_standalone_numerical_reproduction",
+  "publication_production": "partially validated",
+  "report": "validation/REPLICATION_VALIDATION_REPORT.md",
+  "environment": "provenance/VALIDATED_ENVIRONMENT.json",
+  "comparisons": "validation/comparison_results.json",
+  "scope": "macOS ARM64 only;all historical/scientific qualifications preserved"
+}

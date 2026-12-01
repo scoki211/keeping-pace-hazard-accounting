@@ -1,0 +1,30 @@
+{
+  "accounts": {
+    "all_reconstruct": true
+  },
+  "architecture_reversal": {
+    "independence_divergent": true,
+    "partial_divergent": true,
+    "perfect_common_convergent": true
+  },
+  "endpoint_ordering": {
+    "ordinary_step_count": 951,
+    "strict_on_ordinary_multitrial_steps": true
+  },
+  "fixed_marginal": {
+    "all_cells_exact": true
+  },
+  "independence_null": {
+    "A1_exact_delegation": true,
+    "A2_exact_delegation": true
+  },
+  "moving_boundary": {
+    "above_convergent": true,
+    "below_divergent": true,
+    "equality_divergent": true
+  },
+  "source_authority": {
+    "h2_sources_are_earned_f2": true,
+    "shared_freeze_E_h_E_exact": true
+  }
+}

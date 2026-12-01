@@ -1,0 +1,58 @@
+[
+  {
+    "figure": 1,
+    "outcome": "passed",
+    "data": "Conceptual architecture and update order reviewed against current manuscript,Table1 and frozen stock update order;no numerical series",
+    "layout": "Author v4 matches current PDF p9;all eight Unicode subscript groups exported as standard SVG spans and visually inspected",
+    "final_artwork": "manuscript_figure_data/figure1_causal_architecture_v4.svg",
+    "manual_step": "Edit the retained final SVG for future diagram changes;old Python generator is an earlier prototype",
+    "evidence": "figure1_final/FONT_ADAPTATION.json"
+  },
+  {
+    "figure": 2,
+    "outcome": "partially validated",
+    "data": "F2 retained input bytes bind to exact M2 full native regeneration;curves,case labels,attenuation regimes and axis annotations reviewed",
+    "layout": "Native output matches curves and labels;PDF p13 Panel A is vertically top-aligned whereas generator Panel A is centered",
+    "final_artwork": "figure2_exposure_attenuation.svg;current PDF p13",
+    "manual_step": "Reproduce PDF Panel A vertical placement in a separate final editable SVG;available root SVG does not encode this final alignment",
+    "evidence": "figure2_command.log"
+  },
+  {
+    "figure": 3,
+    "outcome": "passed",
+    "data": "M3 full D2/SC-A1/2 validation reused;1200 exposure-strip rows exact;native preplot checks confirm all retained series and panel dimensions unchanged",
+    "layout": "Current PDF p14 reviewed;72 editable SVG text objects,600dpi,4320x3540,no out-of-canvas text or mismatches",
+    "final_artwork": "manuscript_figure_data/figure3_phase_path_survival_v2.svg",
+    "manual_step": "No additional manual operation needed for tested native v2 route;preserve original retained SVG",
+    "evidence": "figure3_command.log"
+  },
+  {
+    "figure": 4,
+    "outcome": "passed",
+    "data": "H2 input paths bind to exact M2 full native regeneration;all six curve forms,log axes,ceiling steps,declining-share rates and endpoint labels 170/85.3/0.233 reviewed",
+    "layout": "Current PDF p16 and supplied Inkscape SVG/PNG match panel content;native style differs from final edited artwork",
+    "final_artwork": "manuscript_figure_data/final_artwork/figure4_dependence.svg and .png",
+    "manual_step": "Final Inkscape layout retained separately;do not overwrite it with native regenerated artwork",
+    "evidence": "AUTHOR_ADDED_FIGURE4.json;AUTHOR_FINAL_ARTWORK.json"
+  },
+  {
+    "figure": 5,
+    "outcome": "passed",
+    "command_outcome": "passed_under_author_approved_package_local_gate",
+    "data": "All48 relative rows and8 phase rows byte-exact;M3/M4 inputs,denominators,bounds and phase identities validated;full native main reached original post-render guard after geometry/shared axes/log-scale/DPI/editable-text assertions",
+    "layout": "Current PDF p19 has legend between rows and larger annotations,matching retained Inkscape v3 PNG rather than native v2 top legend",
+    "final_artwork": "manuscript_figure_data/final_artwork/figure5_capability_safety_exposure_final.svg;manuscript_figure_data/figure5_capability_safety_exposure_v3.png",
+    "manual_step": "Author-supplied final SVG/PNG copied unchanged;native generated artifacts and QA retained separately",
+    "blocker": "Historical original PNG guard remains unreproduced;approved release-local input protection passes",
+    "evidence": "validation/GATE_APPROVAL.json;validation/figure5.log;validation/comparison_results.json"
+  },
+  {
+    "figure": 6,
+    "outcome": "passed",
+    "data": "24 cells/72 channel values exact with M3 validated decomposition;all native source binding,geometry and image checks retained",
+    "layout": "Current PDF p21 reviewed;no overlapping or out-of-canvas text;preview path redirected only",
+    "final_artwork": "manuscript_figure_data/figure6_restraint_channels.svg",
+    "manual_step": "No additional manual operation needed for tested native route",
+    "evidence": "figure6/NATIVE_ROUTE.json;figure6_command.log"
+  }
+]

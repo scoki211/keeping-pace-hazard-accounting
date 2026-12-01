@@ -1,0 +1,26 @@
+[
+  {
+    "path": null,
+    "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+    "status": "UNRESOLVED_LOCAL_DOWNLOAD",
+    "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": null,
+    "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
+    "status": "UNRESOLVED_LOCAL_DOWNLOAD",
+    "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": null,
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/papa.12248",
+    "status": "UNRESOLVED_LOCAL_DOWNLOAD",
+    "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": null,
+    "url": "https://www.globalprioritiesinstitute.org/wp-content/uploads/David-Thorstad-Existential-risk-pessimism1.pdf",
+    "status": "UNRESOLVED_LOCAL_DOWNLOAD",
+    "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  }
+]

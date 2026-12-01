@@ -1,0 +1,1577 @@
+PDF PAGE 1
+DAVID THORSTAD * High Risk, Low Reward: A
+Challenge to the
+Astronomical Value of
+Existential Risk Mitigation
+I. INTRODUCTION
+Derek Par ﬁt invites us to consider two scenarios. In the ﬁrst, a war kills
+99% of the world ’s human population. Such an event, Par ﬁt urges, would
+be a great tragedy. Billions would die and the rest would suffer terribly.
+Nations would fall. Cities and monuments would be destroyed. Recovering
+from such a catastrophe would take centuries.
+In a second scenario, the same war kills every living human. This event,
+Parﬁt holds, would be many times worse than the ﬁrst. Unthinkably, many
+future lives would fail to be lived. 1 Our projects would remain forever
+incomplete and our purposes unful ﬁlled.2 All nations, cultures and families
+I am especially grateful to Toby Ord, on whose work this paper builds. Thanks also to Gus-
+tav Alexandrie, Tom Adamczewski, Anna Bartsch, Tom Bush, David Holmes, Sami Petersen,
+Anna Ragg, Rhys Southan, Carl Shulman, Elliott Thornley, Phil Trammell, Dennis Whitcomb;
+two associate editors for Philosophy & Public Affairs ; and audiences at the Global Priorities
+Institute, 9th and 10th Oxford Workshops on Global Priorities Research, Center for
+Population-Level Bioethics, Formal Philosophy 2022, PPE Society, Ethics after Par ﬁt Confer-
+ence, International Society for Utilitarian Studies, and EAGxCambridge, EAGxOxford, and
+EAGxSingapore for valuable feedback.
+1. Hilary Greaves and William MacAskill, “The Case for Strong Longtermism, ” Global Pri-
+orities Institute Working Paper No. 5-2021 (2021): 1 –32, https://globalprioritiesinstitute.org/
+hilary-greaves-william-macaskill-the-case-for-strong-longtermism-2/.
+2. Jonathan Bennett, “On Maximizing Happiness, ” in Obligations to Future Generations ,
+eds. Richard Sikora and Brian Barry (Philadelphia: Temple University Press, 1978); Jonathan
+Knutzen, “Unﬁnished Business, ” Philosopher’s Imprint 23, no. 1 (2023): 4; Stefan Riedner,
+“Existential Risks from a Thomist Christian Perspective, ” Global Priorities Institute Working
+Paper 1-2021 , https://globalprioritiesinstitute.org/stefan-riedener-existential-risks-from-a-
+thomist-christian-perspective/.
+© 2023 The Author. Philosophy & Public Affairs published by Wiley Periodicals LLC.
+Philosophy & Public Affairs 51, no. 4
+This is an open access article under the terms of the Creative Commons Attribution License,
+which permits use, distribution and reproduction in any medium, provided the original work
+is properly cited.
+
+PDF PAGE 2
+would end. 3 There would be no more art, science, music, or philosophy. 4
+A human species that might have ﬂourished for billions of years would ﬁnd
+itself extinguished in its infancy. 5 Some followers of Par ﬁth a v ed r a w n
+the lesson that it is overwhelmingly important to mitigate existential
+risks: risks of existential catastrophes involving “the premature extinction
+of Earth-originating intelligent life or the permanent and drastic destruc-
+tion of its potential for des irable future development. ”6 For example, we
+might work to regulate chemical and biological weapons or to reduce the
+threat of nuclear con ﬂict.7 Mitigating existential risk is frequently held to
+be not only valuable, but also astrono mically more valuable than tackling
+important global challenges such as po verty, inequality, global health, or
+racial injustice. 8 The reason given is that existential risk mitigation offers
+a chance of tremendous gain: the con tinued survival and development of
+humanity. Given the mind-boggling scale of what might be lost, anything
+that we can do to prevent existential catastrophe may have astronomical
+value. Let the astronomical value thesis be the claim that the best avail-
+able options for reducing existentia l risk today have astronomical value.
+The astronomical value thesis is often combined with alarmingly high esti-
+mates of current existential risk. Toby Ord puts the risk of existential catastro-
+phe by 2100 at “one in six: Russian roulette.”9 The Royal Astronomer Martin
+Rees gives a 50% chance of civilizational collapse by 2100.10 Moreover, partic-
+ipants at the Oxford Global Catastrophic Risk Conference in 2008 estimated a
+median 19% chance of human extinction by 2100.11
+3. Samuel Schef ﬂer, Death and the Afterlife , ed. Niko Kolodny (New York: Oxford Univer-
+sity Press, 2013).
+4. Parﬁt, Reasons and Persons .
+5. Nick Bostrom, “Astronomical Waste: The Opportunity Cost of Delayed Technological
+Development,” Utilitas 15, no. 3 (2003): 308 –14; Toby Ord, The Precipice: Existential Risk and
+the Future of Humanity (New York: Hatchett Books, 2020).
+6. Nick Bostrom,“Existential Risk Prevention as Global Priority,” Global Policy4, no. 1 (2013): 15.
+7. Nick Bostrom and Milan /C19Cirkovi/C19c, eds., Global Catastrophic Risks (New York: Oxford
+University Press, 2011); William MacAskill, What We Owe the Future (New York: Hachette
+Book Group, Inc., 2022); Ord, The Precipice.
+8. Bostrom, “Existential Risk Prevention ”; Ord, The Precipice.
+9. Ord, The Precipice, 46.
+10. Martin Rees, Our Final Hour: A Scientist ’s Warning: How Terror, Error, and Environ-
+mental Disaster Threaten Humankind ’s Future in This Century — On Earth and Beyond (New
+York: Basic Books, 2003).
+11. Anders Sandberg and Nick Bostrom, “Global Catastrophe Risks Survey, ” Technical
+Support 2008-1 , Future of Humanity Institute, Oxford University (2008): 1 –5, https://www.fhi.
+ox.ac.uk/reports/2008-1.pdf.
+374 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 3
+Let existential risk pessimism be the view that existential risk this
+century is very high — for concreteness, say 20%. It is often supposed that
+existential risk pessimism bolsters the case for the astronomical value
+thesis. After all, we should usually do more to address probable threats
+than to address improbable threats. In this paper, I use a series of models
+to draw a counterintuitive conclusion. Across a range of assumptions, exis-
+tential risk pessimism not only fails to increase the value of existential risk
+mitigation, but in fact substantially decreases it, so much so that existen-
+tial risk pessimism threatens to falsify the astronomical value thesis
+(Sections II and III). I suggest that the best way to reconcile existential risk
+pessimism with the astronomical value thesis relies on a questionable
+empirical assumption, the time of perils hypothesis that risk is high now,
+but will soon fall to a very low level (Sections IV–VI). I argue that the time
+of perils hypothesis is not well supported. If that is right, then existential risk
+pessimism threatens to tell against the astronomical value thesis. Existential
+risk mitigation may yet be valuable, but perhaps not astronomically so.
+I conclude by drawing out four philosophical consequences of this discussion:
+a transformed understanding of the demandingness objection to consequential-
+ism (SectionVII.A); a challenge to ethical longtermism (SectionVII.B); a reduced
+need for controversial forms of temporal discounting (Section VII.C); and a
+diminished moral importance of existential risk mitigation (Section VII.D).
+Proofs are inAppendix A, with additional models inAppendix B.
+An important feature of my argument is that it does not rely on ethical
+or decision-theoretic assumptions which defenders of the astronomical
+value thesis may be likely to reject. Many recent arguments against the
+astronomical value thesis have questioned decision-theoretic, consequen-
+tialist or population-ethical assumptions used to motivate it. 12 My argu-
+ment does not rely on any such maneuvers. The argument in this paper is
+compatible with standard versions of expected utility theory, interpreted
+in consequentialist fashion along a range of population axiologies
+12. Harry Lloyd, “Time Discounting, Consistency, and Special Obligations: A Defense of
+Robust Temporalism,” Global Priorities Institute Working Paper 11-2021 (2021): 1–38, https://
+globalprioritiesinstitute.org/wp-content/uploads/Time-discounting-consistency-and-special-
+obligations_Harry-R-Lloyd.pdf ; Andreas Mogensen, “The Only Ethical Argument for Positive
+δ? Partiality and pure time preference, ” Philosophical Studies 179, no. 9 (2022): 2731 –50;
+David Thorstad, “The Scope of Longtermism, ” Global Priorities Institute Working Paper
+6-2021 (2021): 1 –26, https://globalprioritiesinstitute.org/the-scope-of-longtermism-david-
+thorstad-global-priorities-institute-university-of-oxford/ .
+375 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 4
+including totalism. In doing this, my aim is to meet the pessimist on her
+own turf in order to build a case against the astronomical value thesis that
+may be persuasive even to the pessimist herself. 13
+II. THE SIMPLE MODEL
+In this section, I present a Simple Model of existential risk mitigation due to
+Toby Ord. 14 On this model, it will turn out that existential risk pessimism
+has no effect on the value of existential risk mitigation, and also that the
+astronomical value thesis is false. Section III then considers how the astro-
+nomical value thesis fares across modi ﬁcations of the Simple Model.
+The Simple Model makes three assumptions. First, it assumes that each
+century of human existence has some constant value v. Second, it assumes
+that humans face a constant level of per-century existential risk r. And
+third, it assumes that all existential risks are risks of human extinction, so
+that no value will be realized after an existential catastrophe. These are
+restrictive assumptions, and Section III will consider what happens when
+we relax them. 15 But under these assumptions, we can evaluate the
+expected value of the current world W , incorporating possible future con-
+tinuations, as follows:
+Simple ModelðÞ VW½/C138 ¼ v
+X∞
+i¼1
+1 /C0 rðÞ i ¼ v 1 /C0 rðÞ =r:
+On this model, the value of our world today depends on the value v of
+a century of human existence as well as the risk r of existential catastro-
+phe. Setting r at a pessimistic 20 % values the world at a mere four times
+the value of a century of human life, whereas an optimistic risk of 0 :1%
+values the world at the value of nearly 1000 centuries.
+13. However, these arguments would strengthen the conclusions of this paper by further
+reducing the axiological or deontic importance of existential risk mitigation. In that sense,
+they might be viewed as important complements to the present project.
+14. Ord, The Precipice ; Ord, “Modeling the Value of Existential Risk Reduction, ”
+unpublished manuscript. See also Tom Adamczewski, “The Expected Value of the Long-Term
+Future,” unpublished manuscript.
+15. I will not explicitly consider the consequences of distinguishing between extinction
+and non-extinction catastrophes. On many natural ways of relaxing this assumption, we may
+recover interesting normative consequences, but the heightened importance of existential risk
+reduction will not be among them.
+376 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 5
+Now suppose that you can act to reduce existential risk in your own
+century. More concretely, you can take some action X which will reduce
+risk this century by some fraction f , from r to 1 /C0 fðÞ r. However, let us
+suppose that your actions will have no effect on future risks. What is the
+value of your action?
+On the Simple Model, it turns out that VX½/C138 ¼ fv. This result is surprising
+for two reasons. First, the value of action X is entirely independent of the
+current level of existential risk. Halving existential risk from 20% to 10%
+has the same value as halving it from 2% to 1%. This means that the truth
+or falsity of existential risk pessimism is entirely irrelevant to the value of
+existential risk mitigation. By contrast, we might have thought that existen-
+tial risk pessimism increases the value of existential risk mitigation.
+A second surprising result is that the Simple Model does not support
+the astronomical value thesis. Although the future itself may be astro-
+nomically valuable, the expected value of reducing existential risk in
+this century is capped at the value v of an additional century of human
+existence. This means that interventions which present a small chance of
+preventing existential catastrophe in this century may not be obviously more
+valuable than other altruistic interve ntions, such as work done to mitigate
+extreme poverty. By way of example, an action which reduces the risk of exis-
+tential catastrophe in this century by one trillionth would have, in expecta-
+tion, one trillionth as much value as a century of human existence. Lifting
+s e v e r a lp e o p l eo u to fp o v e r t yf r o ma m o n gt h eb i l l i o n sw h ow i l lb ea l i v ei n
+this century may be more valuable than this. In this way, the Simple Model
+presents a prima facie challenge to the astronomical value of existential risk
+mitigation.
+In this section, we developed a Simple Model of existential risk reduc-
+tion. We saw that on this model, existential risk pessimism has no bearing
+on the value of existential risk mitigation and the astronomical value thesis
+is false. Can the pessimist increase the value of existential risk mitigation
+by modifying the Simple Model? In the next section, I consider four ways
+that the pessimist might proceed.
+III. MODIFYING THE SIMPLE MODEL
+In this section, I extend an analysis by Ord to consider four ways in
+which the Simple Model may be modi ﬁed. I argue that the last of these
+strategies is the most viable. This strategy involves introducing an
+377 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 6
+empirical hypothesis, the time of per ils hypothesis, which will be evalu-
+ated in Sections IV–VI.
+III.A. Absolute Versus Relative Risk Reduction
+I nw o r k i n gt h r o u g ht h eS i m p l eM o d e l ,w ec o n s i d e r e dt h ev a l u eo fr e d u c -
+ing existential risk by some fraction f of its original amount. But this
+might seem like comparing apples to oranges. Reducing existential risk
+from 20% to 10% may be more dif ﬁcult than reducing existential risk from
+2% to 1%, even though both involve reducing existential risk to half of its
+original amount. Wouldn’ti tb em o r er e a l i s t i ct oc o m p a r et h ev a l u eo fr e d u c -
+ing existential risk from 20% to 19% with the value of reducing risk from
+2% to 1%?
+More formally, we were concerned about relative reduction of
+existential risk from its original level r by the fraction f ,t o 1 /C0 fðÞ r.
+Instead, the objection goes, we should have been concerned with the
+value of absolute risk reduction from r to r /C0 f . Will this change help the
+pessimist?
+I tw i l ln o t .O nt h eS i m p l eM o d e l ,t h ev a l u eo fa b s o l u t er i s kr e d u c t i o n
+is fv=r. Now the value of risk reduction is no longer independent of the
+current level of risk r. Rather, we have made matters worse for the pessi-
+mist: the value of risk reduction decreases the more pessimistic we are
+about current existential risk. Multiplying the level of current risk r by
+some ﬁxed amount N reduces the value of absolute risk reduction by N,
+so that for example absolute risk reduction is 100 times more valuable if
+we estimate risk at 0 :2% rather than 20 %. Here pessimism serves to lower,
+rather than raise the value of existential risk mitigation. That is not what
+the pessimist wanted. What else might the pessimist do to support the
+astronomical value thesis?
+III.B. Value Growth
+The Simple Model assumed that each additional century of human exis-
+tence has some constant value v. However, on many population axiologies
+the value of an additional century of human existence is likely to increase
+over time. That is because future centuries may support larger populations
+and may support these populations at higher levels of welfare and with
+longer lifespans. What happens if we modify the Simple Model to account
+for value growth?
+378 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 7
+In this section, we will see that accounting for value growth does boost
+the case for existential risk mitigation across the board, but that on its own
+value growth is unlikely to ground the astronomical value thesis. We will
+also see that as increasingly optimistic assumptions about value growth are
+considered, pessimism looms larger as a roadblock to the astronomical
+value thesis. Appendix B extends the discussion in this section to cover
+highly optimistic growth assumptions.
+Let v be the value of the present century. We might assume that value
+grows linearly over time, so that the value of the Nth century from now
+will be N times as great as the value of the present century, if we live to
+reach it.
+Linear GrowthðÞ VW½/C138 ¼ v
+X∞
+i¼1
+i 1 /C0 rðÞ i ¼ v 1 /C0 rðÞ =r2:
+On this model, the value of reducing existential risk by some (relative)
+fraction f is fv=r. Somewhat generously, we might also consider an
+optimistic growth model in which value grows quadratically over time, so
+that the Nth century will be N2 times as valuable as the present century.
+Quadratic GrowthðÞ VW½/C138 ¼ v
+X∞
+i¼1
+i2 1 /C0 rðÞ i ¼ v 1 /C0 rðÞ 2 /C0 rðÞ =r3:
+On this model, the value of reducing existential risk by f is fv 2 /C0 rðÞ =r2.
+These models have two noteworthy consequences.
+First, the value of relative risk reduction remains capped at a modest
+v=r on the linear growth model and a somewhat more generous 2 v=r2 on
+the quadratic growth model. Table 1 illustrates the value of a 10%
+r e d u c t i o ni ne x i s t e n t i a lr i s kt h i sc entury under a variety of views about
+per-century risk. Under linear growth, even optimistic views about per-
+century risk assign relatively modest v alue to existential risk reduction.
+By contrast, quadratic growth opens the possibility for risk reduction to
+carry astronomical value. But this i s only possible if we abandon pessi-
+mism about existential risk. Even under quadratic growth, if we adopt a
+pessimistic 20% estimate of per-centu ry risk, then reducing relative risk
+this century by 10% produces in expectation less than ﬁve times the
+value of the current century. This means that pessimists will have
+379 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 8
+trouble grounding the astronomical value thesis, even under optimistic
+growth models.
+Second, as we adopt increasingly optimistic growth assumptions,
+existential risk pessimism ever more strongly devalues existential risk
+mitigation. Under linear growth, the value of existential risk mitigation
+varies inversely with per-century risk r, so that adopting a pessimistic
+20% estimate of existential risk devalues existential risk by a hundredfold
+by comparison with an optimistic 0 :2% estimate of existential risk. But
+under quadratic growth, the value of existential risk mitigation varies
+inversely with the square of r, so that a pessimistic 20 % estimate devalues
+risk-mitigation by a factor of almost 10, 000 compared to an optimistic
+0:2% risk estimate. Here, we begin to gain stronger evidence that pessi-
+mism itself is among the primary roadblocks for the astronomical value
+thesis.
+In this section, we saw that considering value growth will increase the
+value of existential risk mitigatio n, but that the boost will be modest
+unless we also weaken our pessimism ab out existential risk. We also saw
+that increasingly optimistic assum ptions about growth strengthen the
+tension between existential risk pes simism and the astronomical value
+thesis. What else might the pessimist do to ground the astronomical
+value thesis?
+III.C. Global Risk Reduction
+T h eS i m p l eM o d e la s s u m e st h a tw ec a nonly affect existential risk in
+our own century. This may seem implausible. Our actions affect the
+future in many ways. Why could not our actions reduce future risks
+as well?
+N o wi ti sn o ti m p l a u s i b l et oa s s u m et h a to u ra c t i o n sc o u l dh a v em e a -
+surable effects on existential risk in nearby centuries. Perhaps we can
+found international institutions dedicated to the prevention of existential
+risk, and perhaps these institutions will stand for several centuries. But
+Table 1 Value of 10% Relative Risk Reduction across Growth Models and Risk Levels
+r = 0.2 r = 0.02 r = 0.002 r = 0.0002
+Linear growth 0.5v 5v 50v 500v
+Quadratic growth 4.5v 495v 49,950v 5 /C2 106v
+380 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 9
+this will not be enough to save the pessimist. On the Simple Model, cut-
+ting risk over the next N centuries all the way to zero confers only N
+times the value of the present century, which is not signi ﬁcantly more
+than the value of cutting risk in the present century. To salvage the astro-
+nomical value thesis, we would need to imagine that our actions today
+can signi ﬁcantly alter levels of existential risk across very distant centuries.
+That is less plausible. Are we to imagine that institutions founded to com-
+bat risk today will stand or spawn descendants millions of years hence?
+More surprisingly, even if we assume that actions today can signi ﬁ-
+cantly lower existential risk across all future centuries, this assumption
+may still not be enough to ground the astronomical value thesis. Consider
+an action X which reduces per-century risk by the fraction f in all centu-
+ries, from r to 1 /C0 fðÞ r each century. On the Simple Model, the value of X
+is then f
+1/C0 f
+v
+r. Two features of this result deserve note.
+First, unlike in previous sections the value of existential risk reduction
+is now unbounded in the fraction f by which risk is reduced. Under even
+the most miserly valuation v of a century of human existence and even
+the most pessimistic estimate r of per-century risk, a 100% reduction in
+per-century risk carries in ﬁnite value, and more generally we can ﬁnd
+fractional reductions f in per-century risk which carry arbitrarily high
+value. However, although the value of existential risk reduction is in prin-
+ciple unbounded, in practice this value may be modest if we are pessimis-
+tic about existential risk. 16 By way of illustration, setting r to a pessimistic
+20% values a 10% relative reduction in existential risk across all centuries
+at once at a modest ﬁve-ninths of the value of the present century. Even a
+90% reduction in risk across all centuries would carry just 45 times the
+value of the present century. Hence even the highly optimistic assumption
+that we can reduce risk across all centuries at once may not be enough to
+salvage the astronomical value thesis.
+Second, at the risk of rehearsing a tired theme, the value of risk reduc-
+tion once again varies inversely with the current level r of existential risk.
+As before, pessimism lowers rather than raises the value of existential risk
+mitigation. It seems likely that pessimism itself must be tempered in order
+16. This model does suggest that if we could act today to eliminate existential risk across
+all future times, that act would have in ﬁnite value. However, I know of no proposed interven-
+tions which could do this.
+381 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 10
+to salvage the astronomical value thesis. In the next subsection, I consider
+the most plausible way to do this. 17
+III.D. The Time of Perils
+Pessimists often argue that humanity is living through a uniquely perilous
+period of our history. 18 Rapid technological growth has given humanity
+the means to quickly destroy ourselves. If we learn to manage the risks
+posed by new technologies, then we will enter a period of relative safety.
+But until we do, we are vulnerable to any number of existential catastro-
+phes that could arise from the misuse of new technologies.
+This view is often attributed to the astronomer Carl Sagan, who put the
+point as follows:
+It might be a familiar progression, transpiring on many worlds ::: life
+slowly forms; a kaleidoscopic procession of creatures evolves; intelli-
+gence emerges ::: and then technology is invented. It dawns on them
+that there are such things as laws of Nature ::: and that knowledge of
+these laws can be made both to save and to take lives, both on unprec-
+edented scales. Science, they recognize, grants immense powers. In a
+ﬂash, they create world-altering contrivances. Some planetary civiliza-
+tions see their way through, place limits on what may and what must
+17. Pessimists might also hold that human survival would have in ﬁnite value on other
+grounds. This suggestion has been raised before (Christian J. Tarsney and Hayden
+Wilkinson, “L o n g t e r m i s mi na nI nﬁnite World, ” Global Priorities Institute Working Paper
+2-2023 (2023): 1 –31, https://globalprioritiesinstitute. org/wp-content/uploads/Christian-
+J.-Tarnsey-and-Hayden-Wilk inson-Longtermism-in-an-In ﬁnite-World.pdf )a n dt oal a r g e
+extent falls outside the scope of this paper. Three responses to the possibility of promot-
+ing in ﬁnite value may be worth exploring. First , it is unclear whether humans can pro-
+mote in ﬁnite value given that there is only a ﬁnite amount of space within our future
+light cone. Second, very small chances of promoting in ﬁnite value may strengthen
+worries about fanaticism (Bradley Monton, “How to Avoid Maximizing Expected Utility, ”
+Philosopher ’sI m p r i n t19 (2019): 1 –25; Nicholas Smith, “Is Evaluative Compositionality a
+Requirement of Rationality?, ” Mind 123, no. 490 (2014): 457 –502) in which small proba-
+bilities of astronomical gain are given too much weight in decision making. Third, to a
+large extent in ﬁnite decision theory is still up in the air, so it may be prudent to avoid
+drawing normative conclusions whi ch depend on particular views in in ﬁnite decision
+theory.
+18. Leopold Aschenbrenner, “Existential Risk and Growth, ” Global Priorities Institute
+Working Paper 6-2020 (2020): 1 –97, https://globalprioritiesinstitute.org/wp-content/uploads/
+Leopold-Aschenbrenner_Existential-risk-and-growth_.pdf; Ord, The Precipice ; Rees, Our Final
+Hour; Carl Sagan, Pale Blue Dot: A Vision of the Human Future in Space (New York: Random
+House, 1994).
+382 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 11
+not be done, and safely pass through the time of perils. Others [who]
+are not so lucky or so prudent, perish. 19
+Following Sagan, let the time of perils hypothesis denote the view that exis-
+tential risk will remain high for several centuries, but drop to a low level if
+humanity survives this time of perils. 20 Could the time of perils hypothesis
+salvage the astronomical value of existential risk reduction?
+To operationalize the time of perils hypothesis, let N be the length of
+the perilous period : the number of centuries for which humanity will expe-
+rience high levels of risk. Assume we face constant risk r throughout the
+perilous period, with r set to a pessimistically high level. If we survive
+the perilous period, existential risk will drop to the level rl of post-peril
+risk, where rl is much lower than r.
+On this model, the value of the world today is:
+Time of PerilsðÞ VW½/C138 ¼
+XN
+i¼1
+v 1 /C0 rðÞ i þ 1 /C0 rðÞ NX∞
+i¼1
+v 1 /C0 rlðÞ i:
+That works out to an unwieldy
+VW½/C138 ¼ 1 /C0 1 /C0 rðÞ N/C0/C1 1 /C0 r
+r v þ 1 /C0 rðÞ N 1 /C0 rl
+rl
+v
+but with some notation, we can get a good handle on the model.
+Let V PERIL = P∞
+i¼1v 1 /C0 rðÞ i be the value of living in a world forever
+stuck at the perilous level of risk and V safe =P∞
+i¼1v 1 /C0 rlðÞ i be the value of
+living in a post-peril world. Let SAFE be the proposition that humanity will
+reach a post-peril world and note that Pr(SAFE) = 1 /C0 rðÞ N . Then the value
+of the world today is a probability-weighted average of the values of the
+safe and perilous worlds.
+19. Sagan, Pale Blue Dot , 173.
+20. The time of perils hypothesis is related to the hinge of history hypothesis that we
+are living at an especially in ﬂuential time of history. For discussion see Derek Par ﬁt, On
+What Matters ,v o l .1 ,e d .S a m u e lS c h e fﬂer (Oxford: Oxford University Press, 2011); And-
+reas Mogensen, “Doomsday Rings Twice, ” Global Priorities Inst itute Working Paper
+1-2019 (2019): 1 –19, https://globalprioritiesinstitute.org/wp-content/uploads/Andreas-
+Mogensen_Doomsday-rings-twice.pdf .
+383 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 12
+VW½/C138 ¼ Pr ¬safeðÞ V PERIL þ Pr safeðÞ V safe:
+As the length N of the perilous period and the perilous risk level r trend
+upwards, the value of the world tends toward the low value V PERIL of the
+perilous world envisioned by the simple model. But as the perilous period
+N shortens and the perilous risk r decreases, the value of the world tends
+toward the high value V safe of a post-peril world. These same trends will
+reappear when we ask after the value of existential risk reduction.
+Let X be an action which reduces existential risk in this century by the
+fraction f , and assume that the perilous period lasts at least one century.
+Then we have:
+VW½/C138 ¼ fv 1 /C0 1 /C0 rðÞ N/C2/C3
+þ r 1 /C0 rðÞ N/C0 1fV safe:
+This equation decomposes the value of X into two components,
+corresponding to the expected increase in value (if any) that will be
+realized during the perilous and post-peril periods. The ﬁrst term,
+fv 1 /C0 1 /C0 rðÞ N/C2/C3
+is bounded above by v, so will be relatively negligible.
+The case for existential risk mitigation is therefore primarily driven by the
+second term, r 1 /C0 rðÞ N/C0 1fV safe, representing the heightened prospect
+of surviving the time of perils and realizing value thereafter. Call this the
+crucial factor.
+The crucial factor may indeed be high enough to bear out the astro-
+nomical value thesis, but only if two conditions are satis ﬁed. First, the per-
+ilous period N must be short. Because the crucial factor decays
+exponentially in N, a long perilous period will tend to make the crucial
+factor quite small. Second, the post-peril risk rl must be low. The value
+V safe of a post-peril future is determined entirely by the level of post-peril
+risk, and we saw in Section II that this value cannot be high unless risk is
+very low.
+To see how these conditions play out in practice, assume a pessimistic
+20% level of risk during the perilous period. Table 2 illustrates the value of
+a 10% reduction in relative risk across various assumptions about the
+length of the perilous period and the level of post-peril risk. With a short
+two-century perilous period and a low 0 :1% level of post-peril risk, this
+action X is as valuable as 160 centuries of additional human life. Building
+in value growth, X may well have astronomical value. But as the perilous
+384 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 13
+period lengthens or the post-peril risk increases, the value of X decays
+quickly to its impact on the immediate century. As the perilous period
+approaches 50 centuries or the post-peril risk approaches even a modest
+1%, it becomes very hard to see how even further modi ﬁcations of the
+model could assign very high value to X .
+Perhaps an example will make this result more intuitive. 21 Consider
+two cases:
+Case 1: For each day this weekend, you have a 20% daily chance of dying.
+However, if you survive the weekend, you are likely to live a long and
+happy life.
+Case 2: For each day this year, you have a 20% daily chance of dying.
+However, if you survive the next year, you are likely to live a long and
+happy life.
+In Case 1, it makes sense to invest signi ﬁcant resources in reducing the
+chance that you will die over the weekend. But in Case 2, you are quite
+unlikely to survive the next year no matter what you do. In this case, it
+makes more sense to invest in making your life during this year as happy
+as possible. A long time of perils means that humanity ’s future is closer to
+Case 2 than to Case 1, so that the value of existential risk mitigation is
+unlikely to be astronomical.
+Where does this discussion leave the pessimistic case for the astronom-
+ical value thesis? It is time to take stock.
+III.E. Taking Stock
+In this section, we considered four ways of modifying the Simple Model to
+support the astronomical value thesis. We saw that a distinction between
+Table 2 Value of 10% Relative Risk Reduction Against Post-Peril Risk and Perilous
+Period Length
+N = 2 N = 5 N = 10 N = 20 N = 50
+rl ¼ 0:01 1.6v 0.9v 0.4v 0.1v 0.1v
+rl ¼ 0:001 16.0v 8.3v 2.8v 0.4v 0.1v
+rl ¼ 0:0001 160.0v 82v 26.9v 3.0v 0.1v
+21. Thanks to an anonymous referee for suggesting this example.
+385 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 14
+absolute and relative risk can only harm the pessimist. We also saw that
+neither optimistic growth assumptions, nor even the assumption that
+actors can affect risk across all centuries at once will be suf ﬁcient to gro-
+und the astronomical value thesis. And we saw that the most likely culprit
+for these failures is pessimism itself.
+We saw that the best way to reconcile pessimism with the astronomical
+value thesis involves a strong empirical assumption. This is the time of
+perils hypothesis on which existential risk will be high during the coming
+centuries, but then drop to a much lower level of post-peril risk if we sur-
+vive this perilous period. We saw that the time of perils hypothesis could
+well bear out the astronomical value of existential risk reduction, provided
+two conditions hold: the perilous period is short, and the level of post-
+peril risk is very low. But should we believe this version of the time of
+perils hypothesis?
+To see the gap between pessimism and the time of perils hypothesis,
+consider the pessimist’s reasons for thinking that existential risk is currently
+high. Pessimists think that existential risk is high because we have devel-
+oped new technologies with unprecedented destructive potential. However,
+future technology is likely to far outstrip our own, so this same argument
+might be taken to suggest that future risk will be higher, not lower than cur-
+rent risk. If the pessimist is to resist this conclusion, she needs to argue that
+humanity will soon learn to effectively manage the risks posed by new tech-
+nologies. In the rest of this paper, I consider three arguments that have
+been advanced for that conclusion and argue that they are unlikely to gro-
+und a time of perils hypothesis of the needed form. 22
+IV. WISDOM
+Sagan took the problem to be that humanity ’s technological capabilities
+are growing far more quickly than our wisdom. Until we gain the wisdom
+to handle new technologies, Sagan held, we will remain at peril. But once
+we grow in wisdom, we may become relatively safe.
+22. One argument which I will not address is that the development of arti ﬁcial intelligence
+may bring an end to the time of perils, for example by putting human civilization under the
+control of a single entity capable of managing existential risks. Nick Bostrom, Super-
+intelligence: Paths, Dangers, Strategies (Oxford: Oxford University Press, 2014). The response
+to this argument turns on a number of conceptual and empirical questions surrounding arti-
+ﬁcial intelligence that are dif ﬁcult to address in the space of a paper.
+386 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 15
+This line has been taken up by other pessimists. Here is Ord, quoting
+Sagan:
+The problem is not so much an excess of technology as a lack of
+wisdom. Carl Sagan put this especially well: “Many of the dangers we
+face indeed arise from science and technology — but, more fundamen-
+tally because we have become powerful without becoming commensu-
+rately wise.”23
+Sagan put a sharper edge on the point: “If we continue to accumulate only
+power and not wisdom, we will surely destroy ourselves. ”24
+The trouble with this argument is that it is thin on details. Neither
+Sagan nor Ord tells us much about what it means to become wise; why
+we should expect dramatic future increases in wisdom; and how increased
+wisdom could lead to a short perilous period followed by a dramatic
+reduction in post-peril risk. There are interesting ways of precisifying the
+argument, but none of them will ground a time of perils hypothesis of
+the right form.
+One thing we might do is to point toward promising current trends in
+reasoning and related areas. In this vein, Nick Bostrom argues that:
+An optimist could expect that the “sanity level ” of humanity will rise
+over the course of this century — that prejudices will (on balance)
+recede, that insights will accumulate, and that people will become more
+accustomed to thinking about abstract future probabilities and global
+risks. With luck, we could see a general uplift of epistemic standards in
+both individual and collective cognition. 25
+It may not be unreasonable to hope for the uplift in epistemic standards
+that Bostrom describes. But the problem is that these and similar trends
+come nowhere close to grounding the manyfold reduction in post-peril
+risk that the pessimist needs. It is not so implausible to think that a reduc-
+tion in prejudice or a rise in future-oriented thinking might lead humanity
+to take existential risks more seriously. But these are moderate and famil-
+iar trends, and on their own they are highly unlikely to be strong enough
+to take us out of the time of perils. Indeed, it is perhaps for this reason
+23. Ord, The Precipice, 45.
+24. Sagan, Pale Blue Dot , 185.
+25. Bostrom, Super Intelligence, 284.
+387 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 16
+that Bostrom hedges his appeal to increased sanity by attributing this
+thought to an optimist and does not saddle even the optimist with the
+claim that increased sanity alone will be powerful enough to take us out
+of the time of perils.
+Ord strengthens Bostrom ’s argument by appealing to civilizational
+virtues.26 Ord argues that we can treat humanity as a collective agent
+currently in its infancy. Humanity will grow in wisdom and reach adult-
+hood by acquiring civilizational virtues such as prudence, patience,
+self-discipline, compassion, stewardship, gratitude, fairness, unity, and
+solidarity. As humanity grows in virtue and hence in wisdom, humanity will
+act to substantially reduce existential risk, bringing an end to the time of
+perils. This view strengthens Bostrom ’sa r g u m e n tb yd i v o r c i n gt h ec o n c e p t
+of civilizational virtue from the virtues of individual humans. Because col-
+lective agents can have properties that their members lack, Ord holds, we
+may well hope that humanity as a whole will become substantially more
+patient or compassionate in the coming centuries, even if we doubt that the
+average human will grow in patience or compassion during this time.
+At this point, the most helpful response would be to ask Ord for more
+details. We are not told much about why we should expect humanity to
+grow in virtue or how this growth could lead to a quick and substantial
+drop in existential risk. Without these details, it is hard to place much
+stock in the appeal to civilizational virtue. But we may get some handle
+on the prospects for Ord ’s argument by thinking through some particular
+civilizational virtues.
+Consider unity. Humanity becomes more uni ﬁed as we build forms of
+international cooperation such as the United Nations, or international
+trade and climate agreements. Becoming uni ﬁed ensures that humanity
+acts with a view to the interests of humanity as a whole, instead of each
+nation pursuing its own interest. This would increase pressure to address
+existential risks, since humanity would be concerned with the security of
+all humans and their descendants, instead of the security of a single
+nation and its descendants. But increased unity could only do so much to
+drive down existential risk. At the time of writing, many nations boast at
+least 5% of the world ’s population within their own borders and at least
+two contain over 15% of the world ’s population. Unifying these nations
+into a single actor would increase their constituencies by a factor of no
+26. Ord, The Precipice.
+388 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 17
+more than 20, and hence in the best case it could not lead to more than a
+20-fold increase in the importance of existential risk reduction. Although
+that is nothing to sneeze at, it remains orders of magnitude lower than
+what the pessimist needs.
+Next, consider patience. Humanity becomes more patient by adopting
+systems of government which better represent the interests of future peo-
+ple. Many political systems give inadequate weight to future generations,
+for example by instituting short election cycles which force politicians to
+deliver immediate results, or by giving no formal voice to unborn genera-
+tions.27 These problems can, and have been partially addressed by mecha-
+nisms such as citizens ’assemblies elected to represent future generations,
+or government commissioners tasked with protecting future generations. 28
+There is no doubt that institutional changes can increase the patience
+of political systems. For example, many of these changes have led to
+increased emphasis on mitigating climate risks to future generations. But
+the pessimist needs a mechanism by which a largely impatient group of
+humans could together become patient enough to make great sacri ﬁces
+directed at reducing existential risks, based largely on the threat that those
+risks pose to far-future generations. It is hard to see how the features of
+current, or feasible near-term political changes could increase patience on
+such a scale. Indeed, one might reasonably expect constituents to reject
+any system of government that acted with substantially more patience
+than the average voter.
+Now it could well be that there is a plausible story about how human-
+ity might acquire some particular virtue that is strong enough to end the
+time of perils. Or perhaps the combination of many different virtues will
+be enough to tip the scales. But we have not seen a detailed argument
+for either of these conclusions, and we saw above that making the argu-
+ment out is no easy task. So we cannot yet ground the time of perils
+hypothesis in the hope that humanity will increase in wisdom. In the
+next section, I consider an economic argument for the time of perils
+hypothesis.
+27. Dennis Thompson, “Representing Future Generations: Political Presentism and Dem-
+ocratic Trusteeship, ” Critical Review of International Social and Political Philosophy 13, no.
+1 (2010): 17 –37.
+28. Tyler M. John and William MacAskill, “Longtermist Institutional Reform, ” in The Long
+View: Essays on Policy, Philanthropy, and the Long-Term Future , eds. Natalie Cargill and Tyler
+M. John (London: FIRST Strategic Insight, 2021).
+389 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 18
+V. AN EXISTENTIAL RISK KUZNETS CURVE?
+Consider the risk of climate catastrophe. Climate risk increases with
+growth in consumption, which emits fossil fuels. Climate risk decreases
+with spending on climate safety, such as reforestation and other forms of
+carbon capture.
+Economists have noted that two dynamics exert pressure toward
+reduced climate risk in suf ﬁciently wealthy societies. First, the marginal
+utility of additional consumption decreases, reducing the bene ﬁt to fossil
+fuel emissions. Second, as society becomes wealthier, we have more to
+lose by destroying our climate. These dynamics exert pressure toward an
+increase in safety spending relative to consumption.
+Some economists have hypothes ized that this dynamic is suf ﬁcient
+to generate an environmental Kuznets curve (Figure 1): an inverse
+U-shaped relationship between per-capita income and environmental
+degradation. 29 Societies initially become wealthy by emitting fossil
+fuels and otherwise degrading their environments. But past a high
+threshold of wealth, rational societies should be expected to improve
+the environment more quickly than they destroy it, due to the
+diminishing marginal utility of consumption and the increasing impor-
+tance of climate safety.
+Now it is widely conceded that this dynamic will not be fast enough to
+stop the world from causing irresponsible levels of environmental harm.
+But it may well be enough to prevent the most catastrophic warming
+scenarios, where 10 /C14 C–20/C14 C warming may lead to human extinction or
+permanent curtailment of human potential. 30
+Leopold Aschenbrenner argues that the same dynamic repeats for other
+existential risks. 31 Aschenbrenner’s argument draws on a Solow-style
+29. Susmita Dasgupta, Benoit Laplante, Hua Wang, and David Wheeler, “Confronting The
+Environmental Kuznets Curve, ” Journal of Economic Perspectives 16, no. 1 (2002): 147 –68;
+Gene Grossman and Alan Krueger, “Economic Growth and the Environment, ” Quarterly Jour-
+nal of Economics 110, no. 2 (1995): 353 –77; Nancy Stokey, “Are There Limits to Growth?, ”
+International Economic Review 39, no. 1 (1998): 1 –31.
+30. These drastic scenarios might require burning the entire stock of fossil fuels on Earth.
+Katarzyna Tokarska, Nathan Gillett, Andrew Weaver, Viek Arora, and Michael Eby, “The Cli-
+mate Response to Five Trillion Tonnes of Carbon, ” Nature Climate Change 6, no. 9 (2016):
+851–55. Even then, Ord notes, these scenarios may well stop short of existential catastrophe.
+Ord, The Precipice.
+31. Aschenbrenner, “Existential Risk and Growth. ”
+390 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 19
+growth model 32 extending work by Chad Jones. 33 In this model, society is
+divided into separate consumption and safety sectors. At time t, the con-
+sumption sector produces consumption outputs Ct as a function of the
+current level of consumption technology At and the labor force producing
+consumption goods Lct .
+Ct ¼ Aα
+t Lct :
+Here, α > 0 is a constant determining the in ﬂuence of technology on
+production.
+Figure 1 The Environmental Kuznets Curve. Reprinted from Bruce Yandle,
+Madhusadan Bhattarai, and Maya Vijayaraghavan, “The Environmental Kuznets Curve:
+A Primer” PERC Research Study (December 1, 2002): 1 –24, https://www.perc.org/wp-
+content/uploads/2018/05/environmental-kuznets-curve-primer.pdf
+32. Robert Solow, “A Contribution to the Theory of Economic Growth, ” Quarterly Journal
+of Economics 70, no. 1 (1956): 65 –94.
+33. Charles Jones, “Life and Growth, ” Journal of Political Economy 124, no. 2 (2016):
+539–78.
+391 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 20
+Similarly, the safety sector produces safety outputs Ht as a function of
+safety technology Bt and the labor force producing safety outputs Lht .
+Ht ¼ Bα
+t Lht :
+As in the environmental case, Aschenbrenner takes existential risk δt to
+increase with consumption outputs and decrease with safety outputs. In
+particular, he assumes:
+δt ¼ δCϵ
+t H/C0 β
+t :
+for constants δ,ϵ, β.
+Aschenbrenner proves that under a variety of conditions, optimal
+resource allocation should lead society to invest quickly enough in safety
+over consumption to drive existential risk toward zero. Roughly put, if the
+marginal utility of consumption falls quickly enough and if consumption
+outputs do not increase existential risk much more quickly than safety
+outputs decrease risk, then optimal resource allocation leads to a non-
+trivial probability of humanity surviving for billions of years.
+Aschenbrenner shows that under a range of assumptions, his model
+grounds an existential risk Kuznets curve : a U-shaped relationship between
+time and existential risk (Figure 2). Although existential risk remains high
+today and may increase for several centuries, eventually the diminishing
+marginal utility of consumption and the increasing importance of safety
+should chase risk exponentially toward zero. Until that happens, humanity
+remains in a time of perils, but afterwards, we should expect low levels of
+post-peril risk to continue inde ﬁnitely into the future.
+I think this is among the best arguments for the time of perils hypothe-
+sis. At the same time, I have two doubts about this form of the argument.
+First, the Aschenbrenner model treats consumption as the driver of exis-
+tential risk. But most pessimists do not think that consumption is even the
+primary determinant of existential risk. In the special case of climate risk,
+consumption does indeed drive risk by emitting fossil fuels and causing
+other forms of environmental degradation. But pessimists think that the
+lion’s share of existential risk comes from risks such as rogue arti ﬁcial
+intelligence and sophisticated bioterrorism. These risks are not caused pri-
+marily by consumption, but rather by technological growth. Risks from
+392 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 21
+superintelligence grow with advances in technologies such as machine
+learning, and bioterrorism risks grow with advances in our capacity to syn-
+thesize, analyze, and distribute biological materials. So a reduction in exis-
+tential risk may be largely achieved through slowing growth of technology
+rather by slowing consumption.
+We could revise (3) to let technologies A and B replace consumption
+outputs C as the main drivers of existential risk. But technology occupies a
+very different role from consumption outputs in the Aschenbrenner
+model. One difference is that technology is an input rather than an output
+to production in (1) and (2). In general we have no reason to expect sym-
+metrical results to govern inputs and outputs in mathematical models,
+hence we have no good reason to expect results proved for consumption
+outputs to generalize to technology.
+Another dif ﬁculty is that technology governs both the safety and con-
+sumption sectors, whereas consumption outputs have no direct bearing on
+safety outputs. This is important, because the proofs of Aschenbrenner ’s
+main results rely on the idea that societies can sharply curtail existential risk
+by devoting increasing amounts of labor and scienti ﬁc research to the safety
+sector. But increased labor alone is often insuf ﬁcient to guarantee safety
+Figure 2 The Existential Risk Kuznets Curve. Reprinted from Aschenbrenner,
+“Existential Risk and Growth ”
+393 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 22
+given current technologies, and new safety technologies may themselves
+carry risk. When this is the case, it is not so clear that we can signi ﬁcantly
+reduce risk by shifting labor and research from the consumption sector to
+the safety sector.
+For example, one risk discussed by pessimists is the risk of asteroid
+impacts. 34 T h e r ei sm o u n t i n ge v i d e n c et h a ta na s t e r o i di m p a c td u r i n g
+the Cretaceous period wiped out every land-dwelling mammal
+weighing more than ﬁve kilograms, 35 and a similar impact could well
+extinguish humanity. It is widely accepted that increased labor, given
+current technology, cannot eliminate risks from asteroid impacts.
+Although there are some things we can do to promote safety given cur-
+rent technology, such as stockpiling food, full safety would require the
+capacity to de ﬂect large incoming asteroids. Developing this capacity
+would require research into de ﬂection technologies. But in fact, leading
+pessimists think that researching asteroid de ﬂection technologies
+w o u l db eab a di d e a .36 Deﬂection technologies are likely to be used for
+mining and military applications, a nd those applications carry a higher
+risk of de ﬂecting asteroids toward Earth than away from Earth. Here,
+we have a case where existential risk cannot be substantially reduced
+by reallocating labor to the safety sector and in which safety research
+may increase rather than decrease e xistential risk. Cases such as this
+o n ep u tp r e s s u r eo nt h ei d e at h a tw ec a np r o d u c eam a n y f o l dr e d u c t i o n
+in existential risk by reallocating labor and technological research from
+the consumption to safety sectors.
+So far, we have discussed a series of technical worries for Aschenbrenner’s
+result. Aschenbrenner’s model takes consumption outputs, rather than tech-
+nology to be the primary driver of existe ntial risk. Changing this assumption
+casts doubt on the Aschenbrenner result, since technology is an input rather
+than an output of production and because existential risks brought about by
+safety technologies may be signiﬁcant.
+A different worry is that the Aschenbrenner result holds when resources
+are allocated optimally. As Aschenbrenner notes, this may not be the case.
+34. Bostrom, “Existential Risk Prevention as Global Priority ”; Ord, The Precipice.
+35. Luis Alvarez, Walter Alvarez, Frank Asaro, Helen V. Michel, “Extraterrestrial Cause for
+the Cretaceous-Tertiary Extinction, ” Science 208, no. 4448 (1980):1095 –180; Peter Schulte,
+“The Chicxulub Asteroid Impact and Mass Extinction at the Cretaceous-Paleogene
+Boundary,” Science 327, no. 5970 (2010):1214 –8.
+36. Ord, The Precipice.
+394 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 23
+For one thing, safety is a global public good and theory predicts that
+global public goods will be sharply undersupplied. 37 Even the largest
+countries bear only a fraction of global risk burdens, and each nation
+would prefer to leave existential risk reduction to others. Moreover, much
+of the disvalue of existential risks comes in their impact on the distant
+future, and there are good reasons to expect that far-future value will be
+underpromoted. Indeed, pessimists think that existential risk mitigation
+has been radically underfunded to date. Aschenbrenner ’s model does
+address one reason why future value may be neglected, namely a positive
+rate of pure time preference. But it does not address the many other moti-
+vational and institutional obstacles, such as cognitive biases and short-
+term election cycles, which are often held up as obstacles to longtermist
+political decision-making. 38 For these reasons, we might worry that even if
+an optimal resource allocation would bring an end to the time of perils,
+human societies may suboptimally allocate resources away from existen-
+tial risk mitigation at the expense of continued peril.
+In this section, I considered an argument due to Aschenbrenner for the
+time of perils hypothesis based on the idea of an existential risk Kuznets
+curve. I argued that the Aschenbrenner model assumes, unlike leading
+pessimists, that consumption rather than technological growth drives exis-
+tential risk, and that once this assumption is removed the argument runs
+into trouble on two fronts. I also raised worries for Aschenbrenner ’s
+assumption of optimal resource allocation. Together, I think these argu-
+ments cast some doubt on the idea that the time of perils hypothesis can
+be defended by positing an existential risk Kuznets curve. In the next sec-
+tion, I consider one ﬁnal argument for the time of perils hypothesis.
+VI. SETTLING THE STARS
+It is sometimes proposed that the time of perils will end as human civiliza-
+tion expands throughout the stars. 39 So long as humanity remains tied to
+a single planet, we can be wiped out by a single catastrophe. But if
+37. Ibid.
+38. John and MacAskill, “Longtermist.”
+39. Not all pessimists are convinced: e.g., Ord, The Precipice . And more generally some
+have argued that space settlement increases existential risk, for example by contributing to
+military con ﬂict. Daniel Deudney, Space Expansionism, Planetary Geopolitics, and the Ends of
+Humanity (New York: Oxford University Press, 2020); Phil Torres, “Space Colonization and
+Suffering Risks: Reassessing the ‘Maxipok Rule,’” Futures 100 (2018): 74 –85.
+395 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 24
+humanity settles many different planets, each with its own land mass,
+values and system of government, our geographic, institutional and cul-
+tural diversity may provide good insurance against the spread of catastro-
+phes from one planet to another. Then it might take an unlikely sequence
+of independent calamities to present a permanent challenge to the sur-
+vival or development of human civilization as a whole.
+This thought has been defended at length by the astronomer Milan
+/C19Cirkovi/C19c, who argues that space colonization is the only viable prospect
+for long-term human survival. 40 It was also voiced by Sagan, who con-
+cluded immediately after introducing the concept of the time of perils that
+“every surviving civilization is obliged to become spacefaring — not
+because of exploratory or romantic zeal, but for the most practical reason
+imaginable: staying alive. ”41 The same thought has been cited by Elon
+Musk as one of his primary reasons for pursuing Mars colonization. 42
+Could the prospects for space settlement ground a time of perils hypothe-
+sis of the needed form?
+This is unlikely. To see the problem, distinguish two types of existential
+risks: anthropogenic risks posed by human activity such as greenhouse gas
+emissions and bioterrorism, and natural risks posed by the environment,
+such as asteroid impacts, supervolcanoes or naturally occurring diseases.
+Advocates of space settlement have rightly noted that settling the stars
+could greatly reduce the risk of existential catastrophe from natural
+causes.43 It is exceedingly unlikely for events such as asteroid impacts or
+supervolcanoes to strike two planets in quick succession. But pessimists
+think that the most pressing existential risks are anthropogenic risks,
+rather than natural risks. By way of illustration, Ord estimates natural risk
+in the next century at one in 10,000, but overall existential risk this century
+at one in six. 44 So a reduction in natural risk is cold comfort to the pessi-
+mist, and nothing like the sharp drop in post-peril risk that she needs.
+40. Milan /C19Cirkovi/C19c, “Space Colonization Remains the Only Long-Term Option for Human-
+ity: A Reply to Torres, ” Futures 105 (2019): 166 –73.
+41. Sagan, Pale Blue Dot , 173.
+42. Elon Musk, “Making Humans a Multi-Planetary Species, ” New Space 5, no. 2 (2017):
+46–61.
+43. Joseph Gottlieb, “Space Colonization and Existential Risk, ” Journal of the American
+Philosophical Association 5, no. 3 (2019): 306 –20; James Schwarz, “Our Moral Obligation to
+Support Space Exploration, ” Environmental Ethics 33, no. 1 (2011): 67 –88.
+44. Ord, The Precipice.
+396 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 25
+Could settling the stars bring quick relief for anthropogenic risks? Per-
+haps space settlement would help with some anthropogenic risks, such as
+the risks posed by climate change. But these risks are not the major
+drivers of existential risk pessimism. Ord estimates existential risk from
+climate change in the next century at one in 1000. 45 Many pessimists,
+including Ord, think that a large fraction of anthropogenic risk is driven by
+risks from bioterrorism and the use of arti ﬁcial intelligence systems
+whose goals are misaligned with our own. Could space settlement mitigate
+such risks?
+Perhaps there is a sense in which our very distant descendants may
+be protected from such risks after they have settled many star systems.
+For example, /C19Cirkovi/C19c notes that if the laws of physics prohibit faster-
+than-light travel, then a human civilization spread over many light
+years may have years to prepare against the spread of catastrophes
+between systems. 46 But this will not come about for many millennia, so it
+is of little help to the pessimist who needs to argue that the time of perils
+will be short.
+In the short-term, it is hard to see how feasible levels of space settle-
+ment could protect against risks such as bioterrorism and misaligned
+artiﬁcial intelligence. Are we to imagine that a superintelligent machine
+could come to control all life on Earth, but ﬁnd itself stymied by a few
+stubborn Martian colonists? That a da stardly group of scientists designs
+and unleashes a pandemic which kills every human living on Earth, but
+cannot manage to transport the pathogen to other planets within our
+solar system? Perhaps there is some probability of such scenarios, but
+they hardly ground the manyfold dro p in post-peril risk that the pessi-
+mist needs.
+In this section, we have seen that an appeal to space settlement
+is unlikely to ground the time of perils hypothesis. Although space
+settlement may do much to mitigate natural risks, these risks play only
+a small part in existential risk pessimism. By contrast, it is hard to
+see how space settlement could quickly and effectively mitigate the
+anthropogenic risks underlying pessimistic estimates of current existen-
+tial risk.
+45. Ibid.
+46. /C19Cirkovi/C19c, “Space Colonization.”
+397 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 26
+VII. PHILOSOPHICAL IMPLICATIONS
+This paper explored the relationship between existential risk pessimism
+and the astronomical value thesis. Section II explored a Simple Model of
+existential risk on which the value of existential risk mitigation may be rel-
+atively modest, and is unaffected by existential risk pessimism. Section III
+considered four extensions of the Simple Model. These models suggested
+that existential risk pessimism may lower rather than raise the value of
+existential risk mitigation. The ﬁrst three models also failed to support the
+astronomical value thesis.
+The best way out for the pessimist, I suggested, is to invoke the time of
+perils hypothesis on which existential risk is high now, but will shortly fall
+to a low level. I argued that the time of perils hypothesis could well gro-
+und the astronomical value thesis, so long as the perilous period is short
+and the post-peril risk is low. However, Sections IV–VI considered three
+arguments for the time of perils hypothesis and found these arguments to
+be inconclusive. This discussion has at least four important philosophical
+implications which are worth exploring.
+VII.A. The Demandingness of Consequentialism
+A common complaint against consequentialism is that consequentialism
+is too demanding. 47 Traditionally, the problem is expressed in the follow-
+ing way: consequentialism demands a great degree of personal sacri ﬁce
+by present individuals in order to bene ﬁt other present individuals. For
+example, we might be obligated to donate a good deal of our savings to
+beneﬁtt h ep o o r .48 This strikes some authors as implausible, because it
+makes actions which seem permissible but supererogatory into obliga-
+tory actions. 49
+47. For discussion see Shelly Kagan, “Does Consequentialism Demand Too Much? Recent
+Work on the Limits of Obligations, ” Philosophy & Public Affairs 13, no. 3 (1984): 239 –54; Tim
+Mulgan, “How Satis ﬁcers Get Away With Murder, ” International Journal of Philosophical
+Studies 9, no. 1 (2001): 41 –46; David Sobel, “The Impotence of the Demandingness
+Objection,” Philosopher’s Imprint 7, (2007): 1 –17.
+48. Theron Pummer, “Whether and Where to Give, ” Philosophy & Public Affairs 44, no.
+1 (2016): 77 –95; Peter Singer, “Famine, Af ﬂuence, and Morality, ” Philosophy & Public Affairs
+1, no. 3 (1972): 229 –43.
+49. Schef ﬂer, Samuel, The Rejection of Consequentialism: A Philosophical Investigation of the
+Considerations Underlying Rival Moral Conceptions(New York: Oxford University Press, 1994).
+398 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 27
+Some recent authors have thought that consequentialism is even more
+demanding than this. 50 Given the scale of humanity ’s future, consequen-
+tialism seems to require present people to use a good deal of our wealth
+to bene ﬁt future people. If existential risk is high, we should use that
+wealth to mitigate existential risk, and if existential risk is low, we should
+invest our wealth to build institutions and economic resources for the
+future.51 This may strike readers as even less plausible, because it involves
+neglecting important contemporary problems such as racial injustice or
+global poverty. Some readers may think that funneling resources away
+from these contemporary problems is neither obligatory nor even super-
+erogatory, but instead ﬂatly impermissible.
+One implication of this paper is that existential risk pessimism
+tends to favor the original statement of the demandingness problem.
+If existential risk is indeed high, then it is relatively less important to
+mitigate existential risk, and it will be also relatively less important
+to save resources for the future, since future gains are less likely to
+be realized. That means it may indeed be better for consequentialists
+to direct their resources toward pr esent people. This should be wel-
+come news for the consequentialist, since it raises the possibility of
+avoiding a strengthened form of the demandingness objection to
+consequentialism.
+VII.B. Longtermism
+An increasing number of philosophers identify as longtermists. 52 As an
+axiological matter, longtermism h olds roughly that the best thing we
+c a nd ot o d a yi st oa c tt ob e n eﬁt our far-future descendants. A bit more
+precisely, Hilary Greaves and William MacAskill de ﬁne axiological
+strong longtermism as follows:
+50. Andreas Mogensen, “Moral Demands and the Far Future, ” Philosophy and Phenome-
+nological Research 103, no. 3 (2021): 567 –85.
+51. Philip Trammel, “Dynamic Public Good Provision Under Time Preference Heteroge-
+neity: Theory and Applications to Philanthropy, ” Global Priorities Institute Working Paper
+9-2021 (2021): 1 –80, https://globalprioritiesinstitute.org/wp-content/uploads/Trammell-
+Dynamic-Public-Good-Provision-under-Time-Preference-Heterogeneity.pdf.
+52. Greaves and MacAskill, “Strong Longtermism ”; MacAskill, “What we owe ”; Ord, The
+Precipice; Christian Tarsney, “The Epistemic Challenge to Longtermism, ” Global Priorities
+Institute Working Paper 3-2022 (2022): 1 –42, https://globalprioritiesinstitute.org/wp-content/
+uploads/Tarsney-Epistemic-Challenge-to-Longtermism.pdf.
+399 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 28
+Axiological strong longtermism (ASL) : In the most important decision
+situations facing agents today:
+(1) Every option that is near-best overall is near-best for the far
+future.
+(2) Every option that is near-best overall delivers much larger bene-
+ﬁts in the far future than in the near future. 53
+In addition to its philosophical importance, longtermism has had
+tremendous public impact through popular publications. 54 It has also
+exerted a substantial in ﬂuence on charitable giving, drawing money away
+from areas such as global health and poverty reduction and toward causes
+such as existential risk mitigation.
+Many arguments for ASL cite existential risk mitigation as among the best
+motivations for ASL. 55 Many longtermists are also pessimists about current
+levels of existential risk. For example, we saw that Toby Ord posits a 1/6
+chance of existential catastrophe by 2100. One of the lessons of this paper is
+that existential risk pessimism tends to signi ﬁcantly lower the value of exis-
+tential risk mitigation. If we reject th e time of perils hypothesis but remain
+pessimistic about levels of existential risk, it may well turn out that the value
+of existential risk mitigation is insufﬁcient to ground ASL in many contempo-
+rary decision problems. This would rule out a popular argument for ASL.
+More generally, Amanda Askell and Sven Neth have suggested that
+longtermists face an optimism/pessimism dilemma .56 If longtermists are
+optimistic about the value of the future, then it becomes harder to identify
+tractable ways to improve the future. But if longtermists are pessimistic
+about the value of the future, then it becomes less important to preserve
+the future. The argument in this paper provides some support for the
+pessimism horn of Askell and Neth ’s dilemma. Existential risk pessi-
+mism is one of the most common ways for longtermists to be pessimis-
+tic about the value of the future. We have seen that existential risk
+pessimism strongly reduces the value of existential risk mitigation.
+Future work might explore the impact of existential risk pessimism on
+53. Greaves and MacAskill, “Strong Longtermism.”
+54. Ord, The Precipice; MacAskill, “What We Owe .”
+55. Greaves and MacAskill, “Strong Longtermism”; Bostrom, “Existential Risk.”
+56. Amanda Askell and Sven Neth, “Longtermist Myopia ” in Essays on longtermism ,
+ed. Hilary Greaves, Jacob Barrett, and David Thorstad (Oxford: Oxford, forthcoming).
+400 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 29
+other efforts beyond existential r isk mitigation to improve the long-
+term future. Plausibly, the models in this paper should exert signi ﬁcant
+downward pressure on the values of those actions due to uncertainty
+about the length of the future that is being improved by our actions. In
+this way, it may be productive to i nterpret this paper as an avenue of
+support for the pessimism horn of Askell and Neth ’so p t i m i s m /
+pessimism dilemma.
+VII.C. Discounting
+A common way to prevent long-term value from gaining undue impor-
+tance in axiological discussions is to apply a discount rate whereby future
+value is discounted relative to present value. Discount rates of several per-
+cent per year are standardly applied to value quantities such as the harms
+caused by climate change 57 and the bene ﬁts of policy interventions. 58
+Beyond standard economic sources of diminishing value, such as
+quality depreciation or monetary in ﬂation, there are two common ways
+to justify discounting future value. F irst, we may discount future value
+due to uncertainty: future gains are devalued because we are unsure
+whether we will actually realize them. 59 Second, we may discount future
+value due to pure time preference, the bare axiological view that present
+beneﬁts matter more than future bene ﬁts because of their temporal
+location.
+Although pure time preference is popular in some disciplines, many
+philosophers ﬁnd pure time preference dif ﬁcult to justify. 60 For many phi-
+losophers, it is hard to see how the mere temporal location of bene ﬁts
+could make those bene ﬁts matter more or less. However, appeals to pure
+time preference 61 or close analogs thereof 62 have recently surfaced as
+57. Partha Dasgupta, “Discounting Climate Change, ” Journal of Risk and Uncertainty
+37, no. 2 –3 (2008): 141 –69.
+58. Hilary Greaves, “Discounting for Public Policy: A Survey, ” Economics and Philosophy
+33, no. 3 (2017): 391 –439.
+59. See Xavier Gabaix and David Laibson, “Myopia and Discounting, ” National Bureau of
+Economic Research Working Paper 23254 (2017): 1 –50, https://www.nber.org/papers/
+w23254, for a good explanation of the relationship between uncertainty and discounting.
+60. John Broome, “Discounting the Future, ” Philosophy & Public A ffairs 23, no. 2 (1994):
+128–56; Stephen Gardiner, “Ethics and Global Climate Change, ” Ethics 114, no. 3 (2004):
+555–600.
+61. Lloyd, “Time Discounting.”
+62. Mogensen, “Ethical Argument For Positive δ.”
+401 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 30
+strategies for resisting axiological longtermism. Here, the thought may be
+that uncertainty-based discounting alone would not be enough to push
+far-future bene ﬁts to a level comparable to short-term bene ﬁts.
+The discussion in this paper suggests a route by which some opponents
+of longtermism could make do with uncertainty-based discounting with-
+out appeal to pure time preference. In the models of Sections II–III, high
+rates of existential risk generate substantial uncertainty about whether
+future value will be realized, because we are uncertain about whether
+there will be humans around to realize this value. Although these models
+make no appeal to pure time preference, we saw that on their own, these
+models substantially discount future value when combined with pessimis-
+tic views about existential risk. This discussion shows how existential risk
+pessimism could be used to replace pure time preference in discounting
+far-future value, even under relatively optimistic assumptions about the
+amount of value that future centuries could hold.
+VII.D. The Moral Importance of Existential Risk Mitigation
+Where does this discussion leave the case for existential risk mitigation? To
+some extent, this depends on readers ’views about the cost-effectiveness of
+existing opportunities to mitigate existential risks. Perhaps some efforts to
+mitigate existential risks are so cost-effective that they can be justi ﬁed only
+by their bene ﬁts for agents alive today. 63 The arguments of this paper will
+do little to challenge the value of such interventions. More generally, we
+might sympathize with Ord, who bemoans the fact that the world spends
+more on ice cream than on existential risk mitigation. 64 Existential risk miti-
+gation could turn out to be, on the current margin, quite valuable. But in
+general, the models of this paper suggest that existential risk mitigation may
+not be as important as many pessimists have taken it to be, and crucially
+that pessimism is a hindrance rather than a support to the case for existen-
+tial risk mitigation. The case for existential risk mitigation is strongest under
+more optimistic assumptions about existential risk.
+63. See Carl Shulman and Elliott Thornley, “How Much Should Governments Pay to Pre-
+vent Catastrophes? Longtermism ’s Limited Role ” in Essays on Longtermism , eds. Jacob
+Barrett, Hilary Greaves, and David Thorstad (Oxford: Oxford University, forthcoming).
+64. Ord, The Precipice.
+402 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 31
+CONFLICT OF INTEREST
+The author declares no con ﬂict of interest.
+APPENDIX A
+PROOFS OF RESULTS
+The simple model
+Simple ModelðÞ VW½/C138 ¼ v
+X∞
+i¼1
+1 /C0 rðÞ i:
+Note that VW½/C138 is a truncated geometric series so that:
+VW½/C138 ¼ v 1
+1 /C0 1 /C0 rðÞ /C0 1
+/C18/C19
+¼ v1 /C0 r
+r :
+Let X be an intervention reducing risk in this century to 1 /C0 fðÞ r, and
+let W X be the result of performing X . Then
+VW X½/C138 ¼ v 1 /C0 1 /C0 fðÞ rðÞ
+X∞
+i¼1
+1 /C0 rðÞ i/C0 1
+¼ v 1 /C0 1 /C0 fðÞ rðÞ 1
+1 /C0 1 /C0 rðÞ
+/C18/C19
+¼ v 1 /C0 1 /C0 fðÞ rðÞ
+r :
+And hence:
+VX½/C138 ¼ VW X½/C138 /C0 VW½/C138
+¼ v 1 /C0 1 /C0 fðÞ rðÞ
+r /C0 v1 /C0 r
+r
+¼ fv:
+Absolute risk reduction
+Let X ABS be an intervention reducing risk in this century to r /C0 f for
+f ≤ r. Then:
+403 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 32
+VW X½/C138 ¼ v 1 /C0 1 /C0 fðÞ rðÞ
+X∞
+i¼1
+1 /C0 rðÞ i/C0 1
+¼ v1 /C0 r /C0 fðÞ
+r :
+So that:
+VX½/C138¼ VW X ABS½/C138 /C0 VW½/C138
+¼ v 1 /C0 r /C0 fðÞ
+r /C0 1 /C0 r
+r
+/C20/C21
+¼ fv=r:
+Linear growth
+Linear GrowthðÞ VW½/C138 ¼ v
+X∞
+i¼1
+i 1 /C0 rðÞ i:
+Note that VW½/C138 is a polylogarithm with order /C0 1. Recalling that
+X∞
+i¼1
+zi
+i/C0 1 ¼ z
+1 /C0 zðÞ 2 :
+we have:
+VW½/C138 ¼ v 1 /C0 r
+1 /C0 1 /C0 rðÞ½/C138 2 ¼ v 1 /C0 rðÞ =r2:
+If X produces a relative reduction of risk by f then:
+VW X½/C138 ¼ v 1 /C0 1 /C0 fðÞ rðÞ
+X∞
+i¼1
+i 1 /C0 rðÞ i/C0 1
+¼ v1 /C0 1 /C0 fðÞ r
+1 /C0 r
+X∞
+i¼1
+i 1 /C0 rðÞ i
+¼ v 1 /C0 1 /C0 fðÞ r
+1 /C0 r
+/C18/C19 1 /C0 r
+r2
+/C18/C19
+¼ v1 /C0 1 /C0 fðÞ r
+r2 :
+404 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 33
+So that:
+VX½/C138 ¼ VW X½/C138 /C0 VW½/C138
+¼ v1 /C0 1 /C0 fðÞ r
+r2 /C0 v1 /C0 r
+r2
+¼ fv=r:
+Quadratic growth
+Quadratic GrowthðÞ VW½/C138 ¼ v
+X∞
+i¼1
+i2 1 /C0 rðÞ i:
+Note that VW½/C138 is a polylogarithm with order /C0 2. Recalling that
+X∞
+i¼1
+zi
+i/C0 2 ¼ z 1 þ zðÞ
+1 /C0 zðÞ 3
+we have
+VW½/C138 ¼ v 1 /C0 rðÞ 1 þ 1 /C0 rðÞðÞ
+1 /C0 1 /C0 rðÞðÞ 3 ¼ v 1 /C0 rðÞ 2 /C0 rðÞ
+r3 :
+With X as before we have:
+VW X½/C138 ¼ v 1 /C0 1 /C0 fðÞ rðÞ
+X∞
+i¼1
+i2 1 /C0 rðÞ i/C0 1
+¼ v1 /C0 1 /C0 fðÞ r
+1 /C0 r
+X∞
+i¼1
+i2 1 /C0 rðÞ i
+¼ v 1 /C0 1 /C0 fðÞ r
+1 /C0 r
+/C18/C19 1 /C0 rðÞ 2 /C0 rðÞ
+r3
+/C18/C19
+¼ v 1 /C0 1 /C0 fðÞ r½/C138 2 /C0 rðÞ
+r3 :
+This gives:
+405 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 34
+VX½/C138¼ VW X½/C138 /C0 VW½/C138
+¼ v 1 /C0 1 /C0 fðÞ r½/C138 2 /C0 rðÞ
+r3 /C0 v 1 /C0 rðÞ 2 /C0 rðÞ
+r3
+¼ v 2 /C0 rðÞ
+r3
+/C18/C19
+1 /C0 1 /C0 fðÞ r /C0 1 /C0 rðÞ½/C138
+¼ v 2 /C0 rðÞ
+r3
+/C18/C19
+frðÞ
+¼ fv 2 /C0 rðÞ =r2:
+Global risk reduction
+If X produces a global (relative) reduction in risk by f , then
+VW X½/C138 ¼ v
+X∞
+i¼1
+1 /C0 1 /C0 fðÞ rðÞ i ¼ v1 /C0 1 /C0 fðÞ r
+1 /C0 fðÞ r :
+so that
+VX½/C138¼ VW X½/C138 /C0 VW½/C138
+¼ v1 /C0 1 /C0 fðÞ r
+1 /C0 fðÞ r /C0 v1 /C0 r
+r
+¼ v
+r
+/C16/C17 1 /C0 1 /C0 fðÞ r /C0 1 /C0 fðÞ 1 /C0 rðÞ
+1 /C0 f
+/C18/C19
+¼ v
+r
+f
+1 /C0 f :
+The time of perils
+Time of PerilsðÞ VW½/C138 ¼
+XN
+i¼1
+v 1 /C0 rðÞ i þ 1 /C0 rðÞ NX∞
+i¼1
+v 1 /C0 rlðÞ i:
+Note that:
+406 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 35
+VW½/C138 ¼ v 1 /C0 1 /C0 rðÞ Nþ1
+1 /C0 1 /C0 rðÞ /C0 1
+"#
+þ 1 /C0 rðÞ N v1 /C0 rl
+rl
+¼ v 1 /C0 r
+r 1 /C0 1 /C0 rðÞ N/C2/C3
+þ 1 /C0 rðÞ N v1 /C0 rl
+rl
+:
+If X leads to a relative reduction of risk by f in the next century, then:
+VW X½/C138 ¼ 1 /C0 1 /C0 fðÞ rðÞ v
+XN
+i¼1
+1 /C0 rðÞ i/C0 1 þ 1 /C0 rðÞ N /C0 1v
+X∞
+i¼1
+1 /C0 rlðÞ i
+"#
+¼ v 1 /C0 1 /C0 fðÞ rðÞ 1 /C0 1 /C0 rðÞ N
+r þ 1 /C0 rðÞ N/C0 1V safe
+"#
+:
+Subtracting term-wise gives:
+VX½/C138 ¼ VW X½/C138 /C0 VW½/C138
+¼ v 1 /C0 1 /C0 rðÞ N/C2/C3
+r 1 /C0 1 /C0 fðÞ r /C0 1 /C0 rðÞ½/C138 þ
+V safe 1 /C0 1 /C0 fðÞ rðÞ 1 /C0 rðÞ N/C0 1 /C0 1 /C0 rðÞ N/C2/C3
+¼ fv 1 /C0 1 /C0 rðÞ N/C2/C3
+þ 1 /C0 rðÞ N/C0 1V safe 1 /C0 1 /C0 fðÞ r /C0 1 /C0 rðÞ½/C138
+¼ fv 1 /C0 1 /C0 rðÞ N/C2/C3
+þ fr 1 /C0 rðÞ N/C0 1V safe:
+APPENDIX B
+RAPID VALUE GROWTH
+Some readers may be interested in examining whether the results of
+Section III.B generalize to more extreme forms of value growth. The
+models in Section III.B are already more generous than their immediate
+predecessors: both Ord and Adamczewski consider only linear growth,
+whereas Section III.B extends their results to the case of quadratic growth.
+However, in this appendix, I consider extensions to cubic and exponential
+growth.
+407 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 36
+Cubic growth
+Some readers may think that the value of future centuries grows cubically
+in the number of elapsed centuries. For example, considers a scenario in
+which humanity begins traveling the stars at a ﬁxed speed in all directions
+at once, colonizing all habitable planets in our path. 65 So long as this
+period of aggressive expansion continues, we will see cubic growth in the
+area of settled space, which could be argued to ground cubic growth in
+the value of future centuries.
+I would like to urge caution in modeling inde ﬁnite cubic value growth.
+One reason for caution is that our best demographic models project that
+the future human population will shrink rather than grow, and that the
+age of Malthusian expansion in which rapid resource acquisition allows us
+to quickly grow the human population is behind us. 66 Another caution is
+that even a spacefaring population would have to be quite aggressively
+focused on expansion to ﬁnd itself setting sail in every direction at once
+for the purpose of colonization, maintaining this pattern of expansion over
+many centuries. Finally, as we saw in this paper, the timing of expansion
+matters: if aggressive interstellar expansion is meant to ground cubic value
+growth, then that period of expansion had better begin soon, or it will not
+be much help to the value of existential risk mitigation.
+At the same time, cubic growth leads to a broadly similar pattern as the
+models of Section III.B.
+Cubic GrowthðÞ VW½/C138 ¼ v
+X∞
+i¼1
+i3 1 /C0 rðÞ i:
+Note that VW½/C138 is a polylogarithm with order /C0 3. Recalling that:
+X∞
+i¼1
+zi
+i/C0 3 ¼ z 1 þ 4z þ z2ðÞ
+1 /C0 zðÞ 4
+65. Tarsney, “The Epistemic Challenge. ”
+66. Maya Eden and Alexandrie Gustav, “Is Extinction Risk Mitigation Uniquely Cost-Effec-
+tive? Not in Standard Population Models, ” in Essays on Longtermism , eds. Jacob Barrett,
+Hilary Greaves, and David Thorstad (Oxford: Oxford University, forthcoming); Michael Ger-
+uso and Dean Spears, “With a Whimper: Depopulation and Longtermism, ” in Essays on Long-
+termism, eds. Jacob Barrett, Hilary Greaves, and David Thorstad (Oxford: Oxford University,
+forthcoming).
+408 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 37
+we have:
+VW½/C138 ¼ r2 /C0 6r þ 6ðÞ 1 /C0 rðÞ
+r4 :
+If X leads to a relative reduction of risk by f in the next century, then:
+VW X½/C138 ¼ 1 /C0 1 /C0 fðÞ rðÞ v þ v
+X∞
+i¼1
+i þ 1ðÞ 3 1 /C0 rðÞ i
+ !
+¼ 1 /C0 1 /C0 fðÞ rðÞ v þ v
+1 /C0 r
+/C16/C17 X∞
+i¼1
+i þ 1ðÞ 3 1 /C0 rðÞ iþ1
+ !
+¼ 1 /C0 1 /C0 fðÞ rðÞ v þ 1
+1 /C0 rðÞ VW½/C138 /C0 v 1 /C0 rðÞðÞ ¼ 1 /C0 1 /C0 fðÞ r
+1 /C0 r VW½/C138
+/C18
+So that:
+VX½/C138 ¼ VW X½/C138 /C0 VW½/C138
+¼ VW½/C138 1 /C0 1 /C0 fðÞ rðÞ
+1 /C0 r /C0 1
+/C18/C19
+¼ VW½/C138 fr
+1 /C0 r
+¼ fr 2 /C0 6r þ 6ðÞ
+r3 :
+As before, we see that pessimism decreases rather than increases the
+value of existential risk mitigation. V[X] is bounded above by 7/ r3, so that
+to a crude approximation V[X] decays cubically in the level r of starting
+risk. And as before, we cannot get pessimism and the astronomical value
+thesis to be true together. Table B1 illustrates these lessons by extending
+Table 1 to cover the case of cubic value growth.
+These values will be signi ﬁcantly reduced if the onset of cubic growth is
+delayed.67
+67. See Tarsney, “The Epistemic Challenge, ” for a complementary model with delayed
+onset of cubic growth.
+409 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 38
+Exponential growth
+Some readers may wonder whether the results of Section III.B general-
+ize to the case of inde ﬁnite exponential growth in the value of a
+century. The most important thing to say about exponential models of
+value growth is that they are implausible. Even when we look at
+growth in economic outputs such as GDP, a few recent centuries
+of exponential growth present as an island among millions of years
+of previous subexponential growth. Although many economists
+think that exponential GDP growth may continue for some time yet,
+no economists project that expon ential growth will continue inde ﬁ-
+nitely, because exponential functions grow far too quickly in the long
+run. For example, projecting forward an estimated 2.1% annual growth
+in per-capita GDP during this century into the inde ﬁnite future,
+starting from today ’s per-capita world GDP of $12,000, would yield a
+per-capita GDP above $10 100 within 110 centuries. 68 That is a very
+large number.
+Another reason to be skeptical of inde ﬁnite exponential growth is
+that exponential economic growth need not translate into exponential
+value growth. From the fact that Elon Musk is over a million times
+richer than I am, it does not follow that Musk ’s well-being is a million
+times higher than mine. The most plausible way to recover exponential
+value growth from exponential economic growth would be to posit a
+tight Malthusian link between GDP and population, but as we saw
+above, most economists think that t his Malthusian regime is gone and
+may never return. 69
+Table B1 Value of 10% Relative Risk Reduction across Growth Models and Risk
+Levels
+r = 0.2 r = 0.02 r = 0.002 r = 0.0002
+Linear growth 0.5v 5v 50v 500v
+Quadratic growth 4.5v 495v 49,950v 5 /C2 106v
+Cubic growth 60.5v 73,505v 7.5 /C2 107v 7.5 /C2 1010v
+68. Peter Christensen, Kenneth Gillingham, and William Nordhaus, “Uncertainty in Fore-
+casts of Long-Run Economic Growth, ” Proceedings of the National Academy of Sciences
+115, no. 21 (2018): 5409 –14.
+69. Eden and Gustav, “Extinction Risk Mitigation ”; Geruso and Spears, “With a Whimper. ”
+410 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 39
+Readers interested in exponential growth models may want to consult
+Leopold Aschenbrenner. 70 Alternatively, here is an exponential growth
+model in the spirit of this paper.
+Exponential growth values the world at:
+VW½/C138 ¼ v
+X∞
+i¼1
+a 1 /C0 rðÞðÞ i
+where a is the rate of per-century value growth. This diverges for
+a ≥ 1/(1 /C0 r) and otherwise converges to:
+VW½/C138 ¼ va 1 /C0 rðÞ
+1 /C0 a 1 /C0 rðÞ :
+In the convergent case, if X leads to a relative reduction of risk by f in
+the next century, then:
+VW X½/C138 ¼ 1 /C0 1 /C0 fðÞ rðÞ av þ av
+X∞
+i¼1
+a 1 /C0 rðÞðÞ i
+"#
+¼ a 1 /C0 1 /C0 fðÞ rðÞ v þ Vw½/C138ðÞ :
+And hence:
+V X½/C138 ¼ VW X½/C138 /C0 V W½/C138 ¼ Vw½/C138 a 1 /C0 1 /C0 fðÞ rðÞ /C0 1ðÞ þ a 1 /C0 1 /C0 fðÞ rðÞ v:
+We can explore model behavior by writing a = 1 + w, so that for exam-
+ple w = 0.2 represents 20% annual value growth. Roughly speaking, V[X]
+Table B2 Value of 10% Relative Risk Reduction across Levels of Background Risk and
+Value Growth Under an Exponential Model
+r = 0.001 r = 0.01 r = 0.1 r = 0.2
+w = 0.001 100.1v 0.1v 0.1v 0.1v
+w = 0.01 DIV 10.1v 0.1v 0.1v
+w = 0.1 DIV DIV 1.1v 0.2v
+w = 0.2 DIV DIV DIV 0.6v
+70. Leopold Aschenbrenner, “Existential Risk and Growth. ”
+411 High Risk, Low Reward
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+PDF PAGE 40
+diverges when w signi ﬁcantly outstrips per-century risk r. When w meets
+or falls below per-century risk, the exponential growth model behaves
+somewhat similarly to the ambitious growth models considered in
+Section III, such as quadratic growth. By way of illustration, here is the
+value of a 10% relative reduction of risk in this century across values of w,
+r, with DIV indicating divergence (Table B2).
+412 Philosophy & Public Affairs
+ 10884963, 2023, 4, Downloaded from https://onlinelibrary.wiley.com/doi/10.1111/papa.12248 by Oxford University, Wiley Online Library on [19/12/2023]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

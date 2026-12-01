@@ -1,0 +1,29 @@
+{
+  "closure_reversal": {
+    "analytic_nonclosure": true,
+    "fully_retirable_closes_at_13": true,
+    "persistent_finite_path_stays_open": true
+  },
+  "delegation": {
+    "all_H_independence_delegated": true,
+    "zero_persistence_exact_F_null": true
+  },
+  "hazard_semantics": {
+    "safety_cell_hazard_declines_with_persistence": true,
+    "same_initial_marginal_hazard": true
+  },
+  "matched_stock": {
+    "partition_exact_all_cells": true,
+    "same_total_path": true
+  },
+  "phase": {
+    "persistent_no_safety_divergent": true,
+    "persistent_safety_convergent": true,
+    "persistent_safety_open_and_positive_terminal": true
+  },
+  "retirement_isolation": {
+    "persistent_remainder_one": true,
+    "retirable_drained": true,
+    "retirement_counter_stops_at_retirable_total": true
+  }
+}

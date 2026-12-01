@@ -1,0 +1,80 @@
+{
+  "alpha": 0.7,
+  "analytic_premises": {
+    "dependence_assumption": "independent_trials",
+    "load_assumption": "eventually_positive_bounded",
+    "regularity_assumption": "origin_fixed_stock_regular_exponential_hazard"
+  },
+  "barrier": 517947.4679232027,
+  "cells": [
+    {
+      "cell_id": "A_B_fully_retirable",
+      "expected_theorem_class": "convergent",
+      "g": 0.0,
+      "persistence": {
+        "kind": "all_retirable"
+      },
+      "q": 0.0,
+      "role": "exact inherited E/F/H null and fully retirable closure"
+    },
+    {
+      "cell_id": "B_C_persistent_no_safety",
+      "expected_theorem_class": "divergent",
+      "g": 0.0,
+      "persistence": {
+        "kind": "first_created_unit_persistent"
+      },
+      "q": 0.0,
+      "role": "matched-stock closure reversal and positive hazard floor"
+    },
+    {
+      "cell_id": "D_persistent_safety_growth",
+      "expected_theorem_class": "convergent",
+      "g": 0.0,
+      "persistence": {
+        "kind": "first_created_unit_persistent"
+      },
+      "q": 0.04,
+      "role": "persistent open gate with summable autonomous-safety attenuation"
+    }
+  ],
+  "config_sha256": "347b7baadd6f840dec8aed5b17e76b1970c898d2b80982dd582388c28b1de060",
+  "creation": {
+    "creation_step": 1,
+    "kind": "origin_fixed_stock",
+    "total_created": 12
+  },
+  "dependence": {
+    "kind": "constant_u",
+    "numerator": 1,
+    "denominator": 1,
+    "t_start": 1
+  },
+  "horizon": 80,
+  "inherited_authority": {
+    "common_mode_dependence_py_sha256": "ede196d43770118d9434e389d6f8c533d8a6035ccbb0ce81cd1351223de2e4cc",
+    "exact_g_py_sha256": "7ffed4c3bf72704090aef93af1a885d33026c23ffffe9d73561143f47d3bf8cf",
+    "exposure_intensity_py_sha256": "d89fb2eb8c3f69e02a16f6f4961f850954d0f3562dd40920d6d22d8bae27aede",
+    "hazard_py_sha256": "16a7db2b1446f58bb1a16c4d3c25b6d19b276412bf1f2982c24d3d74fb9b8d8a",
+    "i1_commit": "b53d1c1980821969ea2c3b03ec6b41a59cba460b",
+    "i1_sha256": "944bb414aa89e7b8db85fe0ac0a4b287d3d0ca81ae8738dce678556f82b887b2",
+    "persistent_danger_certification_py_sha256": "cdaa862ec1987296d68419c9208b9500bdf54694a26c3bcde15d78c75ec01bca",
+    "persistent_danger_py_sha256": "d921eac79afd765791da0a5e14c9ad48eb01e6f243f83d5370e2bdf697b339e8"
+  },
+  "intensity": {
+    "kind": "one",
+    "t_start": 1
+  },
+  "kappa": 0.8,
+  "milestone": "M3-I2",
+  "numerical_contract": {
+    "exact_integer_stock": true,
+    "finite_float_rtol": 1e-12,
+    "nonunderflowing_survival_precision": 18
+  },
+  "reporting_contract": {
+    "overwrite_retained_output": false,
+    "transactional_retention": true
+  },
+  "scientific_monte_carlo": "NO"
+}

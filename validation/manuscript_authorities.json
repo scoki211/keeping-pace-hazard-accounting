@@ -1,0 +1,30 @@
+{
+  "authorities": [
+    {
+      "path": "sc_a5/Manuscript_draft/main.tex",
+      "bytes": 75586,
+      "sha256": "70094b89f500d796b0d40df9bd320464830e0e32c4f6d628b3ad6ba544f2b646",
+      "original_identical": true
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/main.pdf",
+      "bytes": 1717189,
+      "sha256": "3d43a75d1758e590d25f716baa94591bcea9db2ba34907212390a1b52b6ba2eb",
+      "original_identical": true
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/supplement.tex",
+      "bytes": 59478,
+      "sha256": "1be912ccb864e5ae2dedb0e7a3383cfc3d60805085d30065d2a34d70c9c4d589",
+      "original_identical": true
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/supplement.pdf",
+      "bytes": 570983,
+      "sha256": "6d0362ecedd5ac9b848a914c54023c6961758c85f887a681baf3b1481a454548",
+      "original_identical": true
+    }
+  ],
+  "requested_path_resolution": "No ExRisk/manuscript_draft directory found; updated files in sc_a5/Manuscript_draft are the package-authoritative versions and match research originals. Older root main.pdf and older ledger IDs are historical context only.",
+  "unavailable_methods_ledger": "Not required by explicit user instruction. Historical labels retained from embedded census."
+}

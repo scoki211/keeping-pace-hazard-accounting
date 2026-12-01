@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "unique_normalized_trajectories": 268,
+  "endpoint_rows": 840,
+  "terminal_rows": 32,
+  "grid_pair_rows": 504,
+  "terminal_pair_rows": 10,
+  "retained_path_rows": 16800,
+  "decomposition_rows": 36,
+  "decomposition_step_rows": 14400,
+  "witness_rows": 22,
+  "max_retained_recovery_error": 0.0,
+  "retained_bitwise_recovered_path_rows": 16800,
+  "max_decomposition_closure_error": 1.3877787807814457e-17,
+  "SC_A1_migration_cases": 24,
+  "original_Figure3_recovered_rows": 1200,
+  "scientific_randomness": false,
+  "source_checks": {
+    "source_files": 74,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS"
+  },
+  "config_SHA256": "f1ea643e526388648f02e04bfc9307cd58e670482165d4d68a634d3d7beef9cb",
+  "implementation_lock": "dc8539e35edff4782a0a0030228ec021ccda15b5",
+  "imports_seconds": 0.4863931669970043,
+  "input_census_seconds": 0.16245975000492763,
+  "numerical_seconds": 3.825421166999149,
+  "serialization_seconds": 0.292204583005514,
+  "total_imports_through_reporting_seconds": 4.787014333996922,
+  "peak_RSS_MiB": 163.9375,
+  "extra_tail_steps": 0,
+  "integer_count_cache": {
+    "hits": 259,
+    "misses": 9,
+    "maxsize": 64,
+    "currsize": 9
+  }
+}

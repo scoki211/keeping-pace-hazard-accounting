@@ -1,0 +1,102 @@
+{
+  "changes": [
+    {
+      "path": "ENVIRONMENT_AUDIT.md",
+      "before": "02bb7f484d5383c2f93755072546fb69fa7611b0f1e485aa61823d7f3ae033bf",
+      "after": "6798a1ab94e37ff6d55bae95786ba99d8ef7dd197eb3da5e8603ce137c01a9c2",
+      "kind": "packaging"
+    },
+    {
+      "path": "README.md",
+      "before": "1c4813646a9b1929530bcbaacd0a28746bf900efc3b9e7c72d7ecda7ad5de76d",
+      "after": "7ee0211f9862e7890f58435a9bc62cec6015f589449069fbfc72cf848a6fba54",
+      "kind": "packaging"
+    },
+    {
+      "path": "RESULT_COMMAND_MAP.csv",
+      "before": "619ea2558e6018d523ce344499fec3af066d1aafe9fc4538c8095bbf095e227a",
+      "after": "af2316a1535e91d01ee64f1c0656562d0dcd04a9d4a2276ea379beb00a3478d6",
+      "kind": "packaging"
+    },
+    {
+      "path": "SCOPE_AND_DEPENDENCIES.md",
+      "before": "7b5da1d4f01b426087a78fa26bc482d2fffad10ed4371ac0f7a2045edacfa987",
+      "after": "baafe804156870a89bef7cf30c7d78ae58313c9a038c5e8da636b9eec54e9285",
+      "kind": "packaging"
+    },
+    {
+      "path": "VALIDATION_REPORT.json",
+      "before": null,
+      "after": "15ec6cb1bb76da8e29fd699f1f542263acdc816cf86ae8fa005a215ae179337b",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/CLAIM_TO_EVIDENCE.csv",
+      "before": null,
+      "after": "eef4f58514014cc70298c7cfe6ba95ccc1953ba4073026da1af2d7d0df1eb496",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "before": "a287c0aec4b6d7248b6dec47280cc6d56ca930608185874c3ae928ae3830fa55",
+      "after": "ea963342e22867e02110e3b3a913d7005e91c7d3354912635de47649e9735cd2",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/FIGURE_OUTCOMES.json",
+      "before": null,
+      "after": "db1a1806388cbdc0598210b43d5fe2907b82783f7cef24399927cdf4fe976f18",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/VALIDATED_ENVIRONMENT.json",
+      "before": null,
+      "after": "6beed12554a11c4da36235dfeb006211bb1991509bc3ab0f322ed69c5e87fec0",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/packaging_snapshot_2026-11-03/ENVIRONMENT_AUDIT.md",
+      "before": null,
+      "after": "02bb7f484d5383c2f93755072546fb69fa7611b0f1e485aa61823d7f3ae033bf",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/packaging_snapshot_2026-11-03/SCOPE_AND_DEPENDENCIES.md",
+      "before": null,
+      "after": "7b5da1d4f01b426087a78fa26bc482d2fffad10ed4371ac0f7a2045edacfa987",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/packaging_snapshot_2026-11-03/requirements-verification.txt",
+      "before": null,
+      "after": "3b835cf7bfe24531505c5cb774b0a0def9c67b327df122b2ceb4e392cff8b214",
+      "kind": "packaging"
+    },
+    {
+      "path": "provenance/packaging_snapshot_2026-11-03/requirements.txt",
+      "before": null,
+      "after": "608ffc3c27859a23e9ad0609de97c9085c44667480b5ddaebf8f2942044c9069",
+      "kind": "packaging"
+    },
+    {
+      "path": "requirements-verification.txt",
+      "before": "3b835cf7bfe24531505c5cb774b0a0def9c67b327df122b2ceb4e392cff8b214",
+      "after": "543a97dbbb696f6cc90304e2b2a3140e70ec7bb2b9545949c612578e789e0b39",
+      "kind": "packaging"
+    },
+    {
+      "path": "requirements.txt",
+      "before": "608ffc3c27859a23e9ad0609de97c9085c44667480b5ddaebf8f2942044c9069",
+      "after": "faf3215b460de6e58fd423244686bda35a5b83c30b21e8ab352a68aeb29aaf7f",
+      "kind": "packaging"
+    },
+    {
+      "path": "REPLICATION_MANIFEST.json",
+      "before": "a6d73e4c466bf3354c4ec11662498e53f6531427c2a66e89bb784f50239ad8d2",
+      "after": "4fb25e90ee0277b58aee7209dab28853030c4b7a79f2307b46eb604b3ae9f5e1",
+      "kind": "packaging"
+    }
+  ],
+  "scientific_scripts_configurations_inputs_reference_data_changed": false,
+  "reason": "Final report,explicit claim outcomes,pinned installer guidance and validation/provenance labels;scientific results reused as authorised"
+}

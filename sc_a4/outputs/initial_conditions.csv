@@ -1,0 +1,4 @@
+K,t,logC,logQ,h,real_exposure,integer_exposure,encountered,intrinsic_rate_per_g,initial_log_slope_per_g,exponential_initial_log_slope_per_g
+100,0,0,0,0.0001,10,10,False,0.7,0.63,0.7
+1000,0,0,0,0.0001,10,10,False,0.7,0.693,0.7
+10000,0,0,0,0.0001,10,10,False,0.7,0.6992999999999999,0.7

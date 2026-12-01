@@ -1,0 +1,218 @@
+{
+  "classifications": [
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "A1_independence_convergent",
+      "classification": "convergent",
+      "dependence": {
+        "denominator": 1,
+        "kind": "constant_u",
+        "numerator": 1,
+        "t_start": 200
+      },
+      "dependence_kind": "constant_u",
+      "endpoint_status": "independence",
+      "equality_status": "not_applicable",
+      "eta": 0.0034657359027997266,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_D",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential"
+      ],
+      "reason": "fixed positive idiosyncratic share retains beta>eta boundary",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_null_plus_asymptotic_phase",
+      "xi": 0.0
+    },
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "A2_D1_independence_stress",
+      "classification": "divergent",
+      "dependence": {
+        "denominator": 1,
+        "kind": "constant_u",
+        "numerator": 1,
+        "t_start": 200
+      },
+      "dependence_kind": "constant_u",
+      "endpoint_status": "independence",
+      "equality_status": "not_applicable",
+      "eta": 0.013862943611198907,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_E",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential"
+      ],
+      "reason": "fixed positive idiosyncratic share retains beta>eta boundary",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_null_plus_asymptotic_phase",
+      "xi": 0.0
+    },
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "C1_D2_partial_half",
+      "classification": "divergent",
+      "dependence": {
+        "denominator": 2,
+        "kind": "constant_u",
+        "numerator": 1,
+        "t_start": 200
+      },
+      "dependence_kind": "constant_u",
+      "endpoint_status": "fixed_partial",
+      "equality_status": "not_applicable",
+      "eta": 0.013862943611198907,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_E",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "fixed_marginal",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential"
+      ],
+      "reason": "fixed positive idiosyncratic share retains beta>eta boundary",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_transform_plus_asymptotic_phase",
+      "xi": 0.0
+    },
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "B1_D3_perfect_common",
+      "classification": "convergent",
+      "dependence": {
+        "denominator": 1,
+        "kind": "constant_u",
+        "numerator": 0,
+        "t_start": 200
+      },
+      "dependence_kind": "constant_u",
+      "endpoint_status": "perfect_common",
+      "equality_status": "not_applicable",
+      "eta": 0.013862943611198907,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_E",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "fixed_marginal",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential"
+      ],
+      "reason": "perfect commonality removes multiplicity; beta>0 is summable",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_endpoint_plus_asymptotic_phase",
+      "xi": 0.0
+    },
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "E1_increasing_below",
+      "classification": "divergent",
+      "dependence": {
+        "kind": "dyadic_staircase_u",
+        "rate_den": 200,
+        "rate_num": 1,
+        "t_start": 200
+      },
+      "dependence_kind": "dyadic_staircase_u",
+      "endpoint_status": "increasing_commonality",
+      "equality_status": "below",
+      "eta": 0.013862943611198907,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_E",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "fixed_marginal",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential",
+        "bounded_factor_dyadic_staircase"
+      ],
+      "reason": "beta+xi<eta under two-sided regular exponential comparability",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_schedule_plus_asymptotic_phase",
+      "xi": 0.0034657359027997266
+    },
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "E2_increasing_equality",
+      "classification": "divergent",
+      "dependence": {
+        "kind": "dyadic_staircase_u",
+        "rate_den": 100,
+        "rate_num": 1,
+        "t_start": 200
+      },
+      "dependence_kind": "dyadic_staircase_u",
+      "endpoint_status": "increasing_commonality",
+      "equality_status": "equality_dyadic_only",
+      "eta": 0.013862943611198907,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_E",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "fixed_marginal",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential",
+        "bounded_factor_dyadic_staircase"
+      ],
+      "reason": "locked dyadic equality has Theta(1) idiosyncratic summands",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_schedule_plus_qualified_equality_phase",
+      "xi": 0.006931471805599453
+    },
+    {
+      "authority_type": "asymptotic_theorem",
+      "beta": 0.006931471805599453,
+      "cell_id": "E3_increasing_above",
+      "classification": "convergent",
+      "dependence": {
+        "kind": "dyadic_staircase_u",
+        "rate_den": 50,
+        "rate_num": 1,
+        "t_start": 200
+      },
+      "dependence_kind": "dyadic_staircase_u",
+      "endpoint_status": "increasing_commonality",
+      "equality_status": "above",
+      "eta": 0.013862943611198907,
+      "gate_assumption": "eventually_always_open",
+      "inherited_f2_cell": "freeze_E",
+      "intensity_kind": "binary_exponential",
+      "premises": [
+        "earned_f2_source",
+        "fixed_marginal",
+        "post_onset_gate_always_open",
+        "unsaturated_hazard",
+        "two_sided_regular_exponential",
+        "bounded_factor_dyadic_staircase"
+      ],
+      "reason": "beta+xi>eta under two-sided regular exponential comparability",
+      "regularity_assumption": "two_sided_regular_exponential",
+      "theorem_strength": "exact_schedule_plus_asymptotic_phase",
+      "xi": 0.013862943611198907
+    }
+  ],
+  "config_sha256": "050c6016c1350ae1d4648f862bed9674d6a5035fb608b2a2e0416f11facb356d",
+  "milestone": "M3-H2-B",
+  "provenance": "independent H1/H2-A theorem classifier; no finite scientific outputs"
+}

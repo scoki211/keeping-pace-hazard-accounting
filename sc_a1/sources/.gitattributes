@@ -1,0 +1,2 @@
+# Preserve source-native PDF text extraction, including chart glyphs and spacing.
+*.txt -whitespace

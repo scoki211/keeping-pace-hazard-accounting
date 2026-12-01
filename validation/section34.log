@@ -1,0 +1,19 @@
+Verified: 560 rows, six retained cells and one explicitly labelled qualification
+A_B_fully_retirable first_zero_R 13 Lambda 0.0012000600040001684 S 0.9988006597800497
+B_C_persistent_no_safety first_zero_R 12 Lambda 0.008000400026667786 S 0.992031517997919
+D_persistent_safety_growth first_zero_R 12 Lambda 0.0031468368717301114 S 0.9968581092298674
+A_unit_fully_retirable first_zero_R 13 Lambda 0.0012000600040001684 S 0.9988006597800497
+B_fast_fully_retirable first_zero_R 4 Lambda 0.0003000150010000421 S 0.9997000299990001
+C_unit_persistent first_zero_R 12 Lambda 0.008000400026667786 S 0.992031517997919
+qualification_fast_persistent_capacity_4 first_zero_R 4 Lambda 0.008000400026667786 S 0.992031517997919
+Traceback (most recent call last):
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 99, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 95, in main
+    checked=verify(workspace,excluded)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 22, in verify
+    if p.is_symlink() or not p.is_file() or sha(p)!=row['sha256']:raise ValueError('Release input integrity: '+rel)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Release input integrity: manuscript_figure_data/__pycache__/build_figure3_data.cpython-312.pyc

@@ -1,0 +1,3 @@
+# Optional: the original six small SC-A5 analytic fixtures (not scientific trajectories).
+-r requirements.txt
+pytest

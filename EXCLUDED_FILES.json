@@ -1,0 +1,389 @@
+{
+  "source": "ExRisk-replication/release",
+  "files": [
+    {
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "sha256": "98357c327ab20c73420aa6514f15f910264b30c051d425ea1600efcb832a0612",
+      "bytes": 23991,
+      "reason": "Handoff"
+    },
+    {
+      "path": "CODEX_HANDOFF.md",
+      "sha256": "2936030aa63dac7d8b873eaed97bc1e4918cbc3522b924b468419e0598e016d6",
+      "bytes": 3389,
+      "reason": "Handoff"
+    },
+    {
+      "path": "docs/FIGURE_2_DATA_PROVENANCE_CENSUS_2026-10-01.md",
+      "sha256": "79d343f1e36d7457b4ea06f24507f180ae4a75921ea7bde6145cada082443676",
+      "bytes": 21150,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "sha256": "a088007befe3dd0e55a875bd9ac29d8fbfaf03b1a6d994c8cab9e73f7fc2b132",
+      "bytes": 28806,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "sha256": "dc339ef10bcb58fbfcfed559043a3ef661823bdc685c8ee48f291a6baa471e0e",
+      "bytes": 48197,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "sha256": "4aa2f78a9e72135a1f43898cd07105360bcbd9fabc9d62694666878f7ca71df2",
+      "bytes": 28479,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "sha256": "06265df677069f064aa3dea4c6320eb84ad30500080e26da7b8e52af1a677ba7",
+      "bytes": 39676,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_F1_NONBINARY_EXPOSURE_INTENSITY_THEORY_V1_0.md",
+      "sha256": "777c2576acf8ce1e021b72e44ac3cb95093efcd1582c9f4bf28701f73915a2e9",
+      "bytes": 38167,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_F2_EXACT_NONBINARY_EXPOSURE_INTENSITY_RESULTS_V1_0.md",
+      "sha256": "9af138f12fb6ba9180482d49744031c0fff3d485128685f0f7b280293726681d",
+      "bytes": 20109,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_F2_NONBINARY_EXPOSURE_INTENSITY_IMPLEMENTATION_REPORT_V1_0.md",
+      "sha256": "bcbb875a6c03d6426c0e3dd85363484b34bd2410eb265feebe06d92d982ed60d",
+      "bytes": 10521,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_G1_SURVIVAL_MASS_GEOMETRY_THEORY_V1_0.md",
+      "sha256": "648e085bb07f864be5394f34992e77d499d34bbd7f9a8571dc71573e2efed0b5",
+      "bytes": 29324,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_G2A_SURVIVAL_MASS_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "sha256": "5e2969b0b4da34fd14902fc1a7d0f8621a2df502080606697786dae882faa896",
+      "bytes": 49970,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_G2B_SURVIVAL_MASS_IMPLEMENTATION_REPORT_V1_0.md",
+      "sha256": "e10438877b90527414292de4a29cd6446f9d298a820698ad1f2e4a48ae9ee7c5",
+      "bytes": 14998,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_G2B_SURVIVAL_MASS_RESULTS_V1_0.md",
+      "sha256": "195dbc3ff4aa3582e263c6d65398f250e3eb98bb880376a81cfa4117cf416496",
+      "bytes": 14431,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "sha256": "c824bd90eb286bdd79ef259f12b9cfe1b5c23e22a08abe5e491187f2549ce6be",
+      "bytes": 33210,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "sha256": "5a83bedaec0b73e8d2670f8d8a4dfc75c69645c84803e32b8dbf5345e0d7f081",
+      "bytes": 39357,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "sha256": "9621acee6d8a5b2e006bc9d82000d6763a34591409128f8138a24f138452a685",
+      "bytes": 12430,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "sha256": "b4241060b2964ace142def5118cc8036bd7be31f4dd9969c0a0c92edb2dbd345",
+      "bytes": 13809,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_I1_PERSISTENT_NONRETIRABLE_DANGER_THEORY_V1_0.md",
+      "sha256": "944bb414aa89e7b8db85fe0ac0a4b287d3d0ca81ae8738dce678556f82b887b2",
+      "bytes": 39001,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_IMPLEMENTATION_REPORT_V1_0.md",
+      "sha256": "5bc02c67b450ecdb260ccb009dce7b7a9d8e5857cf1b2bae2fa48dc81f5eaf9f",
+      "bytes": 14859,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_RESULTS_V1_0.md",
+      "sha256": "54792c0941d1b3f8ec45b2f687d80ffbcc292c5e116ea38de6a6a2fcfec3b9ee",
+      "bytes": 9847,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_J1_SCALABLE_REMEDIATION_THEORY_V1_0.md",
+      "sha256": "4bf392708d5e218747cc4acbfd0d3f52424afa8922e7c871ffedfd0e10d9a772",
+      "bytes": 38906,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_J2_SCALABLE_REMEDIATION_IMPLEMENTATION_REPORT_V1_0.md",
+      "sha256": "bbe5706157f074d27cd9260f4a824b19def45c5312f283fe25b30fb360e589da",
+      "bytes": 15136,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_J2_SCALABLE_REMEDIATION_RESULTS_V1_0.md",
+      "sha256": "178d83d922919e7f38fca108eea858480021f5be5581a8a216bec75ef7e352ad",
+      "bytes": 8897,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "sha256": "69f51664077e9e87b1fe147f7abdcac55c95d894bb909b644c62f6bd64e5958d",
+      "bytes": 22084,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "sha256": "1fc3d7918f94a495c80f0344c796877ab09590c856c5c3b0deedf6fd62c77441",
+      "bytes": 36871,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_K2_HARMFUL_PROPENSITY_FACTORIZATION_AND_GENERIC_HAZARD_COMPOSITION_V1_0.md",
+      "sha256": "03e3dbd058f0774363c2f1200f162e10b7aad5ed0375e8900df737ff04fd3cbd",
+      "bytes": 30109,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "sha256": "7ca0cedf610ccb2282ed9c2a6eb960e2202b43b5b6c660834583b4efdb34f06c",
+      "bytes": 34787,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "sha256": "e571a89d0e4eaf1e4b292eb7420b245dba79dbfd9c2ffacb424c35067608bd4d",
+      "bytes": 38985,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "sha256": "3fcf302ea1d61b729387cc29384736fd08847d63ef7e3343793cbf9d68a3e22c",
+      "bytes": 27972,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "sha256": "6b6344e97729e5dbdceeb91d763a14c9fbeed5d721abd59075f599456895af91",
+      "bytes": 54658,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "sha256": "763325b9fc899ccff8772341d187f6b27f41a44f4984579e40114e4b7fe1fcff",
+      "bytes": 45704,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "sha256": "ac50ae7d43b5ca3f0205d131ea96c0153343c79bd8d109cb1b1676c9bedcb954",
+      "bytes": 61175,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "sha256": "caa95acfe7257917ccde13fd52d4b99e5a04dfe5c9bbbae3633a0f21d4453a7b",
+      "bytes": 60958,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "sha256": "dae4237af9ed893e37d44a34bc17da4a8d48e1e98bfe15de17842329328e0e96",
+      "bytes": 84922,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "sha256": "669b072b9876df8bfc166ae0779b200aba0bee8f930f327d235b24f96a88c7fd",
+      "bytes": 18626,
+      "reason": "Milestone reports"
+    },
+    {
+      "path": "provenance/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "sha256": "ea963342e22867e02110e3b3a913d7005e91c7d3354912635de47649e9735cd2",
+      "bytes": 818199,
+      "reason": "Manuscript text extract"
+    },
+    {
+      "path": "provenance/MANUSCRIPT_WORDING_PROPOSALS.json",
+      "sha256": "0e2a063727f998209f9466744075720082485873138a4881fe0ff32248d183bc",
+      "bytes": 679,
+      "reason": "manuscript text extract"
+    },
+    {
+      "path": "replication/export_tables.py",
+      "sha256": "b8c3f012b58fafe53a8723cf98d5c768b12d6b54d2625f3ea4c2756a025ad18f",
+      "bytes": 3256,
+      "reason": "reads manuscript drafts"
+    },
+    {
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "sha256": "2a16047a142b6e2354b4ccb35714893b1cc3e39c56ebe50db7e3dfdea2670991",
+      "bytes": 2455,
+      "reason": "Handoff"
+    },
+    {
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "sha256": "b45a2ec041e7f2eeb061e101ebecd21ed56e4cd16e6fb5c74c929b850bef5cc3",
+      "bytes": 5400,
+      "reason": "Handoff"
+    },
+    {
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "sha256": "7bb803279c5d819120d5e923a144622c5afc9d358cd756388910aacb3f60ec65",
+      "bytes": 5793,
+      "reason": "Handoff"
+    },
+    {
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "sha256": "30e3ff89e7231469a2bb5960d5736581dced3d028ef7f59e435d4253f991110e",
+      "bytes": 4027,
+      "reason": "Handoff"
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/main.pdf",
+      "sha256": "3d43a75d1758e590d25f716baa94591bcea9db2ba34907212390a1b52b6ba2eb",
+      "bytes": 1717189,
+      "reason": "Manuscript draft"
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/main.tex",
+      "sha256": "70094b89f500d796b0d40df9bd320464830e0e32c4f6d628b3ad6ba544f2b646",
+      "bytes": 75586,
+      "reason": "Manuscript draft"
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/supplement.pdf",
+      "sha256": "6d0362ecedd5ac9b848a914c54023c6961758c85f887a681baf3b1481a454548",
+      "bytes": 570983,
+      "reason": "Manuscript draft"
+    },
+    {
+      "path": "sc_a5/Manuscript_draft/supplement.tex",
+      "sha256": "1be912ccb864e5ae2dedb0e7a3383cfc3d60805085d30065d2a34d70c9c4d589",
+      "bytes": 59478,
+      "reason": "Manuscript draft"
+    },
+    {
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "sha256": "ad991b12ffd39104022e9e08ef45fa2c98e851ae97d32453a8afa12e61505574",
+      "bytes": 3257,
+      "reason": "Handoff"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/HOLDING_SECTION_CROSSWALK.csv",
+      "sha256": "039f4d20555519dc96582c9fac2798701d7d9844da92b1b92f698ad84c642c5b",
+      "bytes": 8025,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/MAIN_TEXT_REFERENCE_EDITS.md",
+      "sha256": "09671a5d9ea618012f0d225b8a728b733e9db2b2539269c632f0c140feaefd44",
+      "bytes": 5027,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "sha256": "d1e47784cc243f2a3bd004a78eae9d43e19f2bacbd657c61dbb9eaa27d7fb7e2",
+      "bytes": 3338827,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/PRESERVED_WORKTREE_STATUS.txt",
+      "sha256": "e3a2a2278402ce37bd0fb23bafa84f236fc469922f08a30d15f86c172b9d61b7",
+      "bytes": 2086,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/README.md",
+      "sha256": "d6bd864e12d3536ec09fd315e6666dc643d668956ceb8a9248b329c70b36f7c8",
+      "bytes": 1947,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/SOURCE_MANIFEST.json",
+      "sha256": "6eb95131f8547391ce195863a7a659e01a67075c506730fde73444268d606826",
+      "bytes": 41286,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/SUPPLEMENT_METHODS_AND_DERIVATIONS.md",
+      "sha256": "37251e26b0f8fcf4b0f5bf1c2fca00da58c0210dab154803b23546f42af986e8",
+      "bytes": 54495,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/SUPPLEMENT_RECONCILIATION_REPORT.md",
+      "sha256": "52130d25bfe00e1c03843445ddacde70e8c1f22151d3e1b1f8d6d0c32f29a772",
+      "bytes": 21068,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/VALIDATION.json",
+      "sha256": "b02eb4f870b4bdb06954d6f5de8af2ab80bae78356d279a42fb0cfa8f07d108d",
+      "bytes": 5357,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/design_settings.csv",
+      "sha256": "cf9ae202d608b38beae41567670aa71ebad5abcc52028a39a37b3d138def336c",
+      "bytes": 81707,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/extraction_summary.json",
+      "sha256": "859ad6c9d2ffcf0618dd3fc075a8ed885d77c5ffe75f28dceaa67cfc272a455e",
+      "bytes": 279,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/main_pdf_extracted.txt",
+      "sha256": "fe90d01201991f51c463394747c6cb7a15d10ce3923a7c602628d4df0066e321",
+      "bytes": 76370,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/main_text_edits.json",
+      "sha256": "5b0ed6adfce8c6f4c7f8cc8b410b2cfafd96c53c3ee7fae03c40d57baee3181d",
+      "bytes": 4635,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/source_snapshot.json",
+      "sha256": "27462fb36261f79b462d9ef2acb65469cf789304cd77c78422c4e18bd73024ff",
+      "bytes": 119617,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "supplement_reconciliation_2026-11-01/supplement_comparison_inventory.csv",
+      "sha256": "dc33184ab423be44f8ae07c95fba3dcfa52dff6e85a5cc9e3eeb1459be5aebc6",
+      "bytes": 3536368,
+      "reason": "Manuscript reconciliation and extracted PDF text"
+    },
+    {
+      "path": "validation/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "sha256": "ea963342e22867e02110e3b3a913d7005e91c7d3354912635de47649e9735cd2",
+      "bytes": 818199,
+      "reason": "Manuscript text extract"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "components": {
+    "logistic": {
+      "status": "PASS",
+      "paths": 36,
+      "endpoints": 108,
+      "bounds": 72,
+      "finite_pairs": 72,
+      "terminal_pairs": 24,
+      "exponential_comparisons": 108,
+      "perfect_common_bitwise_recovered_endpoints": 27,
+      "witnesses": 168,
+      "prefix_steps": 1000,
+      "extra_prefix_steps": 0
+    },
+    "reach": {
+      "status": "PASS",
+      "paths": 504,
+      "effects": 432,
+      "source_profiles_recovered": 42,
+      "source_rows_recovered": 16800,
+      "global_a1_exact_recovery_paths": 84,
+      "global_a1_exact_recovery_rows": 33600,
+      "witness_rows": 9072,
+      "max_native_effect_error": 7.771561172376096e-16,
+      "max_effect_closure_error": 1.1102230246251565e-16,
+      "finite_mixture_saturation_cases": 0,
+      "finite_survival_underflow_cases": 0,
+      "extended_horizon_steps": 0
+    }
+  },
+  "errors": {},
+  "source_checks": {
+    "source_files": 143,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS",
+    "SC_A3_manifest": "PASS"
+  },
+  "config_SHA256": "1f255a0584ef7ab38bf590c1eb42c44493feff9d5bf3c595f854303faf590b93",
+  "implementation_lock": "85dce38ba90f8c0a0742e811ce9e2e99856aef1d",
+  "imports_seconds": 0.5972240419941954,
+  "source_census_seconds": 0.2617593750037486,
+  "logistic_numerics_and_serialization_seconds": 0.8846056250040419,
+  "reach_numerics_and_serialization_seconds": 1.3898995829949854,
+  "total_imports_through_reporting_seconds": 3.157278166996548,
+  "peak_RSS_MiB": 146.96875,
+  "scientific_randomness": false,
+  "extra_logistic_prefix_steps": 0,
+  "reach_extended_horizon_steps": 0
+}

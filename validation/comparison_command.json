@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/usr/bin/sandbox-exec",
+    "-f",
+    "/private/tmp/exrisk-standalone-validation-v2-2026-11-05/isolation.sb",
+    "/private/tmp/exrisk-m6-environment-pinned/bin/python",
+    "-B",
+    "replication/compare_release.py",
+    "--runs",
+    "runs",
+    "--output",
+    "runs/comparisons"
+  ],
+  "cwd": "/private/tmp/exrisk-standalone-validation-v2-2026-11-05/package",
+  "elapsed_seconds": 2.362420708,
+  "exit_status": 0,
+  "log": "standalone_comparisons.log",
+  "network_and_source_tree_access_denied": true
+}

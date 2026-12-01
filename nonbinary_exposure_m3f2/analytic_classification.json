@@ -1,0 +1,151 @@
+{
+  "classifications": [
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_A",
+      "classification": "convergent",
+      "eta": 0.0,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "bounded/polynomial multiplicity is subexponential relative to beta>0",
+      "schedule_kind": "one"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_B",
+      "classification": "convergent",
+      "eta": 0.0,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "bounded/polynomial multiplicity is subexponential relative to beta>0",
+      "schedule_kind": "constant"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_C",
+      "classification": "convergent",
+      "eta": 0.0,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "bounded/polynomial multiplicity is subexponential relative to beta>0",
+      "schedule_kind": "polynomial"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_D",
+      "classification": "convergent",
+      "eta": 0.0034657359027997266,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "eta<beta",
+      "schedule_kind": "binary_exponential"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_E",
+      "classification": "divergent",
+      "eta": 0.013862943611198907,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "eta>beta",
+      "schedule_kind": "binary_exponential"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_F1",
+      "classification": "divergent",
+      "eta": 0.006931471805599453,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "critical residual is nonsummable",
+      "schedule_kind": "binary_exponential_over_power"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "freeze_F2",
+      "classification": "convergent",
+      "eta": 0.006931471805599453,
+      "g": 0.0,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.009902102579427792,
+      "reason": "critical residual sum t^-p converges for p>1",
+      "schedule_kind": "binary_exponential_over_power"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "growth_A",
+      "classification": "convergent",
+      "eta": 0.0,
+      "g": 0.01,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.019902102579427792,
+      "reason": "bounded/polynomial multiplicity is subexponential relative to beta>0",
+      "schedule_kind": "one"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "growth_D",
+      "classification": "convergent",
+      "eta": 0.0034657359027997266,
+      "g": 0.01,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.019902102579427792,
+      "reason": "eta<beta",
+      "schedule_kind": "binary_exponential"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "growth_E",
+      "classification": "divergent",
+      "eta": 0.013862943611198907,
+      "g": 0.01,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.019902102579427792,
+      "reason": "eta>beta",
+      "schedule_kind": "binary_exponential"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "growth_F1",
+      "classification": "divergent",
+      "eta": 0.006931471805599453,
+      "g": 0.01,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.019902102579427792,
+      "reason": "critical residual is nonsummable",
+      "schedule_kind": "binary_exponential_over_power"
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.006931471805599453,
+      "cell_id": "growth_F2",
+      "classification": "convergent",
+      "eta": 0.006931471805599453,
+      "g": 0.01,
+      "gate_assumption": "eventually_always_open",
+      "q": 0.019902102579427792,
+      "reason": "critical residual sum t^-p converges for p>1",
+      "schedule_kind": "binary_exponential_over_power"
+    }
+  ],
+  "config_sha256": "f5d8e1170e0c737fd17f2eca7fa8de9ec0482484a067f778f3e944b7f4895c60",
+  "milestone": "M3-F2",
+  "provenance": "independent M3-F1 theorem classifier; no finite scientific outputs"
+}

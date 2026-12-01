@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "checks": {
+    "file_hashes": 406,
+    "copy_identity": 366
+  },
+  "python": "3.12.13"
+}
+CENSUS PASS: 3 terminal rows; 1200 profile rows
+/private/tmp/exrisk-standalone-validation-2026-11-05/package/runs/D2-profiles/recomputed

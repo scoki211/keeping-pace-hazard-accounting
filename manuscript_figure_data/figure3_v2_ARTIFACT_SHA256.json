@@ -1,0 +1,42 @@
+[
+  {
+    "path": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+    "sha256": "cd6dc630ab890bb2a3837a5b72de51b84ab286c700110b6331c6e3d51fe068b8",
+    "bytes": 22638
+  },
+  {
+    "path": "manuscript_figure_data/figure3_phase_path_survival_v2.svg",
+    "sha256": "c3c38dec4488460bab5823019190e4c45d2f1f5d34dfdf67bbaf80a3d31aba83",
+    "bytes": 117473
+  },
+  {
+    "path": "manuscript_figure_data/figure3_phase_path_survival_v2.png",
+    "sha256": "0e91fe5712a8daa89b281eefe431598de3feaa63958460c6c26e2c9bbf43bddd",
+    "bytes": 605485
+  },
+  {
+    "path": "manuscript_figure_data/figure3_v2_preview.png",
+    "sha256": "ceb991a2b99c2bb58b03b49660805904ebac951bee03e5fcbbc2593cd3c728ad",
+    "bytes": 301530
+  },
+  {
+    "path": "manuscript_figure_data/figure3_v2_exposure_strip.csv",
+    "sha256": "4a726dd8eb3b15be1de759937599780c4ca2c8b7cbf99ca9ce66a5d41db202fa",
+    "bytes": 23725
+  },
+  {
+    "path": "manuscript_figure_data/figure3_v2_verification.json",
+    "sha256": "4b03e1d30d63b3cf5b7bf7e5a9fcdc19d962f2502292cb37c9cb3304a0ba6d0c",
+    "bytes": 1929
+  },
+  {
+    "path": "manuscript_figure_data/figure3_v2_validation.json",
+    "sha256": "6eff3686da63533db998b618bf820ba64171ca0c98d42e945a58b9be1726b71a",
+    "bytes": 9618
+  },
+  {
+    "path": "manuscript_figure_data/FIGURE3_V2_REPORT.md",
+    "sha256": "bee560f449e270b9ae99f3b8fa0c4eda17ad9542568267d26e34468364ae1d43",
+    "bytes": 3987
+  }
+]

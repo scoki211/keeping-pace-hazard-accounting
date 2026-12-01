@@ -1,0 +1,62 @@
+{
+  "milestone": "SC-A3",
+  "g_base": 0.02,
+  "q_aut": 0.01,
+  "alpha": 0.7,
+  "theta": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5
+  ],
+  "horizon": 400,
+  "onset": 100,
+  "profiles": [
+    [
+      0.0,
+      20
+    ],
+    [
+      0.5,
+      40
+    ],
+    [
+      0.75,
+      80
+    ]
+  ],
+  "D_eq": 20,
+  "E_Q": 0.16,
+  "M0": 20,
+  "stock_KAPPA": 0.8,
+  "total_stock_cap": 1152921504606846976,
+  "designation_step": 1,
+  "designation_unit": 1,
+  "designation_total_stock": 21,
+  "designation_kind": "first_created_unit_persistent",
+  "architectures": [
+    "removable",
+    "persistent"
+  ],
+  "load": 1,
+  "idiosyncratic_share": 1,
+  "arrivals": null,
+  "C0": 1,
+  "Q0": 1,
+  "initial_encounter": false,
+  "recovery_atol": 1e-12,
+  "recovery_rtol": 1e-12,
+  "paired_zero_atol": 1e-12,
+  "paired_zero_rtol": 1e-10,
+  "numerical_runtime_limit_seconds": 120,
+  "peak_RSS_limit_MiB": 1024,
+  "expected_paths": 84,
+  "expected_path_rows": 33600,
+  "expected_decompositions": 72,
+  "expected_decomposition_step_rows": 28800,
+  "expected_contrasts": 36,
+  "extended_horizon_steps": 0,
+  "terminal_magnitude_bounds": false
+}

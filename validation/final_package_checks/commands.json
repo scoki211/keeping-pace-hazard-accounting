@@ -1,0 +1,46 @@
+[
+  {
+    "label": "retained",
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "/private/tmp/exrisk-release-final-2026-11-05/isolation.sb",
+      "/private/tmp/exrisk-m6-environment-pinned/bin/python",
+      "-B",
+      "replication/standalone.py",
+      "--task",
+      "retained",
+      "--output",
+      "/private/tmp/exrisk-release-final-2026-11-05/package/runs/retained"
+    ],
+    "cwd": "/private/tmp/exrisk-release-final-2026-11-05/package",
+    "started_utc": "2026-11-04T23:02:21.997359+00:00",
+    "elapsed_seconds": 3.649555166,
+    "exit_status": 0,
+    "log": "retained.log",
+    "network_denied": true,
+    "original_tree_and_parent_repository_reads_denied": true
+  },
+  {
+    "label": "figure5",
+    "command": [
+      "/usr/bin/sandbox-exec",
+      "-f",
+      "/private/tmp/exrisk-release-final-2026-11-05/isolation.sb",
+      "/private/tmp/exrisk-m6-environment-pinned/bin/python",
+      "-B",
+      "replication/standalone.py",
+      "--task",
+      "figure5",
+      "--output",
+      "/private/tmp/exrisk-release-final-2026-11-05/package/runs/figure5"
+    ],
+    "cwd": "/private/tmp/exrisk-release-final-2026-11-05/package",
+    "started_utc": "2026-11-04T23:02:25.650346+00:00",
+    "elapsed_seconds": 21.699680208,
+    "exit_status": 0,
+    "log": "figure5.log",
+    "network_denied": true,
+    "original_tree_and_parent_repository_reads_denied": true
+  }
+]

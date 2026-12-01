@@ -1,0 +1,4083 @@
+{
+  "path_literals": [
+    {
+      "script": "absorption_dynamics.py",
+      "line": 481,
+      "literal": "abs1_ablation.png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "absorption_dynamics.py",
+      "line": 512,
+      "literal": "abs2_phase.png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "absorption_dynamics.py",
+      "line": 537,
+      "literal": "abs3_precursor.png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "absorption_dynamics.py",
+      "line": 582,
+      "literal": "absorption_summary.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "extract_figure2_data.py",
+      "line": 22,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "extract_figure2_data.py",
+      "line": 23,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "extract_figure2_data.py",
+      "line": 24,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "extract_figure2_data.py",
+      "line": 25,
+      "literal": "figure2_exposure_race.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "figure1_causal_architecture.py",
+      "line": 624,
+      "literal": "figure1_causal_architecture.svg",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 25,
+      "literal": "docs/M3_G2B_SURVIVAL_MASS_RESULTS_V1_0.md",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 26,
+      "literal": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 53,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 53,
+      "literal": "analytic_certificates.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 53,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 54,
+      "literal": "m3g2b_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 60,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 104,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 104,
+      "literal": "experimentB.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 44,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 213,
+      "literal": "manuscript_figure_data/figure3_terminal_survival.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 214,
+      "literal": "manuscript_figure_data/figure3_matched_profiles.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 56,
+      "literal": "m3g2b_analytic_certificates_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 97,
+      "literal": "m3g2b_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 98,
+      "literal": "m3g2b_analytic_certificates_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 105,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 116,
+      "literal": "experimentB.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 199,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 97,
+      "literal": "/results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 55,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 57,
+      "literal": "analytic_certificates.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 175,
+      "literal": "/experimentB.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 175,
+      "literal": "/config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 63,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 63,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 63,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 63,
+      "literal": "arm_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 64,
+      "literal": "m3h2b_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 73,
+      "literal": "m3h2b_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 76,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 80,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 80,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 48,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 83,
+      "literal": "nonbinary_exposure_m3f2/results.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 154,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 172,
+      "literal": "manuscript_figure_data/figure4_dependence.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 65,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 74,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 81,
+      "literal": "nonbinary_exposure_m3f2/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 143,
+      "literal": "m3h2b_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 144,
+      "literal": "m3h2b_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 143,
+      "literal": "/results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 15,
+      "literal": "sc_a5/outputs/independent_terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 16,
+      "literal": "figure5_capability_safety_exposure.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 76,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 76,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 79,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 106,
+      "literal": "sc_a5/outputs/claim_verdicts.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 152,
+      "literal": "figure5_extraction.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 34,
+      "literal": "figure5_source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 107,
+      "literal": "sc_a5/outputs/claim_verdicts.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 128,
+      "literal": "sc_a2/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 25,
+      "literal": "figure5_ARTIFACT_SHA256.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 27,
+      "literal": "build_figure5_data.py",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 27,
+      "literal": "validate_figure5.py",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 27,
+      "literal": "close_figure5.py",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 28,
+      "literal": "FIGURE5_CAPTION.md",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 28,
+      "literal": "FIGURE5_DATA_AND_PLOT_REPORT.md",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 31,
+      "literal": "CODEX_HANDOFF.md",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 19,
+      "literal": ":CODEX_HANDOFF.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 16,
+      "literal": "figure5_source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 21,
+      "literal": "figure5_validation.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 47,
+      "literal": "CODEX_HANDOFF.md",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 49,
+      "literal": "figure5_extraction.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 50,
+      "literal": "figure5_render.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 45,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 45,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 45,
+      "literal": "paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 45,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 45,
+      "literal": "scientific_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 44,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 55,
+      "literal": "paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 55,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 107,
+      "literal": ".py",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 120,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 158,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 177,
+      "literal": "manuscript_figure_data/section34_persistence_remediation.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 49,
+      "literal": "_config_v1_0.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 52,
+      "literal": "_analytic_classification_v1_0.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 111,
+      "literal": "m3j2_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 153,
+      "literal": "_config_v1_0.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 154,
+      "literal": "_analytic_classification_v1_0.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 50,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 53,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 151,
+      "literal": "/paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure.py",
+      "line": 237,
+      "literal": "figure5_render.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure.py",
+      "line": 215,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 45,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 46,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 47,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 111,
+      "literal": "figure5_v2_relative_changes.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 112,
+      "literal": "figure5_v2_phase_values.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 229,
+      "literal": "figure5_v2_preview.png",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 224,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 225,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 227,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 241,
+      "literal": "figure5_v2_validation.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 82,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 90,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 237,
+      "literal": "figure5_v2_verification.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 230,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 73,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 73,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 209,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 221,
+      "literal": "figure3_terminal_survival.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 222,
+      "literal": "figure3_matched_profiles.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 223,
+      "literal": "figure3_phase_path_survival.svg",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 226,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 226,
+      "literal": ".pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 226,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 209,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 271,
+      "literal": "Saved-data verification mismatch; see figure3_v2_verification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 226,
+      "literal": "sc_a2/outputs/retained_paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 227,
+      "literal": "sc_a2/outputs/decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 228,
+      "literal": "sc_a5/outputs/theta0_decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 357,
+      "literal": "FIGURE3_DATA_AND_PLOT_REPORT.md",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 360,
+      "literal": "figure3_terminal_survival.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 361,
+      "literal": "figure3_matched_profiles.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 384,
+      "literal": "figure3_v2_preview.png",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 269,
+      "literal": "figure3_v2_verification.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 380,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 381,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 383,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 396,
+      "literal": "figure3_v2_validation.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 272,
+      "literal": "figure3_v2_exposure_strip.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 385,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 157,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 167,
+      "literal": "figure4_dependence.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 168,
+      "literal": "figure4_dependence.svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 171,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 171,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 171,
+      "literal": ".pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 21,
+      "literal": "sc_a3/outputs/decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 21,
+      "literal": "sc_a3/outputs/contrasts.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 22,
+      "literal": "sc_a5/outputs/theta0_decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 271,
+      "literal": "/private/tmp/figure6_preview.png",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 153,
+      "literal": "FIGURE6_VERIFICATION_LOG.md",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 264,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 265,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 267,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 277,
+      "literal": "FIGURE6_VERIFICATION_LOG.md",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 156,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 272,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 38,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 130,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 155,
+      "literal": "figure5_validation.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 93,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 105,
+      "literal": "figure5_source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 117,
+      "literal": "figure5_refinement_source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 118,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 144,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 147,
+      "literal": ".pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 24,
+      "literal": "m3f2_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 25,
+      "literal": "m3f2_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 185,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 190,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 190,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 190,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 191,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 179,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3f2.py",
+      "line": 180,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 28,
+      "literal": "m3g2b_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 29,
+      "literal": "m3g2b_analytic_certificates_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 350,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 359,
+      "literal": "analytic_certificates.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 359,
+      "literal": "arm_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 359,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 359,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 338,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 339,
+      "literal": "analytic_certificates.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 355,
+      "literal": "arm_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3g2b.py",
+      "line": 360,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 26,
+      "literal": "m3h2b_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 27,
+      "literal": "m3h2b_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 28,
+      "literal": "m3f2_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 314,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 314,
+      "literal": "arm_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 314,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 314,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 305,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 306,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 307,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 311,
+      "literal": "arm_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3h2b.py",
+      "line": 315,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 20,
+      "literal": "m3i2_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 21,
+      "literal": "m3i2_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 77,
+      "literal": "exact_g.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 78,
+      "literal": "exposure_intensity.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 79,
+      "literal": "hazard.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 80,
+      "literal": "common_mode_dependence.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 81,
+      "literal": "persistent_danger.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 82,
+      "literal": "persistent_danger_certification.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 286,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 286,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 286,
+      "literal": "paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 287,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 287,
+      "literal": "scientific_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 272,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 273,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 274,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 278,
+      "literal": "paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 282,
+      "literal": "scientific_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3i2.py",
+      "line": 289,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 22,
+      "literal": "m3j2_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 23,
+      "literal": "m3j2_analytic_classification_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 89,
+      "literal": "exact_g.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 90,
+      "literal": "exposure_intensity.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 91,
+      "literal": "hazard.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 92,
+      "literal": "common_mode_dependence.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 93,
+      "literal": "persistent_danger.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 94,
+      "literal": "scalable_remediation.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 95,
+      "literal": "scalable_remediation_certification.py",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 100,
+      "literal": "m3i2_config_v1_0.json",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 102,
+      "literal": "persistent_danger_m3i2/manifest.txt",
+      "exists_from_root": true,
+      "exists_from_script": true
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 318,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 318,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 318,
+      "literal": "paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 319,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 319,
+      "literal": "scientific_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 304,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 305,
+      "literal": "analytic_classification.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 306,
+      "literal": "results.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 310,
+      "literal": "paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 314,
+      "literal": "scientific_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "run_m3j2.py",
+      "line": 321,
+      "literal": "manifest.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 196,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 207,
+      "literal": "tests/test_sc_a1.py",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 265,
+      "literal": "cases.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 266,
+      "literal": "initial_conditions.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 267,
+      "literal": "trajectories.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 268,
+      "literal": "retained_cases.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 269,
+      "literal": "retained_trajectories.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 282,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 30,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 199,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 277,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 172,
+      "literal": "autonomous_safety_m3d2/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 195,
+      "literal": "source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 236,
+      "literal": "autonomous_safety_m3d2/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 16,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 33,
+      "literal": "/private/tmp/sc_a1_grid.png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 44,
+      "literal": "/private/tmp/sc_a1_profiles.png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 33,
+      "literal": "diagnostic_grid.svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 44,
+      "literal": "diagnostic_profiles.svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 17,
+      "literal": "cases.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 34,
+      "literal": "retained_cases.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 11,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 63,
+      "literal": "validation.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 29,
+      "literal": "trajectories.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 12,
+      "literal": "cases.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 15,
+      "literal": "initial_conditions.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 53,
+      "literal": "retained_cases.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 244,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 57,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 247,
+      "literal": "tests/test_sc_a2.py",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 252,
+      "literal": "sc_a1/outputs/cases.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 253,
+      "literal": "sc_a1/outputs/retained_cases.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 254,
+      "literal": "sc_a1/outputs/retained_trajectories.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "endpoints.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "terminal_bounds.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "terminal_pairs.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "grid_pairs.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "decomposition.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "decomposition_steps.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "retained_paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 348,
+      "literal": "witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 37,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 349,
+      "literal": "migration_checks.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 358,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 56,
+      "literal": "source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 60,
+      "literal": "sc_a1/ARTIFACT_SHA256.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 64,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 256,
+      "literal": "autonomous_safety_m3d2/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/plot.py",
+      "line": 11,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/plot.py",
+      "line": 14,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/plot.py",
+      "line": 20,
+      "literal": "outputs/endpoints.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a2/plot.py",
+      "line": 21,
+      "literal": "outputs/terminal_bounds.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a2/plot.py",
+      "line": 37,
+      "literal": "outputs/decomposition.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a2/plot.py",
+      "line": 13,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/validate.py",
+      "line": 9,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/validate.py",
+      "line": 75,
+      "literal": "validation.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/validate.py",
+      "line": 10,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a2/validate.py",
+      "line": 21,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 119,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 41,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 121,
+      "literal": "tests/test_sc_a3.py",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 125,
+      "literal": "sc_a2/outputs/retained_paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 34,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 191,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 40,
+      "literal": "source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 47,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 127,
+      "literal": "sc_a2/outputs/decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 187,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 44,
+      "literal": "ARTIFACT_SHA256.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a3/plot.py",
+      "line": 30,
+      "literal": "/private/tmp/sc_a3_persistence_comparison.png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/plot.py",
+      "line": 12,
+      "literal": "outputs/decomposition.csv",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a3/plot.py",
+      "line": 29,
+      "literal": "outputs/persistence_comparison.svg",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a3/validate.py",
+      "line": 9,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/validate.py",
+      "line": 76,
+      "literal": "validation.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/validate.py",
+      "line": 9,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/validate.py",
+      "line": 12,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a3/validate.py",
+      "line": 16,
+      "literal": "sc_a2/outputs/retained_paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 7,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 7,
+      "literal": "sc_a2/outputs/grid_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 7,
+      "literal": "sc_a2/outputs/terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 15,
+      "literal": "logistic_reversal_comparison.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 22,
+      "literal": "logistic_reversal_summary.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 23,
+      "literal": "reach_endpoints.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 25,
+      "literal": "reach_tail_assumptions.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 29,
+      "literal": "reach_earned_history_examples.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 10,
+      "literal": "logistic_pairs.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 31,
+      "literal": "analysis.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 23,
+      "literal": "reach_effects.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/analyze.py",
+      "line": 10,
+      "literal": "logistic_terminal_pairs.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 23,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 16,
+      "literal": "config.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 22,
+      "literal": "source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 29,
+      "literal": "sources",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 26,
+      "literal": "ARTIFACT_SHA256.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a4/logistic.py",
+      "line": 61,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/logistic.py",
+      "line": 94,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/pilot.py",
+      "line": 15,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/pilot.py",
+      "line": 29,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/pilot.py",
+      "line": 17,
+      "literal": "tests/test_sc_a4.py",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/pilot.py",
+      "line": 24,
+      "literal": "_failure.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 19,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 19,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 17,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 17,
+      "literal": ".svg",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 18,
+      "literal": ".png",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 39,
+      "literal": "plotting.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 39,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 14,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 14,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/reach.py",
+      "line": 123,
+      "literal": "reach_witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/reach.py",
+      "line": 99,
+      "literal": "sc_a3/outputs/paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/reach.py",
+      "line": 152,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/reach.py",
+      "line": 113,
+      "literal": "sc_a3/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/validate.py",
+      "line": 9,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/validate.py",
+      "line": 79,
+      "literal": "validation.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/validate.py",
+      "line": 20,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a4/validate.py",
+      "line": 17,
+      "literal": ".csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 34,
+      "literal": "sc_a1/THEORY.md:Two-account H derivation; sc_a2/THEORY.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 36,
+      "literal": "sc_a1/THEORY.md; sc_a2/config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 38,
+      "literal": "sc_a2/outputs/endpoints.csv:group=exemplar; sc_a5/outputs/independent_terminal_bounds.csv; sc_a5/outputs/validation.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 40,
+      "literal": "sc_a5/outputs/claim_checks.csv:D.paths_and_limits/D.reversals; sc_a4/logistic.py",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 41,
+      "literal": "sc_a5/outputs/headline_relative_magnitudes.csv:family=logistic,endpoint=T400; sc_a4/THEORY.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 43,
+      "literal": "sc_a5/outputs/independent_pause_decomposition.csv:persistent|1.5|combined_s0.0; sc_a3/outputs/paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 44,
+      "literal": "sc_a3/THEORY.md; sc_a4/CAP_CLAIM_AUDIT.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 45,
+      "literal": "sc_a5/outputs/claim_checks.csv:E.architecture/E.recovery; sc_a4/reach.py",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 47,
+      "literal": "sc_a4/THEORY.md; sc_a5/outputs/reach_tail_reconciliation.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 48,
+      "literal": "sc_a5/outputs/reach_scenarios.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 53,
+      "literal": "sc_a4/CAP_CLAIM_AUDIT.md; sc_a5/outputs/reach_tail_reconciliation.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 54,
+      "literal": "sc_a1/DESIGN.md; sc_a4/DESIGN.md; sc_a5/DESIGN.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 55,
+      "literal": "sc_a5/outputs/endpoint_rankings.csv; sc_a5/outputs/independent_terminal_bounds.csv; sc_a4/THEORY.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 57,
+      "literal": "sc_a5/outputs/positioning_claims.csv:CYBER/ECOLOGY; docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 58,
+      "literal": "sc_a4/THEORY.md:54-64; sc_a5/REVIEW_REPORT.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 61,
+      "literal": "sc_a5/outputs/logistic_cutoff_accounting.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 65,
+      "literal": "sc_a1/sources/trammell_aschenbrenner_2026-01-05.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 65,
+      "literal": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 66,
+      "literal": "sc_a1/sources/trammell_aschenbrenner_2026-01-05.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 66,
+      "literal": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 67,
+      "literal": "sc_a1/sources/trammell_aschenbrenner_2026-01-05.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 67,
+      "literal": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 68,
+      "literal": "sc_a1/sources/trammell_aschenbrenner_2026-01-05.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 68,
+      "literal": "https://philiptrammell.com/static/Existential_Risk_and_Growth.pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 69,
+      "literal": "sc_a5/sources/thorstad_published_2023.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 70,
+      "literal": "sc_a5/sources/thorstad_GPI_2022.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 70,
+      "literal": "https://www.globalprioritiesinstitute.org/wp-content/uploads/David-Thorstad-Existential-risk-pessimism1.pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 71,
+      "literal": "sc_a1/sources/casper_open_weight.pdf",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 71,
+      "literal": "https://stephencasper.com/wp-content/uploads/2025/11/open_weight_model_safety_oct2025.pdf",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 81,
+      "literal": "sc_a5/outputs/claim_checks.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 87,
+      "literal": "claim_verdicts.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 94,
+      "literal": "positioning_claims.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 29,
+      "literal": "ARTIFACT_SHA256.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 60,
+      "literal": "sc_a5/outputs/claim_verdicts.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 71,
+      "literal": "sc_a5/outputs/positioning_claims.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 46,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 46,
+      "literal": "sc_a2/outputs/terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 47,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 47,
+      "literal": "sc_a4/outputs/logistic_terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 31,
+      "literal": "source_inventory.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 39,
+      "literal": "/config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 41,
+      "literal": "outputs/execution.json",
+      "exists_from_root": false,
+      "exists_from_script": true
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 50,
+      "literal": "sc_a5/outputs/independent_terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 75,
+      "literal": "CODEX_HANDOFF.md",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 36,
+      "literal": "CODEX_HANDOFF.md",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/common.py",
+      "line": 53,
+      "literal": "sc_a5/source_inventory.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 14,
+      "literal": "sc_a4/outputs/logistic_witnesses.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 41,
+      "literal": "sc_a4/THEORY.md; sc_a4/outputs/logistic_bounds.csv; sc_a5/outputs/logistic_cutoff_accounting.csv; sc_a5/outputs/logistic_adjacent_cutoff_differences.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 42,
+      "literal": "logistic_cutoff_accounting.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 42,
+      "literal": "logistic_adjacent_cutoff_differences.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 14,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 27,
+      "literal": "sc_a4/outputs/logistic_bounds.csv;sc_a4/outputs/logistic_witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/cutoffs.py",
+      "line": 39,
+      "literal": "sc_a5/outputs/logistic_cutoff_accounting.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 23,
+      "literal": "sc_a3/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 27,
+      "literal": "sc_a4/outputs/reach_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 35,
+      "literal": "sc_a3/outputs/endpoints.csv; sc_a5/outputs/headline_relative_magnitudes.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 12,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 12,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 12,
+      "literal": "sc_a4/outputs/logistic_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 19,
+      "literal": "sc_a2/outputs/terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 19,
+      "literal": "sc_a4/outputs/logistic_terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 36,
+      "literal": "headline_relative_magnitudes.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 26,
+      "literal": "sc_a3/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 30,
+      "literal": "sc_a4/outputs/reach_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/magnitudes.py",
+      "line": 32,
+      "literal": "sc_a4/outputs/reach_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 26,
+      "literal": "sc_a2/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 26,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 50,
+      "literal": "sc_a2/THEORY.md; sc_a2/config.json; sc_a1/outputs/trajectories.csv; sc_a2/outputs/endpoints.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 77,
+      "literal": "sc_a2/outputs/endpoints.csv:group=control; sc_a2/THEORY.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 78,
+      "literal": "sc_a2/outputs/grid_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 88,
+      "literal": "sc_a2/outputs/grid_pairs.csv; sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 94,
+      "literal": "sc_a2/THEORY.md; sc_a2/outputs/endpoints.csv:group=exemplar; sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 95,
+      "literal": "sc_a2/outputs/witnesses.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 99,
+      "literal": "sc_a2/outputs/terminal_bounds.csv; sc_a2/outputs/witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 100,
+      "literal": "sc_a4/outputs/logistic_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 100,
+      "literal": "sc_a4/outputs/logistic_witnesses.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 103,
+      "literal": "sc_a4/logistic.py; sc_a4/outputs/logistic_endpoints.csv; sc_a4/outputs/logistic_witnesses.csv; sc_a4/config.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 104,
+      "literal": "sc_a4/outputs/logistic_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 110,
+      "literal": "sc_a4/outputs/logistic_terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 112,
+      "literal": "sc_a4/outputs/logistic_pairs.csv; sc_a4/outputs/logistic_terminal_pairs.csv; sc_a2/outputs/endpoints.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 60,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 60,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 66,
+      "literal": "sc_a2/outputs/terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 66,
+      "literal": "sc_a4/outputs/logistic_terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 113,
+      "literal": "endpoint_rankings.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 113,
+      "literal": "independent_terminal_bounds.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 71,
+      "literal": "/THEORY.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 109,
+      "literal": "sc_a2/outputs/terminal_pairs.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 29,
+      "literal": "sc_a1/outputs/trajectories.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 24,
+      "literal": "sc_a3/outputs/paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 55,
+      "literal": "sc_a3/outputs/paths.csv; sc_a3/config.json; sc_a2/outputs/retained_paths.csv; sc_a1/outputs/retained_trajectories.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 56,
+      "literal": "sc_a3/outputs/paths.csv; sc_a3/AMENDMENT_01.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 58,
+      "literal": "sc_a3/outputs/decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 79,
+      "literal": "manuscript_figure_data/figure3_matched_profiles.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 86,
+      "literal": "sc_a3/outputs/decomposition.csv; sc_a3/outputs/decomposition_steps.csv; sc_a3/outputs/paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 87,
+      "literal": "manuscript_figure_data/figure3_matched_profiles.csv; sc_a2/outputs/decomposition.csv; sc_a3/outputs/paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 88,
+      "literal": "sc_a5/outputs/theta0_decomposition.csv; sc_a5/outputs/theta0_witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 89,
+      "literal": "sc_a3/THEORY.md; sc_a3/outputs/endpoints.csv; sc_a4/CAP_CLAIM_AUDIT.md",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 90,
+      "literal": "independent_pause_decomposition.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 90,
+      "literal": "theta0_decomposition.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 90,
+      "literal": "theta0_witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 26,
+      "literal": "sc_a2/outputs/retained_paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 26,
+      "literal": "sc_a1/outputs/retained_trajectories.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 57,
+      "literal": "sc_a2/outputs/decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 58,
+      "literal": "sc_a3/outputs/decomposition_steps.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 70,
+      "literal": "sc_a3/outputs/decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 73,
+      "literal": "sc_a2/outputs/decomposition.csv;sc_a3/outputs/decomposition.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/profiles.py",
+      "line": 77,
+      "literal": "sc_a2/outputs/decomposition_steps.csv;sc_a3/outputs/paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 7,
+      "literal": "sc_a4/outputs/reach_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 7,
+      "literal": "sc_a4/outputs/reach_witnesses.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 41,
+      "literal": "sc_a4/outputs/reach_witnesses.csv; sc_a4/outputs/reach_endpoints.csv; sc_a3/outputs/paths.csv; sc_a4/reach.py",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 42,
+      "literal": "sc_a4/reach.py:make_path/mixture; sc_a4/outputs/reach_witnesses.csv; sc_a3/outputs/paths.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 43,
+      "literal": "sc_a4/THEORY.md; sc_a4/CAP_CLAIM_AUDIT.md; sc_a4/outputs/reach_tail_assumptions.csv; sc_a5/outputs/reach_tail_reconciliation.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 53,
+      "literal": "sc_a4/outputs/reach_endpoints.csv; sc_a4/outputs/reach_effects.csv; sc_a4/outputs/reach_witnesses.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 59,
+      "literal": "sc_a4/outputs/reach_endpoints.csv; sc_a5/outputs/reach_scenarios.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 60,
+      "literal": "reach_tail_reconciliation.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 60,
+      "literal": "reach_scenarios.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 7,
+      "literal": "sc_a3/outputs/paths.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 8,
+      "literal": "sc_a3/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 44,
+      "literal": "sc_a4/outputs/reach_effects.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 58,
+      "literal": "sc_a4/outputs/reach_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 39,
+      "literal": "sc_a4/outputs/reach_endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/reach.py",
+      "line": 48,
+      "literal": "sc_a4/config.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 9,
+      "literal": "outputs",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 20,
+      "literal": "claim_checks.csv",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 22,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 18,
+      "literal": "_failure.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 21,
+      "literal": "*.py",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 17,
+      "literal": "_failure.txt",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 36,
+      "literal": "sc_a5/outputs/logistic_cutoff_accounting.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 53,
+      "literal": "sc_a5/outputs/logistic_adjacent_cutoff_differences.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 67,
+      "literal": "sc_a2/outputs/terminal_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 73,
+      "literal": "sc_a5/outputs/theta0_decomposition.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 81,
+      "literal": "sc_a5/outputs/reach_scenarios.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 87,
+      "literal": "sc_a5/outputs/headline_relative_magnitudes.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 104,
+      "literal": "validation.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 35,
+      "literal": "sc_a4/outputs/logistic_bounds.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 24,
+      "literal": "sc_a5/source_inventory.json",
+      "exists_from_root": true,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 28,
+      "literal": "execution.json",
+      "exists_from_root": false,
+      "exists_from_script": false
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 70,
+      "literal": "sc_a2/outputs/endpoints.csv",
+      "exists_from_root": true,
+      "exists_from_script": false
+    }
+  ],
+  "dynamic_sites": [
+    {
+      "script": "extract_figure2_data.py",
+      "line": 90,
+      "expression": "path.open(encoding='utf-8')"
+    },
+    {
+      "script": "extract_figure2_data.py",
+      "line": 110,
+      "expression": "path.open(newline='', encoding='utf-8')"
+    },
+    {
+      "script": "extract_figure2_data.py",
+      "line": 362,
+      "expression": "output_path.read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 44,
+      "expression": "(root / family / 'manifest.txt').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 39,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 56,
+      "expression": "(root / 'm3g2b_analytic_certificates_v1_0.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 105,
+      "expression": "(root / D2_DIR / 'config.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 188,
+      "expression": "path.open('w', newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 55,
+      "expression": "(root / G2_DIR / 'config.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 57,
+      "expression": "(root / G2_DIR / 'analytic_certificates.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure3_data.py",
+      "line": 48,
+      "expression": "(root / family / name).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 48,
+      "expression": "(root / folder / 'manifest.txt').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 39,
+      "expression": "path.read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 43,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 159,
+      "expression": "output.open('w', newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 69,
+      "expression": "fpath.read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure4_data.py",
+      "line": 52,
+      "expression": "(root / folder / name).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 24,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 34,
+      "expression": "(HERE / 'figure5_source_inventory.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 128,
+      "expression": "(ROOT / 'sc_a2/config.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 144,
+      "expression": "DATA.open('w', newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/build_figure5_data.py",
+      "line": 20,
+      "expression": "(ROOT / path).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 16,
+      "expression": "(HERE / 'figure5_source_inventory.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 21,
+      "expression": "(HERE / 'figure5_validation.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 12,
+      "expression": "path.read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 49,
+      "expression": "(HERE / 'figure5_extraction.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/close_figure5.py",
+      "line": 50,
+      "expression": "(HERE / 'figure5_render.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 44,
+      "expression": "(root / folder / 'manifest.txt').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 32,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 49,
+      "expression": "(root / f'm3{family.lower()}_config_v1_0.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 52,
+      "expression": "(root / f'm3{family.lower()}_analytic_classification_v1_0.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 163,
+      "expression": "output.open('w', newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 111,
+      "expression": "(root / 'm3j2_analytic_classification_v1_0.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 50,
+      "expression": "(root / folder / 'config.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 53,
+      "expression": "(root / folder / 'analytic_classification.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 47,
+      "expression": "(root / folder / name).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 108,
+      "expression": "(root / file).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure.py",
+      "line": 40,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 227,
+      "expression": "Image.open(HERE / (STEM + '.png'))"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 27,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 32,
+      "expression": "(HERE / name).open('w', newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 237,
+      "expression": "(HERE / 'figure5_v2_verification.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 235,
+      "expression": "Path(__file__).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+      "line": 239,
+      "expression": "(ROOT / item['path']).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+      "line": 27,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 383,
+      "expression": "Image.open(HERE / (STEM + '.png'))"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 27,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 272,
+      "expression": "(HERE / 'figure3_v2_exposure_strip.csv').open('w', newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 356,
+      "expression": "HERE.glob('*figure3*')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 355,
+      "expression": "folder.rglob('*')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 358,
+      "expression": "p.read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 388,
+      "expression": "Path(__file__).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+      "line": 394,
+      "expression": "(HERE.parent / name).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure4_dependence.py",
+      "line": 29,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 267,
+      "expression": "Image.open(HERE / (STEM + '.png'))"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 33,
+      "expression": "(ROOT / name).open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 156,
+      "expression": "(HERE / (STEM + '.csv')).open('w', newline='', encoding='ascii')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 277,
+      "expression": "(HERE / 'FIGURE6_VERIFICATION_LOG.md').open('a', encoding='ascii')"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 249,
+      "expression": "Path(__file__).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 45,
+      "expression": "(ROOT / name).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/plot_figure6_restraint_channels.py",
+      "line": 275,
+      "expression": "(ROOT / name).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 147,
+      "expression": "(HERE / (STEM + '.pdf')).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 28,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 105,
+      "expression": "(HERE / 'figure5_source_inventory.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 117,
+      "expression": "(HERE / 'figure5_refinement_source_inventory.json').read_text()"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 144,
+      "expression": "Image.open(HERE / (STEM + '.png'))"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 33,
+      "expression": "(ROOT / path).read_bytes()"
+    },
+    {
+      "script": "manuscript_figure_data/validate_figure5.py",
+      "line": 143,
+      "expression": "svg_path.read_text()"
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 30,
+      "expression": "(HERE / 'config.json').read_bytes()"
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 172,
+      "expression": "(ROOT / 'autonomous_safety_m3d2/config.json').read_text()"
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 189,
+      "expression": "path.open('w', newline='')"
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 195,
+      "expression": "(HERE / 'source_inventory.json').read_text()"
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 236,
+      "expression": "(ROOT / 'autonomous_safety_m3d2/config.json').read_text()"
+    },
+    {
+      "script": "sc_a1/pilot.py",
+      "line": 197,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 17,
+      "expression": "(output / 'cases.csv').open()"
+    },
+    {
+      "script": "sc_a1/plot.py",
+      "line": 34,
+      "expression": "(output / 'retained_cases.csv').open()"
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 29,
+      "expression": "(output / 'trajectories.csv').open()"
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 12,
+      "expression": "(output / 'cases.csv').open()"
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 15,
+      "expression": "(output / 'initial_conditions.csv').open()"
+    },
+    {
+      "script": "sc_a1/validate.py",
+      "line": 53,
+      "expression": "(output / 'retained_cases.csv').open()"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 37,
+      "expression": "(HERE / 'config.json').read_bytes()"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 43,
+      "expression": "path.open(newline='')"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 47,
+      "expression": "path.open('w', newline='')"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 56,
+      "expression": "(HERE / 'source_inventory.json').read_text()"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 60,
+      "expression": "(ROOT / 'sc_a1/ARTIFACT_SHA256.json').read_text()"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 256,
+      "expression": "(ROOT / 'autonomous_safety_m3d2/config.json').read_text()"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 58,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a2/pilot.py",
+      "line": 61,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a2/validate.py",
+      "line": 10,
+      "expression": "(root / 'execution.json').read_text()"
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 34,
+      "expression": "(HERE / 'config.json').read_bytes()"
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 40,
+      "expression": "(HERE / 'source_inventory.json').read_text()"
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 44,
+      "expression": "(ROOT / name / 'ARTIFACT_SHA256.json').read_text()"
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 42,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a3/pilot.py",
+      "line": 45,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a3/validate.py",
+      "line": 9,
+      "expression": "(root / 'execution.json').read_text()"
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 16,
+      "expression": "(HERE / 'config.json').read_bytes()"
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 22,
+      "expression": "(HERE / 'source_inventory.json').read_text()"
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 34,
+      "expression": "path.open('w', newline='')"
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 26,
+      "expression": "(ROOT / name / 'ARTIFACT_SHA256.json').read_text()"
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 24,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a4/core.py",
+      "line": 27,
+      "expression": "(ROOT / r['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 14,
+      "expression": "(HERE / 'outputs' / (name + '.csv')).open(newline='')"
+    },
+    {
+      "script": "sc_a4/plot.py",
+      "line": 19,
+      "expression": "p.read_text()"
+    },
+    {
+      "script": "sc_a4/reach.py",
+      "line": 99,
+      "expression": "(c.ROOT / 'sc_a3/outputs/paths.csv').open(newline='')"
+    },
+    {
+      "script": "sc_a4/validate.py",
+      "line": 20,
+      "expression": "(out / 'execution.json').read_text()"
+    },
+    {
+      "script": "sc_a4/validate.py",
+      "line": 17,
+      "expression": "(out / (name + '.csv')).open(newline='')"
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 16,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 24,
+      "expression": "path.open('w', newline='')"
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 91,
+      "expression": "(ROOT / path).read_bytes()"
+    },
+    {
+      "script": "sc_a5/build_editorial_tables.py",
+      "line": 96,
+      "expression": "Path(__file__).read_bytes()"
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 19,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 31,
+      "expression": "(HERE / 'source_inventory.json').read_text()"
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 41,
+      "expression": "(HERE / 'outputs/execution.json').read_text()"
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 15,
+      "expression": "path.read_bytes()"
+    },
+    {
+      "script": "sc_a5/close_review.py",
+      "line": 75,
+      "expression": "HERE.rglob('*')"
+    },
+    {
+      "script": "sc_a5/common.py",
+      "line": 9,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "sc_a5/common.py",
+      "line": 10,
+      "expression": "(ROOT / path).read_text()"
+    },
+    {
+      "script": "sc_a5/common.py",
+      "line": 13,
+      "expression": "path.open('w', newline='')"
+    },
+    {
+      "script": "sc_a5/common.py",
+      "line": 54,
+      "expression": "(ROOT / row['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a5/normalized.py",
+      "line": 29,
+      "expression": "(ROOT / 'sc_a1/outputs/trajectories.csv').open(newline='')"
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 21,
+      "expression": "HERE.glob('*.py')"
+    },
+    {
+      "script": "sc_a5/review.py",
+      "line": 21,
+      "expression": "p.read_bytes()"
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 13,
+      "expression": "(ROOT / path).open(newline='')"
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 24,
+      "expression": "(ROOT / 'sc_a5/source_inventory.json').read_text()"
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 28,
+      "expression": "(OUT / 'execution.json').read_text()"
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 101,
+      "expression": "Path(__file__).read_bytes()"
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 26,
+      "expression": "(ROOT / item['path']).read_bytes()"
+    },
+    {
+      "script": "sc_a5/validate_derived.py",
+      "line": 32,
+      "expression": "(ROOT / path).read_bytes()"
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "seeds": [
+    "figure1_causal_architecture.py",
+    "extract_figure2_data.py",
+    "run_m3f2.py",
+    "run_m3g2b.py",
+    "run_m3h2b.py",
+    "run_m3i2.py",
+    "run_m3j2.py",
+    "sc_a1/pilot.py",
+    "sc_a1/plot.py",
+    "sc_a1/validate.py",
+    "sc_a2/pilot.py",
+    "sc_a2/plot.py",
+    "sc_a2/validate.py",
+    "sc_a3/pilot.py",
+    "sc_a3/plot.py",
+    "sc_a3/validate.py",
+    "sc_a4/reach.py",
+    "sc_a4/pilot.py",
+    "sc_a4/plot.py",
+    "sc_a4/logistic.py",
+    "sc_a4/core.py",
+    "sc_a4/validate.py",
+    "sc_a4/analyze.py",
+    "sc_a5/reach.py",
+    "sc_a5/validate_derived.py",
+    "sc_a5/__init__.py",
+    "sc_a5/review.py",
+    "sc_a5/build_editorial_tables.py",
+    "sc_a5/normalized.py",
+    "sc_a5/close_review.py",
+    "sc_a5/common.py",
+    "sc_a5/test_review_arithmetic.py",
+    "sc_a5/cutoffs.py",
+    "sc_a5/profiles.py",
+    "sc_a5/magnitudes.py",
+    "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+    "manuscript_figure_data/extract_section34_evidence.py",
+    "manuscript_figure_data/close_figure5.py",
+    "manuscript_figure_data/build_figure5_data.py",
+    "manuscript_figure_data/build_figure4_data.py",
+    "manuscript_figure_data/plot_figure4_dependence.py",
+    "manuscript_figure_data/figure5_capability_safety_exposure.py",
+    "manuscript_figure_data/validate_figure5.py",
+    "manuscript_figure_data/plot_figure6_restraint_channels.py",
+    "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+    "manuscript_figure_data/build_figure3_data.py",
+    "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+    "figure2_exposure_attenuation.py"
+  ],
+  "files": [
+    "absorption_dynamics.py",
+    "autonomous_safety.py",
+    "chain_1d.py",
+    "common_mode_certification.py",
+    "common_mode_dependence.py",
+    "exact_g.py",
+    "exposure_intensity.py",
+    "exposure_replenishment.py",
+    "extract_figure2_data.py",
+    "figure1_causal_architecture.py",
+    "hazard.py",
+    "manuscript_figure_data/build_figure3_data.py",
+    "manuscript_figure_data/build_figure4_data.py",
+    "manuscript_figure_data/build_figure5_data.py",
+    "manuscript_figure_data/close_figure5.py",
+    "manuscript_figure_data/extract_section34_evidence.py",
+    "manuscript_figure_data/figure5_capability_safety_exposure.py",
+    "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+    "manuscript_figure_data/plot_figure3_phase_path_survival.py",
+    "manuscript_figure_data/plot_figure3_phase_path_survival_v2.py",
+    "manuscript_figure_data/plot_figure4_dependence.py",
+    "manuscript_figure_data/plot_figure6_restraint_channels.py",
+    "manuscript_figure_data/validate_figure5.py",
+    "persistent_danger.py",
+    "persistent_danger_certification.py",
+    "run_m3f2.py",
+    "run_m3g2b.py",
+    "run_m3h2b.py",
+    "run_m3i2.py",
+    "run_m3j2.py",
+    "sc_a1/pilot.py",
+    "sc_a1/plot.py",
+    "sc_a1/validate.py",
+    "sc_a2/pilot.py",
+    "sc_a2/plot.py",
+    "sc_a2/validate.py",
+    "sc_a3/pilot.py",
+    "sc_a3/plot.py",
+    "sc_a3/validate.py",
+    "sc_a4/analyze.py",
+    "sc_a4/core.py",
+    "sc_a4/logistic.py",
+    "sc_a4/pilot.py",
+    "sc_a4/plot.py",
+    "sc_a4/reach.py",
+    "sc_a4/validate.py",
+    "sc_a5/__init__.py",
+    "sc_a5/build_editorial_tables.py",
+    "sc_a5/close_review.py",
+    "sc_a5/common.py",
+    "sc_a5/cutoffs.py",
+    "sc_a5/magnitudes.py",
+    "sc_a5/normalized.py",
+    "sc_a5/profiles.py",
+    "sc_a5/reach.py",
+    "sc_a5/review.py",
+    "sc_a5/test_review_arithmetic.py",
+    "sc_a5/validate_derived.py",
+    "scalable_remediation.py",
+    "scalable_remediation_certification.py",
+    "survival_mass_certification.py",
+    "survival_mass_math.py",
+    "survival_mass_summary.py",
+    "time_varying_g.py",
+    "figure2_exposure_attenuation.py"
+  ],
+  "edges": [
+    {
+      "importer": "extract_figure2_data.py",
+      "line": 16,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "exposure_intensity.py",
+      "line": 25,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "exposure_intensity.py",
+      "line": 26,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "exact_g.py",
+      "line": 34,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "exact_g.py",
+      "line": 35,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "exact_g.py",
+      "line": 36,
+      "imported": "chain_1d",
+      "destination": "chain_1d.py"
+    },
+    {
+      "importer": "chain_1d.py",
+      "line": 50,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "chain_1d.py",
+      "line": 51,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "extract_figure2_data.py",
+      "line": 17,
+      "imported": "exposure_replenishment",
+      "destination": "exposure_replenishment.py"
+    },
+    {
+      "importer": "exposure_replenishment.py",
+      "line": 33,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "exposure_replenishment.py",
+      "line": 34,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "time_varying_g.py",
+      "line": 30,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "time_varying_g.py",
+      "line": 31,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "time_varying_g.py",
+      "line": 32,
+      "imported": "chain_1d",
+      "destination": "chain_1d.py"
+    },
+    {
+      "importer": "extract_figure2_data.py",
+      "line": 18,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "run_m3f2.py",
+      "line": 18,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "run_m3f2.py",
+      "line": 19,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3f2.py",
+      "line": 20,
+      "imported": "exposure_replenishment",
+      "destination": "exposure_replenishment.py"
+    },
+    {
+      "importer": "run_m3f2.py",
+      "line": 21,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 18,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 19,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 20,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 21,
+      "imported": "exposure_replenishment",
+      "destination": "exposure_replenishment.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 22,
+      "imported": "survival_mass_certification",
+      "destination": "survival_mass_certification.py"
+    },
+    {
+      "importer": "survival_mass_certification.py",
+      "line": 9,
+      "imported": "survival_mass_math",
+      "destination": "survival_mass_math.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 23,
+      "imported": "survival_mass_math",
+      "destination": "survival_mass_math.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 24,
+      "imported": "survival_mass_summary",
+      "destination": "survival_mass_summary.py"
+    },
+    {
+      "importer": "survival_mass_summary.py",
+      "line": 7,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3g2b.py",
+      "line": 25,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "run_m3h2b.py",
+      "line": 19,
+      "imported": "common_mode_certification",
+      "destination": "common_mode_certification.py"
+    },
+    {
+      "importer": "common_mode_certification.py",
+      "line": 5,
+      "imported": "common_mode_dependence",
+      "destination": "common_mode_dependence.py"
+    },
+    {
+      "importer": "common_mode_dependence.py",
+      "line": 14,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "common_mode_certification.py",
+      "line": 6,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3h2b.py",
+      "line": 20,
+      "imported": "common_mode_dependence",
+      "destination": "common_mode_dependence.py"
+    },
+    {
+      "importer": "run_m3h2b.py",
+      "line": 21,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3h2b.py",
+      "line": 22,
+      "imported": "exposure_replenishment",
+      "destination": "exposure_replenishment.py"
+    },
+    {
+      "importer": "run_m3h2b.py",
+      "line": 23,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "run_m3i2.py",
+      "line": 13,
+      "imported": "common_mode_dependence",
+      "destination": "common_mode_dependence.py"
+    },
+    {
+      "importer": "run_m3i2.py",
+      "line": 14,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3i2.py",
+      "line": 15,
+      "imported": "persistent_danger",
+      "destination": "persistent_danger.py"
+    },
+    {
+      "importer": "persistent_danger.py",
+      "line": 13,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "persistent_danger.py",
+      "line": 14,
+      "imported": "chain_1d",
+      "destination": "chain_1d.py"
+    },
+    {
+      "importer": "persistent_danger.py",
+      "line": 15,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "persistent_danger.py",
+      "line": 16,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "persistent_danger.py",
+      "line": 17,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "run_m3i2.py",
+      "line": 16,
+      "imported": "persistent_danger_certification",
+      "destination": "persistent_danger_certification.py"
+    },
+    {
+      "importer": "persistent_danger_certification.py",
+      "line": 6,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "persistent_danger_certification.py",
+      "line": 7,
+      "imported": "persistent_danger",
+      "destination": "persistent_danger.py"
+    },
+    {
+      "importer": "run_m3i2.py",
+      "line": 17,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "run_m3j2.py",
+      "line": 14,
+      "imported": "common_mode_dependence",
+      "destination": "common_mode_dependence.py"
+    },
+    {
+      "importer": "run_m3j2.py",
+      "line": 15,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "run_m3j2.py",
+      "line": 16,
+      "imported": "persistent_danger",
+      "destination": "persistent_danger.py"
+    },
+    {
+      "importer": "run_m3j2.py",
+      "line": 17,
+      "imported": "scalable_remediation",
+      "destination": "scalable_remediation.py"
+    },
+    {
+      "importer": "scalable_remediation.py",
+      "line": 14,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "scalable_remediation.py",
+      "line": 15,
+      "imported": "chain_1d",
+      "destination": "chain_1d.py"
+    },
+    {
+      "importer": "scalable_remediation.py",
+      "line": 16,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "scalable_remediation.py",
+      "line": 17,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "scalable_remediation.py",
+      "line": 18,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "scalable_remediation.py",
+      "line": 19,
+      "imported": "persistent_danger",
+      "destination": "persistent_danger.py"
+    },
+    {
+      "importer": "run_m3j2.py",
+      "line": 18,
+      "imported": "scalable_remediation_certification",
+      "destination": "scalable_remediation_certification.py"
+    },
+    {
+      "importer": "scalable_remediation_certification.py",
+      "line": 6,
+      "imported": "persistent_danger",
+      "destination": "persistent_danger.py"
+    },
+    {
+      "importer": "scalable_remediation_certification.py",
+      "line": 7,
+      "imported": "scalable_remediation",
+      "destination": "scalable_remediation.py"
+    },
+    {
+      "importer": "run_m3j2.py",
+      "line": 19,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "sc_a1/pilot.py",
+      "line": 18,
+      "imported": "autonomous_safety",
+      "destination": "autonomous_safety.py"
+    },
+    {
+      "importer": "autonomous_safety.py",
+      "line": 32,
+      "imported": "absorption_dynamics",
+      "destination": "absorption_dynamics.py"
+    },
+    {
+      "importer": "autonomous_safety.py",
+      "line": 33,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "autonomous_safety.py",
+      "line": 34,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "autonomous_safety.py",
+      "line": 35,
+      "imported": "chain_1d",
+      "destination": "chain_1d.py"
+    },
+    {
+      "importer": "sc_a1/pilot.py",
+      "line": 19,
+      "imported": "common_mode_dependence",
+      "destination": "common_mode_dependence.py"
+    },
+    {
+      "importer": "sc_a1/pilot.py",
+      "line": 20,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "sc_a1/pilot.py",
+      "line": 21,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "sc_a1/pilot.py",
+      "line": 22,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "sc_a1/pilot.py",
+      "line": 23,
+      "imported": "manuscript_figure_data.build_figure3_data",
+      "destination": "manuscript_figure_data/build_figure3_data.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure3_data.py",
+      "line": 16,
+      "imported": "autonomous_safety",
+      "destination": "autonomous_safety.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure3_data.py",
+      "line": 17,
+      "imported": "exact_g",
+      "destination": "exact_g.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure3_data.py",
+      "line": 18,
+      "imported": "run_m3g2b",
+      "destination": "run_m3g2b.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure3_data.py",
+      "line": 19,
+      "imported": "survival_mass_math",
+      "destination": "survival_mass_math.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure3_data.py",
+      "line": 20,
+      "imported": "time_varying_g",
+      "destination": "time_varying_g.py"
+    },
+    {
+      "importer": "sc_a1/validate.py",
+      "line": 7,
+      "imported": "sc_a1.pilot",
+      "destination": "sc_a1/pilot.py"
+    },
+    {
+      "importer": "sc_a2/pilot.py",
+      "line": 20,
+      "imported": "sc_a1.pilot",
+      "destination": "sc_a1/pilot.py"
+    },
+    {
+      "importer": "sc_a2/pilot.py",
+      "line": 21,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "sc_a2/plot.py",
+      "line": 7,
+      "imported": "sc_a2.pilot",
+      "destination": "sc_a2/pilot.py"
+    },
+    {
+      "importer": "sc_a2/validate.py",
+      "line": 5,
+      "imported": "sc_a2.pilot",
+      "destination": "sc_a2/pilot.py"
+    },
+    {
+      "importer": "sc_a3/pilot.py",
+      "line": 14,
+      "imported": "sc_a2.pilot",
+      "destination": "sc_a2/pilot.py"
+    },
+    {
+      "importer": "sc_a3/pilot.py",
+      "line": 15,
+      "imported": "sc_a1.pilot",
+      "destination": "sc_a1/pilot.py"
+    },
+    {
+      "importer": "sc_a3/pilot.py",
+      "line": 16,
+      "imported": "persistent_danger",
+      "destination": "persistent_danger.py"
+    },
+    {
+      "importer": "sc_a3/pilot.py",
+      "line": 17,
+      "imported": "scalable_remediation",
+      "destination": "scalable_remediation.py"
+    },
+    {
+      "importer": "sc_a3/pilot.py",
+      "line": 18,
+      "imported": "exposure_intensity",
+      "destination": "exposure_intensity.py"
+    },
+    {
+      "importer": "sc_a3/plot.py",
+      "line": 7,
+      "imported": "sc_a3.pilot",
+      "destination": "sc_a3/pilot.py"
+    },
+    {
+      "importer": "sc_a3/validate.py",
+      "line": 5,
+      "imported": "sc_a3.pilot",
+      "destination": "sc_a3/pilot.py"
+    },
+    {
+      "importer": "sc_a4/reach.py",
+      "line": 6,
+      "imported": "chain_1d",
+      "destination": "chain_1d.py"
+    },
+    {
+      "importer": "sc_a4/reach.py",
+      "line": 7,
+      "imported": "hazard",
+      "destination": "hazard.py"
+    },
+    {
+      "importer": "sc_a4/reach.py",
+      "line": 8,
+      "imported": "sc_a4.core",
+      "destination": "sc_a4/core.py"
+    },
+    {
+      "importer": "sc_a4/core.py",
+      "line": 7,
+      "imported": "sc_a3.pilot",
+      "destination": "sc_a3/pilot.py"
+    },
+    {
+      "importer": "sc_a4/core.py",
+      "line": 8,
+      "imported": "sc_a2.pilot",
+      "destination": "sc_a2/pilot.py"
+    },
+    {
+      "importer": "sc_a4/core.py",
+      "line": 9,
+      "imported": "sc_a1.pilot",
+      "destination": "sc_a1/pilot.py"
+    },
+    {
+      "importer": "sc_a4/pilot.py",
+      "line": 9,
+      "imported": "sc_a4.core",
+      "destination": "sc_a4/core.py"
+    },
+    {
+      "importer": "sc_a4/pilot.py",
+      "line": 10,
+      "imported": "sc_a4.logistic",
+      "destination": "sc_a4/logistic.py"
+    },
+    {
+      "importer": "sc_a4/logistic.py",
+      "line": 7,
+      "imported": "sc_a4.core",
+      "destination": "sc_a4/core.py"
+    },
+    {
+      "importer": "sc_a4/pilot.py",
+      "line": 10,
+      "imported": "sc_a4.reach",
+      "destination": "sc_a4/reach.py"
+    },
+    {
+      "importer": "sc_a4/validate.py",
+      "line": 6,
+      "imported": "sc_a4.core",
+      "destination": "sc_a4/core.py"
+    },
+    {
+      "importer": "sc_a4/validate.py",
+      "line": 6,
+      "imported": "sc_a4.logistic",
+      "destination": "sc_a4/logistic.py"
+    },
+    {
+      "importer": "sc_a4/validate.py",
+      "line": 6,
+      "imported": "sc_a4.reach",
+      "destination": "sc_a4/reach.py"
+    },
+    {
+      "importer": "sc_a4/analyze.py",
+      "line": 4,
+      "imported": "sc_a4.core",
+      "destination": "sc_a4/core.py"
+    },
+    {
+      "importer": "sc_a5/reach.py",
+      "line": 3,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/reach.py",
+      "line": 4,
+      "imported": "sc_a5.profiles",
+      "destination": "sc_a5/profiles.py"
+    },
+    {
+      "importer": "sc_a5/profiles.py",
+      "line": 3,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 5,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 6,
+      "imported": "sc_a5",
+      "destination": "sc_a5/__init__.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 6,
+      "imported": "sc_a5.normalized",
+      "destination": "sc_a5/normalized.py"
+    },
+    {
+      "importer": "sc_a5/normalized.py",
+      "line": 4,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 6,
+      "imported": "sc_a5.profiles",
+      "destination": "sc_a5/profiles.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 6,
+      "imported": "sc_a5.reach",
+      "destination": "sc_a5/reach.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 6,
+      "imported": "sc_a5.cutoffs",
+      "destination": "sc_a5/cutoffs.py"
+    },
+    {
+      "importer": "sc_a5/cutoffs.py",
+      "line": 3,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/review.py",
+      "line": 6,
+      "imported": "sc_a5.magnitudes",
+      "destination": "sc_a5/magnitudes.py"
+    },
+    {
+      "importer": "sc_a5/magnitudes.py",
+      "line": 3,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/test_review_arithmetic.py",
+      "line": 4,
+      "imported": "sc_a5.common",
+      "destination": "sc_a5/common.py"
+    },
+    {
+      "importer": "sc_a5/test_review_arithmetic.py",
+      "line": 5,
+      "imported": "sc_a5.magnitudes",
+      "destination": "sc_a5/magnitudes.py"
+    },
+    {
+      "importer": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 15,
+      "imported": "run_m3i2",
+      "destination": "run_m3i2.py"
+    },
+    {
+      "importer": "manuscript_figure_data/extract_section34_evidence.py",
+      "line": 16,
+      "imported": "run_m3j2",
+      "destination": "run_m3j2.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure4_data.py",
+      "line": 15,
+      "imported": "common_mode_dependence",
+      "destination": "common_mode_dependence.py"
+    },
+    {
+      "importer": "manuscript_figure_data/build_figure4_data.py",
+      "line": 16,
+      "imported": "run_m3h2b",
+      "destination": "run_m3h2b.py"
+    }
+  ],
+  "external_roots": [
+    "PIL",
+    "__future__",
+    "argparse",
+    "chain_1d",
+    "collections",
+    "csv",
+    "dataclasses",
+    "decimal",
+    "figure5_capability_safety_exposure",
+    "fractions",
+    "functools",
+    "hashlib",
+    "hazard",
+    "io",
+    "itertools",
+    "json",
+    "manuscript_figure_data",
+    "math",
+    "matplotlib",
+    "multiprocessing",
+    "numpy",
+    "os",
+    "pathlib",
+    "pytest",
+    "re",
+    "resource",
+    "sc_a1",
+    "sc_a2",
+    "sc_a3",
+    "scipy",
+    "shutil",
+    "subprocess",
+    "sys",
+    "tempfile",
+    "time",
+    "traceback",
+    "typing",
+    "xml",
+    "pandas"
+  ],
+  "recovered_renderer_note": "Copied unchanged from the historical Downloads path after command-record recovery."
+}

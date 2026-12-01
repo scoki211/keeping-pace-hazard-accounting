@@ -1,0 +1,14 @@
+{
+  "source_locator": "Downloads/figure2_exposure_attenuation.py",
+  "destination_path": "figure2_exposure_attenuation.py",
+  "source_sha256": "9f5bf5574815c17ae11e3db0e68d96782950dcbe9e2924944ba886b071d7367e",
+  "historical_version_lock": "not located",
+  "imports": [
+    "matplotlib",
+    "numpy",
+    "pandas"
+  ],
+  "required_input": "manuscript_figure_data/figure2_exposure_race.csv",
+  "entry_point": "main(); --input and --output",
+  "current_task_executed": false
+}

@@ -1,0 +1,10 @@
+{
+  "outcome": "passed",
+  "ordinary_regular_files_verified": 415,
+  "external_reference_symlinks": 0,
+  "scientific_source_changes": 0,
+  "manifest_sha256": "fb4df20b05bacbc679a1d562d266ba7857e07a3e043d5ce99877613b0798225e",
+  "successful_isolated_final_checks": "final_package_checks/commands.json",
+  "successful_full_isolated_execution": "attempt2/commands.json",
+  "successful_full_numeric_comparison": "comparison_results.json"
+}

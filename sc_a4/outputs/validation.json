@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "saved_output_checks": 63400,
+  "row_counts": {
+    "logistic_endpoints": 108,
+    "logistic_bounds": 72,
+    "logistic_pairs": 72,
+    "logistic_terminal_pairs": 24,
+    "exponential_comparisons": 108,
+    "initial_conditions": 3,
+    "logistic_witnesses": 168,
+    "reach_endpoints": 504,
+    "reach_effects": 432,
+    "reach_witnesses": 9072,
+    "source_recovery": 42,
+    "homogeneous_recovery": 84
+  },
+  "max_recomputed_effect_closure_error": 1.1102230246251565e-16,
+  "source_preservation": {
+    "source_files": 143,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS",
+    "SC_A3_manifest": "PASS"
+  },
+  "validation_seconds": 0.3524303339945618,
+  "new_scientific_paths": 0
+}

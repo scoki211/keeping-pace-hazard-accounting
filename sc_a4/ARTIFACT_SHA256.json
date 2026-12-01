@@ -1,0 +1,207 @@
+[
+  {
+    "path": "sc_a4/CAP_CLAIM_AUDIT.md",
+    "bytes": 5122,
+    "sha256": "fccd5f0ce558f0c60899f1a269ecd75abfb116471ac396d7127da3a9f1de69cf"
+  },
+  {
+    "path": "sc_a4/DESIGN.md",
+    "bytes": 13290,
+    "sha256": "3e3d1356d8d1ff80ff063813cec38c899e3f4477aff330d7b260502dcf043d4c"
+  },
+  {
+    "path": "sc_a4/EXECUTION_REPORT.md",
+    "bytes": 10865,
+    "sha256": "faada4bb59f7260cebbb8c01fe4563774d5da45cf1b5c2c03265ed71fb89aa0d"
+  },
+  {
+    "path": "sc_a4/OUTPUT_SCHEMAS.json",
+    "bytes": 4346,
+    "sha256": "cffd8d39821e6a6696077d6157139a9fbc5f796f674820d7ff551432b6549716"
+  },
+  {
+    "path": "sc_a4/QUALIFICATION.md",
+    "bytes": 2198,
+    "sha256": "933c3aa124cb7feb33256b94303983c141aec08fc5872e158fd25baa26eecc66"
+  },
+  {
+    "path": "sc_a4/REACH_SYNTHESIS.md",
+    "bytes": 9583,
+    "sha256": "bf1ba2f98170e39e78ffc2d27ca8abdea77e678599ec8a531f45b42763e74e54"
+  },
+  {
+    "path": "sc_a4/SC_A4_HANDOFF.md",
+    "bytes": 4027,
+    "sha256": "30e3ff89e7231469a2bb5960d5736581dced3d028ef7f59e435d4253f991110e"
+  },
+  {
+    "path": "sc_a4/THEORY.md",
+    "bytes": 12020,
+    "sha256": "ed6b8c0cff4a3fdd250357c78b05217d099b8ea7370fcf758b854387bff22589"
+  },
+  {
+    "path": "sc_a4/analyze.py",
+    "bytes": 3768,
+    "sha256": "aa67805af271f52a35fa68ba17fbe1e7c9b469be0ef8609caa86f2f0162cbda6"
+  },
+  {
+    "path": "sc_a4/config.json",
+    "bytes": 2196,
+    "sha256": "1f255a0584ef7ab38bf590c1eb42c44493feff9d5bf3c595f854303faf590b93"
+  },
+  {
+    "path": "sc_a4/core.py",
+    "bytes": 2273,
+    "sha256": "1214b0bd9c170a6d0815f59051848414372f13b2162d24fe2d4f82b1954afa08"
+  },
+  {
+    "path": "sc_a4/logistic.py",
+    "bytes": 9080,
+    "sha256": "07e380fd0ba726a8393d9244389b8f64ad67314aafd1da55c3199dc082f8cfd7"
+  },
+  {
+    "path": "sc_a4/outputs/analysis.json",
+    "bytes": 490,
+    "sha256": "6b330ad93e85a465699825592417d0c8640fdb090141e22307c47cd853318187"
+  },
+  {
+    "path": "sc_a4/outputs/closing_checks.json",
+    "bytes": 1236,
+    "sha256": "1250426c00def12fb0b64f009d8bbd02a0bd83a6ae6f77af7ecf608fa0c83a9c"
+  },
+  {
+    "path": "sc_a4/outputs/execution.json",
+    "bytes": 1664,
+    "sha256": "7875613f030601fe05c43f5b4790e562aebb0f9bad78fc931853ead3a2c05067"
+  },
+  {
+    "path": "sc_a4/outputs/exponential_comparisons.csv",
+    "bytes": 23475,
+    "sha256": "7be64895f29a018cc5dcb1562e81e2db5cafeb6044d86b6598309dc787c92aa4"
+  },
+  {
+    "path": "sc_a4/outputs/homogeneous_recovery.csv",
+    "bytes": 9964,
+    "sha256": "9fce56bed44ea092f5d8ca0cadb98cc4bb35fd328bcc949ffdb6f9a4fcc6ba49"
+  },
+  {
+    "path": "sc_a4/outputs/initial_conditions.csv",
+    "bytes": 284,
+    "sha256": "41da589e4ff87b0cf6073513553ebdacbb8b67add076c440cc0507dc11252751"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_bounds.csv",
+    "bytes": 20838,
+    "sha256": "c90db8ab3a03bae9f91b4fde198424c8d17c63eee70f71094a09001ae9d8ee4d"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_diagnostic.svg",
+    "bytes": 34924,
+    "sha256": "823dc064658e53a8cd75331db82b24264b9b9f309df87c0affcfa3f0435f011f"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_endpoints.csv",
+    "bytes": 31961,
+    "sha256": "b04e0126941d4fbe62dc5de0b7e7564680d66fd9f2e70b20ba1d262bb55bc6f9"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_pairs.csv",
+    "bytes": 11025,
+    "sha256": "78461fe426d8ec4666c5af4e214350045792362200c108ad99ca492b51b2200c"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_reversal_comparison.csv",
+    "bytes": 6262,
+    "sha256": "3370453b08d80a3ad5e8ec64c7c8eb87f6838d306cb81d6fa70bc32a3f4ce25a"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_reversal_summary.csv",
+    "bytes": 995,
+    "sha256": "ec516a9fb889724e4e117d4aa970303dbf304b0ea3c5eb8ca7ff1d39cba7f52b"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_terminal_pairs.csv",
+    "bytes": 5202,
+    "sha256": "2a0a03445a6f6e224ee893f22a06cab42b05265ed25febc2bfbee42a4f194bcc"
+  },
+  {
+    "path": "sc_a4/outputs/logistic_witnesses.csv",
+    "bytes": 30976,
+    "sha256": "2c4cb5f446f9ec8563a8b847f08f504d1f911763019e0e8bae69312dcaa67c77"
+  },
+  {
+    "path": "sc_a4/outputs/plotting.json",
+    "bytes": 190,
+    "sha256": "e40499e86704bfc3236b0186f15bbcdc6cca62033a669dbc165114fcb081e7ac"
+  },
+  {
+    "path": "sc_a4/outputs/reach_diagnostic.svg",
+    "bytes": 57682,
+    "sha256": "3d810d58a30abf335d75d8f3ffa559bfd4df85289be9188a3e161c42b50ce4a7"
+  },
+  {
+    "path": "sc_a4/outputs/reach_earned_history_examples.csv",
+    "bytes": 7556,
+    "sha256": "1a73c494e4a7889fadc5832a445f4e917f50c6cda4bc0d77861cbcdcb0f6e6ee"
+  },
+  {
+    "path": "sc_a4/outputs/reach_effects.csv",
+    "bytes": 262877,
+    "sha256": "7a5876609ab253e2fb3c942dfe0e23768e50db2bf1ba83b434e791551343b2d8"
+  },
+  {
+    "path": "sc_a4/outputs/reach_endpoints.csv",
+    "bytes": 263459,
+    "sha256": "644b9e63c393f6bf5454753c30eff19610c82d2ace17f3ba1b9f94a8b70416bf"
+  },
+  {
+    "path": "sc_a4/outputs/reach_tail_assumptions.csv",
+    "bytes": 9733,
+    "sha256": "d1f0be9b01ae8055e4b0fdca130a13687cc8ec4cd5738ebd6af0b512cd307779"
+  },
+  {
+    "path": "sc_a4/outputs/reach_witnesses.csv",
+    "bytes": 2959440,
+    "sha256": "ba4d694a99ffea6de49b2df68060171d66cdf2697b2eb35ad10031b5ebe2ae11"
+  },
+  {
+    "path": "sc_a4/outputs/source_recovery.csv",
+    "bytes": 1849,
+    "sha256": "5120d142a62eaf261ad7433448a04f2337f5e3c314b829449b49608ee339e902"
+  },
+  {
+    "path": "sc_a4/outputs/validation.json",
+    "bytes": 741,
+    "sha256": "1bcc62d41b2b320f5d5560a5a98b02aacc5c30a1c825159b724a69d55b1a2ab3"
+  },
+  {
+    "path": "sc_a4/pilot.py",
+    "bytes": 2137,
+    "sha256": "878b8b5378733fc9dd8a8f0f783d6e6bed5d0890e2412b037a289dd62f597048"
+  },
+  {
+    "path": "sc_a4/plot.py",
+    "bytes": 2932,
+    "sha256": "cd54d83be3db4f53356e8500c516543417fd33f14d6b30d2d1bf31df8fb2a5ec"
+  },
+  {
+    "path": "sc_a4/reach.py",
+    "bytes": 14104,
+    "sha256": "77f9333eeaa717b377025ece0c304729b337c5c72ff12d004f4ad7011f4069f7"
+  },
+  {
+    "path": "sc_a4/source_inventory.json",
+    "bytes": 27408,
+    "sha256": "aaaa6d9f866c4d175ab0ef24543a8be1f72bb013d4aeac157f2f83e5c9b05f7d"
+  },
+  {
+    "path": "sc_a4/validate.py",
+    "bytes": 7599,
+    "sha256": "c3cd62b39e525d621c6a50912524c84baad000cbd2d310874e899363ecafe12e"
+  },
+  {
+    "path": "tests/test_sc_a4.py",
+    "bytes": 9326,
+    "sha256": "41456b1463d127e876e2e8a18112a8d61e4901ad2275be752bc0c03a00def5a8"
+  }
+]

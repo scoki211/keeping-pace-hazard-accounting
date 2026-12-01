@@ -1,0 +1,128 @@
+{
+  "milestone": "SC-A4",
+  "logistic": {
+    "alpha": 0.7,
+    "q_aut": 0.03,
+    "eta_aut": 0,
+    "theta": 1.5,
+    "psi": 0.7,
+    "E0": 10,
+    "C0": 1,
+    "Q0": 1,
+    "h0": 0.0001,
+    "g": [
+      0.01,
+      0.02,
+      0.03
+    ],
+    "K": [
+      100,
+      1000,
+      10000
+    ],
+    "dependence": [
+      "independent",
+      "fixed_half",
+      "perfect_common",
+      "declining_half"
+    ],
+    "xi": 0.01,
+    "checkpoints": [
+      400,
+      1000
+    ],
+    "prefix_steps": 1000,
+    "max_prefix_steps": 10000,
+    "destination_logC": 6,
+    "destination_atol": 1e-12,
+    "count_precision": 80,
+    "bound_padding": 1e-12
+  },
+  "reach": {
+    "theta": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5
+    ],
+    "a": [
+      0,
+      0.5,
+      1
+    ],
+    "capability": [
+      "global",
+      "vintage_fixed"
+    ],
+    "selection": [
+      "maintained_half",
+      "uniform_units"
+    ],
+    "horizon": 400,
+    "birth_step": 1,
+    "P": 1,
+    "total_birth_stock": 21,
+    "birth_R": 20,
+    "profiles": [
+      [
+        0.0,
+        20
+      ],
+      [
+        0.5,
+        40
+      ],
+      [
+        0.75,
+        80
+      ]
+    ],
+    "onset": 100,
+    "g_base": 0.02,
+    "q_aut": 0.01,
+    "alpha": 0.7,
+    "M0": 20,
+    "stock_KAPPA": 0.8,
+    "total_stock_cap": 1152921504606846976,
+    "load": 1,
+    "transfer_monotonicity": "source F nondecreasing; reject decreasing inputs; no hidden max",
+    "terminal_magnitude": "unevaluated",
+    "witness_steps": [
+      1,
+      36,
+      37,
+      38,
+      39,
+      62,
+      63,
+      99,
+      100,
+      106,
+      107,
+      119,
+      120,
+      139,
+      140,
+      179,
+      180,
+      400
+    ]
+  },
+  "paired_zero_atol": 1e-12,
+  "paired_zero_rtol": 1e-10,
+  "recovery_atol": 1e-12,
+  "numerical_runtime_limit_seconds": 300,
+  "peak_RSS_limit_MiB": 1024,
+  "expected_logistic_paths": 36,
+  "expected_logistic_endpoints": 108,
+  "expected_logistic_bounds": 72,
+  "expected_logistic_terminal_pairs": 24,
+  "expected_reach_paths": 504,
+  "expected_reach_endpoints": 504,
+  "expected_reach_effects": 432,
+  "expected_reach_recoveries": 84,
+  "extra_prefix_steps": 0,
+  "randomness": false
+}

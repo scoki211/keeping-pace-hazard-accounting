@@ -1,0 +1,10 @@
+{
+  "status": "approved",
+  "policy_sha256": "cf8ff936e7425c5cb4035042ea7a94d09f45533a55c3c645471ee89bfcffd835",
+  "author_reply": "Approve the documented Figure 5 replacement",
+  "author_instruction_date": "2026-11-05",
+  "timezone": "Pacific/Auckland",
+  "recorded_utc": "2026-11-04T22:54:17.857492+00:00",
+  "scope": "Only documented Figure5 release-local preservation inventory replacement;original historical failure remains",
+  "adapter_sha256_at_approval": "8df77447144793362ad70646576ac669ec87450f70cb9e0f60b9f985ab0eaad7"
+}

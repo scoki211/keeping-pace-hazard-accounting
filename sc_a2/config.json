@@ -1,0 +1,81 @@
+{
+  "milestone": "SC-A2",
+  "alpha": 0.7,
+  "q_aut": 0.03,
+  "eta_aut": 0,
+  "E0": 10,
+  "C0": 1,
+  "Q0": 1,
+  "h0": 0.0001,
+  "xi": 0.01,
+  "grid_theta": [
+    0.75,
+    1,
+    1.25,
+    1.5,
+    1.75,
+    2,
+    2.25
+  ],
+  "grid_psi": [
+    0,
+    0.35,
+    0.7
+  ],
+  "grid_g": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "dependence": [
+    "independent",
+    "fixed_half",
+    "perfect_common",
+    "declining_half"
+  ],
+  "review_theta": 1.5,
+  "review_psi": 0.7,
+  "exemplar_g": [
+    0.04,
+    0.08
+  ],
+  "exemplar_dependence": [
+    "independent",
+    "perfect_common"
+  ],
+  "control_theta": [
+    1,
+    1.5
+  ],
+  "control_dependence": [
+    "independent",
+    "perfect_common"
+  ],
+  "control_q_aut": 0,
+  "control_psi": 0,
+  "checkpoints": [
+    400,
+    1000
+  ],
+  "destination_logC": 6,
+  "destination_atol": 1e-12,
+  "paired_zero_atol": 1e-12,
+  "paired_zero_rtol": 1e-10,
+  "recovery_atol": 1e-12,
+  "raw_level_rtol": 1.01e-12,
+  "count_precision": 80,
+  "tail_prefix": 1000,
+  "tail_step_cap": 10000,
+  "planned_extra_tail_steps": 0,
+  "bound_rounding_rel": 1e-12,
+  "retained_theta": [
+    0,
+    0.5,
+    1,
+    1.5,
+    2,
+    2.5
+  ],
+  "numerical_runtime_limit_seconds": 120,
+  "peak_RSS_limit_MiB": 1024
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "sc_a5/sources/anthropic_glm53.html",
+    "url": "https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities",
+    "bytes": 164484,
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "2400a522a52c8890608e1dd6e7346117c06b4fc42fb39e62fb64fb0dea3f0e5e",
+    "status": "RETRIEVED"
+  },
+  {
+    "path": "sc_a5/sources/caisi_glm53.html",
+    "url": "https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities",
+    "bytes": 92389,
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "e2c95b5bebf0131b44c4d478ec0436fdf543af05f1f7a4b7229702ba7bea5d8a",
+    "status": "RETRIEVED"
+  },
+  {
+    "path": null,
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/papa.12248",
+    "status": "UNRESOLVED_LOCAL_DOWNLOAD",
+    "reason": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "sc_a5/sources/thorstad_GPI_2022.pdf",
+    "url": "https://www.globalprioritiesinstitute.org/wp-content/uploads/David-Thorstad-Existential-risk-pessimism1.pdf",
+    "bytes": 746471,
+    "content_type": "application/pdf",
+    "sha256": "f7e8d567a18acfba601808b0fa812f70985ffe6ee689b836a0dc0f7e52057c62",
+    "status": "RETRIEVED"
+  }
+]

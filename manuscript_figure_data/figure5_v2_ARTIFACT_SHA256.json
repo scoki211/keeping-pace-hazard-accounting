@@ -1,0 +1,47 @@
+[
+  {
+    "path": "manuscript_figure_data/figure5_capability_safety_exposure_v2.py",
+    "sha256": "ae34cb0533dd2d028cff4521d9d495b4c80dac5e467ae0892515338101e0edfa",
+    "bytes": 12761
+  },
+  {
+    "path": "manuscript_figure_data/figure5_capability_safety_exposure_v2.svg",
+    "sha256": "c38d882b59fd1ec8ce7041feafc46a04c48de92aeb24c42469bd103b1b2fea5d",
+    "bytes": 71492
+  },
+  {
+    "path": "manuscript_figure_data/figure5_capability_safety_exposure_v2.png",
+    "sha256": "3ca2d0317d856b66927e72fdde1b6b8580d0c047cd980a3c5ef97232d1dfba1d",
+    "bytes": 587620
+  },
+  {
+    "path": "manuscript_figure_data/figure5_v2_preview.png",
+    "sha256": "a6d1a19666976ef7a708a89eec27fdb00fd9306ef97d382740676686aac5f5ee",
+    "bytes": 320451
+  },
+  {
+    "path": "manuscript_figure_data/figure5_v2_relative_changes.csv",
+    "sha256": "87e832a8b66db38fa86ffb1f54921bb92f84d845c52f317f1514edb587f47532",
+    "bytes": 12356
+  },
+  {
+    "path": "manuscript_figure_data/figure5_v2_phase_values.csv",
+    "sha256": "c33b7e98d1c2b82520f357a2bc086e4f30d5e16dd7647c155f618dc25c1d586a",
+    "bytes": 1333
+  },
+  {
+    "path": "manuscript_figure_data/figure5_v2_validation.json",
+    "sha256": "503c40930c40de7f696d4d647ae535b21583e4a959ef25bde5cfce1e883438aa",
+    "bytes": 1029
+  },
+  {
+    "path": "manuscript_figure_data/figure5_v2_verification.json",
+    "sha256": "e7e307bdf0aa6351e77af336227a703c52b726591643eed91c04d001c6f1b689",
+    "bytes": 48825
+  },
+  {
+    "path": "manuscript_figure_data/FIGURE5_V2_REPORT.md",
+    "sha256": "d7c70e242fabf25ee176ea5a4a4403caca8ea2b4c5a4e01d9c78ba7bae4c1bb2",
+    "bytes": 3681
+  }
+]

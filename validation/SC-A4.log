@@ -1,0 +1,111 @@
+{
+  "status": "PASS",
+  "components": {
+    "logistic": {
+      "status": "PASS",
+      "paths": 36,
+      "endpoints": 108,
+      "bounds": 72,
+      "finite_pairs": 72,
+      "terminal_pairs": 24,
+      "exponential_comparisons": 108,
+      "perfect_common_bitwise_recovered_endpoints": 27,
+      "witnesses": 168,
+      "prefix_steps": 1000,
+      "extra_prefix_steps": 0
+    },
+    "reach": {
+      "status": "PASS",
+      "paths": 504,
+      "effects": 432,
+      "source_profiles_recovered": 42,
+      "source_rows_recovered": 16800,
+      "global_a1_exact_recovery_paths": 84,
+      "global_a1_exact_recovery_rows": 33600,
+      "witness_rows": 9072,
+      "max_native_effect_error": 7.771561172376096e-16,
+      "max_effect_closure_error": 1.1102230246251565e-16,
+      "finite_mixture_saturation_cases": 0,
+      "finite_survival_underflow_cases": 0,
+      "extended_horizon_steps": 0
+    }
+  },
+  "errors": {},
+  "source_checks": {
+    "source_files": 143,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS",
+    "SC_A3_manifest": "PASS"
+  },
+  "config_SHA256": "1f255a0584ef7ab38bf590c1eb42c44493feff9d5bf3c595f854303faf590b93",
+  "implementation_lock": "d805fbc6defe6a9d835ba060f638548c5158dddd",
+  "imports_seconds": 0.7208295419986825,
+  "source_census_seconds": 0.6462519580090884,
+  "logistic_numerics_and_serialization_seconds": 0.7605534579779487,
+  "reach_numerics_and_serialization_seconds": 1.1989440830075182,
+  "total_imports_through_reporting_seconds": 3.345720875018742,
+  "peak_RSS_MiB": 153.96875,
+  "scientific_randomness": false,
+  "extra_logistic_prefix_steps": 0,
+  "reach_extended_horizon_steps": 0
+}
+{
+  "status": "PASS",
+  "new_scientific_paths": 0,
+  "logistic_direction_comparisons": 96,
+  "logistic_comparison_status": {
+    "preserved": 96
+  },
+  "dependence_reversal_comparisons": 24,
+  "dependence_reversal_status": {
+    "preserved": 24
+  },
+  "reach_intervention_directions": {
+    "decrease": 218,
+    "increase": 206,
+    "numerical_zero": 8
+  },
+  "reach_tail_assumption_groups": 72,
+  "earned_history_example_rows": 24,
+  "tail_labels_are_analytic_not_T400_inferences": true
+}
+{
+  "status": "PASS",
+  "saved_output_checks": 63400,
+  "row_counts": {
+    "logistic_endpoints": 108,
+    "logistic_bounds": 72,
+    "logistic_pairs": 72,
+    "logistic_terminal_pairs": 24,
+    "exponential_comparisons": 108,
+    "initial_conditions": 3,
+    "logistic_witnesses": 168,
+    "reach_endpoints": 504,
+    "reach_effects": 432,
+    "reach_witnesses": 9072,
+    "source_recovery": 42,
+    "homogeneous_recovery": 84
+  },
+  "max_recomputed_effect_closure_error": 1.1102230246251565e-16,
+  "source_preservation": {
+    "source_files": 143,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS",
+    "SC_A3_manifest": "PASS"
+  },
+  "validation_seconds": 0.3456619169737678,
+  "new_scientific_paths": 0
+}
+Traceback (most recent call last):
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 99, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 95, in main
+    checked=verify(workspace,excluded)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 22, in verify
+    if p.is_symlink() or not p.is_file() or sha(p)!=row['sha256']:raise ValueError('Release input integrity: '+rel)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Release input integrity: manuscript_figure_data/__pycache__/build_figure3_data.cpython-312.pyc

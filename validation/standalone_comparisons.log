@@ -1,0 +1,7 @@
+{
+  "outcome": "passed",
+  "scientific_csv_files": 63,
+  "scientific_csv_rows": 284087,
+  "all_native_commands_required": true,
+  "scope_limits": "Full intermediate logistic/reach arrays absent;exact cutoff sums absent;analytic-only extensions not new experiments;manual final artwork copied rather than algorithmically regenerated"
+}

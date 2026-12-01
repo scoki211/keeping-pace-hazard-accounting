@@ -1,0 +1,80 @@
+{
+  "milestone": "M3-D2",
+  "estimator": "exact_g.exact_g_only(logC,logQ) RNG-free",
+  "T_HORIZON": 400,
+  "M0": 20,
+  "KAPPA": 0.8,
+  "ALPHA": 0.7,
+  "BARRIER": 517947.4679232027,
+  "LOG_BARRIER": 13.157629102823275,
+  "Q0": 1.0,
+  "G0_RACE": [
+    0.008,
+    0.01,
+    0.015,
+    0.02,
+    0.025,
+    0.03,
+    0.04
+  ],
+  "QG_RATIOS": [
+    0.0,
+    0.5,
+    0.9,
+    0.99,
+    1.0,
+    1.01,
+    1.1
+  ],
+  "G0_MAIN": [
+    0.01,
+    0.02,
+    0.03
+  ],
+  "Q0_MAIN": {
+    "0.01": 0.005,
+    "0.02": 0.01,
+    "0.03": 0.015
+  },
+  "T0_MAIN": 100,
+  "D_EQ_MAIN": 20,
+  "EQ_PROFILES": [
+    [
+      0.0,
+      20
+    ],
+    [
+      0.5,
+      40
+    ],
+    [
+      0.75,
+      80
+    ]
+  ],
+  "DQ_RATE": 0.004,
+  "E_Q_MAIN": 0.16,
+  "T0_TIMING": [
+    40,
+    100,
+    200,
+    300
+  ],
+  "REBOUND_R": [
+    1.5,
+    2.0,
+    3.0
+  ],
+  "ESCAPE_G_POST": 0.02,
+  "ESCAPE_QP_RATIOS": [
+    0.9,
+    0.99,
+    1.0,
+    1.01,
+    1.1
+  ],
+  "EXT_HORIZON": 20000,
+  "Q_repr": "segment-anchored piecewise-affine logQ (M3-C1 form; additive q); byte-identical to q*t for constant q",
+  "Q_causal_entry": "consequence mitigation only: h=I*min(1,(S*Q/C)^-alpha)",
+  "config_sha256": "1903e54522b096e5673129d5e801215b875f6bfa6a363f0daf1ce6c837282305"
+}

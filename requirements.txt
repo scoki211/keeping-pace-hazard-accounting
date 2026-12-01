@@ -1,0 +1,2 @@
+# Exact successful validation pip versions;prefer environment.yml for Python/runtime recreation.
+-r requirements-validation-environment.txt

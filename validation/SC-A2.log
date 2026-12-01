@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "unique_normalized_trajectories": 268,
+  "endpoint_rows": 840,
+  "terminal_rows": 32,
+  "grid_pair_rows": 504,
+  "terminal_pair_rows": 10,
+  "retained_path_rows": 16800,
+  "decomposition_rows": 36,
+  "decomposition_step_rows": 14400,
+  "witness_rows": 22,
+  "max_retained_recovery_error": 0.0,
+  "retained_bitwise_recovered_path_rows": 16800,
+  "max_decomposition_closure_error": 1.3877787807814457e-17,
+  "SC_A1_migration_cases": 24,
+  "original_Figure3_recovered_rows": 1200,
+  "scientific_randomness": false,
+  "source_checks": {
+    "source_files": 74,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS"
+  },
+  "config_SHA256": "f1ea643e526388648f02e04bfc9307cd58e670482165d4d68a634d3d7beef9cb",
+  "implementation_lock": "b93c5efa46f3683d0c8a78a8686edfd3247f0544",
+  "imports_seconds": 0.62117404199671,
+  "input_census_seconds": 0.43080208299215883,
+  "numerical_seconds": 2.9871653750014957,
+  "serialization_seconds": 0.24872095801401883,
+  "total_imports_through_reporting_seconds": 4.307364125008462,
+  "peak_RSS_MiB": 171.875,
+  "extra_tail_steps": 0,
+  "integer_count_cache": {
+    "hits": 259,
+    "misses": 9,
+    "maxsize": 64,
+    "currsize": 9
+  }
+}
+{
+  "status": "PASS",
+  "row_counts": {
+    "endpoints": 840,
+    "terminal_bounds": 32,
+    "terminal_pairs": 10,
+    "grid_pairs": 504,
+    "decomposition": 36,
+    "decomposition_steps": 14400,
+    "retained_paths": 16800,
+    "witnesses": 22
+  },
+  "max_saved_allocation_closure_error": 1.3877787807814457e-17,
+  "source_checks": {
+    "source_files": 74,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS"
+  },
+  "endpoint_Lambda_directions": {
+    "T400": {
+      "increase": 60,
+      "numerical_zero": 12,
+      "decrease": 96
+    },
+    "T1000": {
+      "increase": 60,
+      "numerical_zero": 12,
+      "decrease": 96
+    },
+    "destination": {
+      "increase": 60,
+      "decrease": 108
+    }
+  },
+  "terminal_directions": {
+    "increase": 7,
+    "decrease": 3
+  },
+  "validation_scope": "Stored CSV algebra, endpoints, gates, bounds, count representation and preserved-source hashes; no new trajectories"
+}
+Traceback (most recent call last):
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 99, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 95, in main
+    checked=verify(workspace,excluded)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/exrisk-standalone-validation-2026-11-05/package/replication/standalone.py", line 22, in verify
+    if p.is_symlink() or not p.is_file() or sha(p)!=row['sha256']:raise ValueError('Release input integrity: '+rel)
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Release input integrity: manuscript_figure_data/__pycache__/build_figure3_data.cpython-312.pyc

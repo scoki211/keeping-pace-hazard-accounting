@@ -1,0 +1,1596 @@
+
+PDF PAGE 1
+Existential Risk and Growth
+Philip Trammell∗ and Leopold Aschenbrenner†
+January 5, 2026
+Technological development raises consumption but may pose existential risk. A
+growing literature studies this tradeoff in static settings where stagnation is per-
+fectly safe. But if any risky technology already exists, technological development
+can also lower risk indirectly in two ways: by speeding (1) technological solutions
+and/or (2) a “Kuznets curve” in which wealth increases a planner’s willingness to
+pay for safety. The risk-minimizing technology growth rate, in light of these dy-
+namics, is typically positive and may easily be high. Below this rate, technological
+development poses no tradeoff between consumption and cumulative risk.
+∗Digital Economy Lab, Stanford University. Contact: trammell@stanford.edu. We thank Danny
+Bressler, Lennart Stern, and Michael Wiebe for suggesting the idea; Ben Snodin, Luis Mota, Tyler
+Cowen, Rick van der Ploeg, Pete Klenow, Chad Jones, Toby Ord, Seth Benzell, Ioannis Bournakis, Bård
+Harstad, Andrew Koh, and attendees of several workshops and work-in-progress seminars at the Global
+Priorities Institute for helpful comments; and Alex Holness-Tofts and Arvo Muñoz for assistance on an
+earlier draft. This paper was written with support from Open Philanthropy, the Future of Humanity
+Institute (University of Oxford), and the Centre for Effective Altruism.
+†Situational Awareness LP.
+
+PDF PAGE 2
+1
+1 Introduction
+Technology increases consumption. It may also pose existential risk, or “x-risk”: the
+risk of human extinction or, equivalently for decision purposes, an equally complete
+and permanent welfare loss. 1 Advanced biotechnology (Millett and Snyder-Beattie,
+2017), nuclear weapons (Geist et al., 2024), 2 and emissions-intensive industrial pro-
+duction (Steffen et al., 2018) have been argued to pose such risks, and x-risk from AI
+is now also a widespread concern (Center for AI Safety, 2023; Jones, 2024, 2025).
+This suggests a tradeoff between x-risk and consumption growth. Bostrom (2003)
+argues that if we do not discount the welfare of future generations, x-risk looms espe-
+cially large: the benefits of saving the world could last almost indefinitely, whereas
+speeding technological development only yields significant benefits in the “short
+term”, by pulling forward the time when the pool of useful technologies is exhausted.
+Ord (2024) offers a helpful exposition of this and related points. Baranzini and Bour-
+guinion (1995) consider the “growth vs. risk” tradeoff within a more conventional eco-
+nomic framework, focusing on the conditions under which the optimal policy is also
+safest. Nordhaus (2011), Méjean et al. (2020), and Jones (2016, 2024, 2025) more gener-
+ally study the amount of consumption worth sacrificing for existential safety.3
+To our knowledge, every economic model to date of the impact of growth 4 on x-
+risk assumes that stagnation is perfectly safe. This condition is extreme and arguably
+unrealistic. Even if we developed no new technology, our ability to develop and de-
+ploy nuclear and biological weapons, and/or the possibility of triggering a runaway
+1See e.g. Bostrom (2002), Posner (2004), Farquhar et al. (2017), and Ord (2020). We will refer to the
+event that humanity immediately goes extinct or suffers a similarly complete and permanent welfare
+loss as an “existential catastrophe”, or simply “catastrophe”. Our definition excludes gradual events such
+as slow AI takeover (Christiano, 2019; Kulveit et al., 2025). We will refer to “humanity” and “[human]
+civilization” interchangeably and ignore impacts on non-humans.
+2Geist et al. testify to the long-standing worry of existential catastrophe from nuclear winter, but
+find that current stockpiles would probably not directly induce one. It remains possible that a nuclear
+war will induce one by other means (e.g. by greatly increasing these stockpiles).
+3Less relevantly, a large literature studies the willingness to pay to reduce catastrophic risk where
+the catastrophe is (or can be modeled as) a negative consumption shock. See especially Barro (2006,
+2009), Martin and Pindyck (2015, 2021), Aurland-Bredesen (2019), Weitzman (2009), and Acemoglu and
+Lensman (2024). Note that following a negative consumption shock, the marginal utility of consumption
+rises, whereas following an existential catastrophe, it falls to zero. Note also that the latter can happen
+at most once.
+4Throughout, we will use the term “growth” as shorthand for “technological development”. We will
+not discuss other sources of consumption growth.
+
+PDF PAGE 3
+2
+climate feedback loop, would seem to render the “hazard rate” (probability of exis-
+tential catastrophe per unit time) positive; and even if it is not, this may change. We
+present a model in which stagnation is not necessarily safe, and argue from it that the
+risk-minimizing growth rate is typically positive and often high.5
+We assume throughout that technology is the only source of x-risk: i.e. that in
+the absence of an anthropogenic x-risk, we will enjoy a long and flourishing future. 6
+Accounting for the possibility of natural x-risks which technology can mitigate would
+strengthen the headline result.
+Two clarifications. First: we make no normative claims about the optimal speed of
+technological development all things considered, only positive claims about the im-
+pact of speeding it on the probability of existential catastrophe. Appendix A offers an
+argument that those with low discount rates should primarily care about minimizing
+this probability. But for modeling purposes, the key feature of existential catastrophe
+is not its normative significance but the fact that it can occur at most once.
+Second: we follow Jones (2016, 2024) and many others in modeling technology as
+“one-dimensional”. We do this because we are analyzing the impact of speeding or
+slowing technological development, not directing it. It may be that some technologies
+raise x-risk, such as biological weaponry; others lower it, such as vaccination; and
+the best way to decrease x-risk is to delay the former and speed the latter (Bostrom,
+2002). Granting this, we still face the question of whether, on a given path through the
+space of technology states , it is riskier to move more quickly. Existing work assumes
+it always is; we argue it is often not. This is important because some interventions
+may primarily change the rate of growth but not its direction, e.g. by affecting R&D
+subsidies or the rate of population growth. Furthermore, many technologists predict
+that AI will itself soon accelerate technological development across the board (Grace
+et al., 2024). If so, efforts to lower x-risk by slowing the development of dangerous AI
+capabilities7 may do the opposite on balance unless sufficiently targeted.
+5A blog post by Beckstead (2015) does make the point that speeding the development of one type
+of risky technology can lower risk on balance, by mitigating risks posed by other technologies, and
+considers the net impact of speeding AI development in particular.
+6In practice, this will presumably entail succumbing to a natural existential catastrophe instead (see
+Appendix A). From very-long-run historical data on large-scale natural catastrophes, and the typical
+survival rate of other mammal species, Snyder-Beattie et al. (2019) estimate that the hazard rate from
+natural x-risk is below one in 870,000 per year.
+7See e.g. the Future of Life Institute’s 2023 call for an AI pause (Future of Life Institute, 2023).
+
+PDF PAGE 4
+3
+Outline. Section 2 considers what follows if the hazard rate is a function only of
+the technology state, or of both the technology state and a stock that accrues over
+time (e.g. greenhouse gas emissions). Here, stagnation is safe only when the current
+state is perfectly safe. Otherwise, if future technology states will be safe (perfectly
+or asymptotically), it is safest to grow as quickly as possible; and if not, catastrophe
+is inevitable whatever the growth rate. Given a positive hazard rate, therefore, faster
+growth is always weakly safer—regardless of whether technologies on the immediate
+horizon would raise the hazard rate or lower it.
+We then consider two mechanisms through which faster growth can increase risk
+despite the above.
+In Section 3, we suppose that the hazard rate depends not only on the technology
+state but also directly on the growth rate. That is, the risk of catastrophe in a given
+year depends not only on the technologies that exist that year—say, the ongoing risk
+that nuclear weaponry, biotechnology, etc. are used with catastrophic consequences—
+but also on the number of experiments performed that year to develop new technolo-
+gies. Consider Jones’s (2016) analogy between technological development and Russian
+roulette. We call the first source of risk “state risk” and the second “transition risk”.
+Accelerating growth has no effect on transition risk if the risk posed by a given ex-
+periment is independent of how many experiments happen concurrently, as assumed
+e.g. by Jones (2016, 2024). Suppose that the future contains a sequence of experiments,
+each of which will pose some x-risk. Permanent stagnation can lower transition risk
+by avoiding advanced experiments altogether, but an acceleration that only pulls for-
+ward their date leaves cumulative risk unchanged. If the hazard rate is strictly convex
+in the rate of experimentation, however, then faster growth increases transition risk.
+The tradeoff between lowering state risk and raising transition risk can render the
+risk-minimizing growth rate finite, but as long as there is any state risk at all, it re-
+mains positive.
+In Section 4, we suppose that the hazard rate depends not only on the technol-
+ogy state but also on a policy decision to sacrifice consumption for safety. If policy
+responds “optimally” to the technology path—in the sense of maximizing expected dis-
+counted utility, for an arbitrary discount rate—then the conclusion that faster growth is
+safer is actually strengthened. This is for two reasons. First, when technology is more
+advanced, society is richer, so optimal policy is more stringent. The logic is closely
+analogous to that of Jones (2016, 2024) and to the “environmental Kuznets curve” of
+
+PDF PAGE 5
+4
+Stokey (1998): when consumption is high, the value of life is high and the value of
+marginal consumption is low.8 Thus faster growth now may lower x-risk by speeding
+the arrival not only of safer technology, as in Section 2, but also of safer policy. Second,
+the value of life is higher, and so optimal policy is more stringent, when subsequent
+growth is expected to be faster, even before consumption has yet risen.
+Given policy frictions, the risk-minimizing growth rate may again be finite. If pol-
+icy cannot mitigate risks as effectively when the technological landscape is changing
+more rapidly, then speed is risky, as in the case of “pure” transition risk. This effect,
+if it is strong enough, can on some margins outweigh the contributions of growth to
+safety outlined above. Still, unless we have reached perfect safety, the risk-minimizing
+growth rate remains positive.
+Section 5 summarizes these results and their limitations.
+2 State risk
+2.1 State risk only
+The hazard rate. The “hazard rate”𝛿𝑡 is the flow probability at𝑡 of (technological)
+existential catastrophe. In this section we posit that it is an arbitrary non-negative,
+continuous function of a state variable𝐴𝑡:
+𝛿𝑡 =𝛿(𝐴𝑡), 𝛿 (⋅)≥0.
+We will refer to the state variable as “technology”, acknowledging the view that
+technological developments, broadly construed, are the primary drivers of changes in
+the hazard rate. In this model, therefore, we proceed through a sequence of technol-
+ogy states. A given state may have both risk-inducing features, such as a widespread
+ability to engineer pathogens, and risk-mitigating features, such as the ability to eas-
+ily detect novel diseases, develop vaccines, or implement quarantines. If the “tech-
+nologies” developed over the period after a state 𝐴𝑡 on balance raise the hazard rate,
+𝛿(𝐴𝑡+1)>𝛿 (𝐴𝑡). If on balance they lower it,𝛿(𝐴𝑡+1)<𝛿 (𝐴𝑡).
+8Like these sources, we find that, given a concave enough utility function, enrichment motivates
+large reallocations from consumption to safety. Our analysis differs in that none of these sources study
+the conditions under which the probability of a binary event (here, existential catastrophe) is less than
+1, nor the risk-minimizing path of a hazard rate over time more generally.
+
+PDF PAGE 6
+5
+Survival. The probability that we survive to date𝑡 is given by
+𝑆𝑡 ≡𝑒−∫ 𝑡
+0 𝛿𝜏𝑑𝜏 ⟺ ̇𝑆𝑡 =−𝛿𝑡𝑆𝑡, 𝑆0 =1. (1)
+The probability that we avoid a catastrophe and enjoy a very long future is
+𝑆∞≡ lim𝑡→∞𝑆𝑡 =𝑒−𝑋, (2)
+where 𝑋 ≡ ∫
+∞
+0
+𝛿𝜏𝑑𝜏.
+We will refer to{𝛿𝑡}∞
+𝑡=0 as the hazard curve, to the area under the hazard curve 𝑋 as
+cumulative risk, to{𝑆𝑡}∞
+𝑡=0 as the survival curve, and to𝑆∞ as the probability of survival.
+Note that the probability of survival decreases in cumulative risk, and survival is
+possible (𝑆∞ > 0) iff cumulative risk is finite. Survival is possible only if the world is
+on track to eventually be safe, exactly or asymptotically.
+2.2 Acceleration
+Technology paths and risk density. Let𝑎≡{𝑎𝑡}∞
+𝑡=0 denote a particular technology
+path, so that on this path, 𝐴𝑡 = 𝑎𝑡. Unless otherwise stated, we assume that a tech-
+nology path has a continuous and positive derivative.9 We denote𝑎∞≡lim𝑡→∞𝑎𝑡.
+On path𝑎, technology crosses every value from𝑎0 to𝑎∞ exactly once. So the area
+under the hazard curve can be found by integrating with respect to technology:
+𝑋(𝑎)≡ ∫
+∞
+0
+𝛿(𝑎𝑡)𝑑𝑡 = ∫
+𝑎∞
+𝑎0
+𝛿(𝐴)𝑑𝑡
+𝑑𝐴𝑑𝐴 = ∫
+𝑎∞
+𝑎0
+𝑥(𝐴, ̇ 𝑎𝐴)𝑑𝐴, (3)
+where
+• as shorthand, ̇ 𝑎𝐴 ≡ ̇ 𝑎𝑡−1(𝐴) denotes technology growth per unit time on path 𝑎
+when the technology state is𝐴.
+• 𝑥(𝐴, ̇ 𝑎𝐴) denotes the risk density at technology state𝐴:
+risk per unit time in𝐴, which in this section equals𝛿(𝐴)
+× “length of time” spent in 𝐴,𝑑𝑡/𝑑𝐴 (≡1/̇ 𝑎𝐴).
+9Because technology has not yet been given any substantive interpretation, this just amounts to an
+indexing of technology states.
+
+PDF PAGE 7
+6
+Accelerations. Given a technology path𝑎, choose𝐴,𝐴 with
+𝑎0≤𝐴<𝐴<𝑎 ∞. (4)
+Call technology path ̂ 𝑎an acceleration to𝑎 from𝐴 to𝐴 if ̂ 𝑎0 =𝑎0,
+̇̂ 𝑎𝐴
+⎧⎪⎪⎪⎪
+⎨⎪⎪⎪⎪⎩
+= ̇ 𝑎𝐴, 𝐴 ∈ (𝑎0,𝐴);
+> ̇ 𝑎𝐴, 𝐴 ∈ (𝐴,𝐴);
+= ̇ 𝑎𝐴, 𝐴 ∈ (𝐴,𝑎∞),
+(5)
+and ̂ 𝑎is continuous, and 1 except at {𝐴,𝐴}. Because risk density at 𝐴 decreases in
+̇ 𝑎𝐴, acceleration weakly lowers the risk endured across the range of technology levels:
+𝑋(̂ 𝑎)= 𝑋(𝑎)+Δ 𝑋(̂ 𝑎,𝑎),
+where Δ𝑋(̂ 𝑎,𝑎)≡ ∫
+𝐴
+𝐴
+(𝑥(𝐴, ̇̂ 𝑎𝐴)− 𝑥(𝐴, ̇ 𝑎𝐴))𝑑𝐴 (6)
+= ∫
+𝐴
+𝐴
+𝛿(𝐴)(1/̇̂ 𝑎𝐴−1/ ̇ 𝑎𝐴)𝑑𝐴 ≤0,
+with the inequality strict unless𝛿(𝐴)=0 for𝐴∈[𝐴,𝐴].
+This leaves two possibilities. If𝑋(𝑎) is finite, the acceleration decreases cumulative
+risk by (6) and weakly increases the probability of survival. If 𝑋(𝑎) is infinite, the
+probability of survival is zero with or without the acceleration.10
+Since an acceleration from𝐴 temporarily increases the hazard rate if𝛿(⋅) is increas-
+ing around𝐴 (as in Fig. 1a or b), it may appear to contemporaries that the acceleration
+decreases the probability of survival. Here, however, that is impossible.
+In summary:
+Proposition 1 (Risk impact of acceleration given state risk only).
+Given a technology path “𝑎” and an acceleration “ ̂ 𝑎”,Δ𝑋(̂ 𝑎,𝑎)≤0.
+Thus acceleration is always risk-minimizing.
+10Δ𝑋 is finite by the continuity of𝛿 in𝐴, and the continuity of ̇ 𝑎and ̇̂ 𝑎in𝑡 and of𝑡 in𝐴.
+
+PDF PAGE 8
+7
+𝑡−1(𝐴) 𝑡−1(𝐴)
+𝛿(𝐴)
+𝛿(𝐴) ←
+𝑋
+𝑡
+𝛿𝑡
+Figure 1a:𝑋 <∞;
+acceleration lowers𝑋
+𝑡−1(𝐴) 𝑡−1(𝐴)
+𝛿(𝐴)
+𝛿(𝐴) ←
+𝑋
+𝑡
+𝛿𝑡
+Figure 1b:𝑋 =∞ ;
+acceleration has no effect on𝑋
+Stagnation. Choosing𝑡∗, and denoting𝐴∗≡𝑎𝑡∗, call ̂ 𝑎a stagnation at𝐴∗ if
+̂ 𝑎𝑡 =
+⎧⎪⎪
+⎨⎪⎪⎩
+𝑎𝑡, 𝑡 <𝑡 ∗;
+𝐴∗, 𝑡 ≥𝑡∗.
+Stagnations are in some sense extreme decelerations, but their risk impact depends on
+the value of𝛿(𝐴∗).
+If𝛿(𝐴∗)>0, stagnation at𝐴∗ renders cumulative risk infinite. The hazard rate is
+permanently positive, and survival is impossible. For illustration, consider the impli-
+cations of a large negative shock today returning the world to the technology state it
+inhabited in 1925. This reset would doom us to relive the nuclear standoffs, emissions-
+intensive industrializations, and biotechnological hazards of the past. If any of these
+pose any existential risk at all, then with enough replays of the past century, catastro-
+phe is inevitable.
+Stagnation at𝐴∗ is safe only if𝛿(𝐴∗)=0 , so that from𝑡∗ onward, cumulative risk
+is zero. The key difference between stagnation and mere deceleration is that given
+deceleration, technology still crosses every state from𝑎0 to𝑎∞ once: we simply spend
+longer in each state and so endure more risk in it. Given stagnation, on the other hand,
+we avoid states𝐴>𝐴 ∗ altogether.
+
+PDF PAGE 9
+8
+2.3 Accrued state risk
+A generalized model of state-based risk is suggested by the climate modeling literature.
+Suppose that, as we spend time in a given technology state, we accrue some stock
+𝑀 on which the hazard rate depends. In state𝐴, the stock grows at rate𝑚(𝐴), so that
+𝑀𝑡 =𝑀0+∫
+𝑡
+0
+𝑚(𝐴𝜏)𝑑𝑡,
+where𝑚(⋅)≥0. The hazard rate at𝑡 weakly increases in𝑀𝑡, but also depends on how
+our technology exacerbates or mitigates the hazard this stock poses:
+𝛿𝑡 =𝛿(𝐴𝑡)𝑝(𝑀𝑡),
+where𝑝(⋅) is non-decreasing and continuous and𝛿(⋅), as in the simple state risk model,
+is non-negative and continuous.11
+We will illustrate the idea here in the climate change and arms race contexts. Note
+also that Kasirzadeh (2025) argues that x-risk from AI might take roughly the above
+form: advanced AI of a given description might not produce a catastrophe immedi-
+ately, but might introduce sources of social instability which progressively raise the
+hazard rate.
+Climate change. 𝑀 might denote the quantity of greenhouse gases in the atmo-
+sphere, weighted by their contribution to warming. Then𝑚(𝐴) denotes the emissions
+rate in state𝐴. If the temperature increases logarithmically in atmospheric greenhouse
+gas concentration,12 and the probability per unit time of triggering a catastrophic cli-
+mate feedback loop increases quadratically in the temperature above the preindustrial
+baseline,13 we have
+𝛿𝑡 ∝𝛿(𝐴𝑡)(ln(1+ ∫
+𝑡
+0
+𝑚(𝐴𝜏)𝑑𝜏))
+2
+,
+where time 0 denotes the beginning of industrialization.
+11Note that if𝑚(⋅)=0 or𝑝(⋅) is constant, this model reduces to the simple state risk model.
+12Following Romps et al. (2022).
+13Roughly following the conventional assumption, from e.g. Nordhaus’s DICE model, that damages
+increase quadratically in temperature above baseline (Nordhaus and Sztorc, 2013).
+
+PDF PAGE 10
+9
+Technological arms race. Alternatively,𝑀 might denote an adversary’s military
+capacity. The rate at which this capacity develops in a given period may depend
+arbitrarily on the state of one’s own technology𝐴 (by𝑚(⋅)), e.g. due to the adversary’s
+capacity for espionage or one’s own capacity to frustrate it. The probability of an
+existential catastrophe (or the annihilation of one’s own country) increases in 𝑀 (by
+𝑝(⋅)) but, importantly, may increase or decrease in𝐴 itself (by𝛿(⋅)).
+For our purposes, the implications of accrued state risk are the same as the implications
+of simple state risk. Cumulative risk on technology path𝑎 equals
+𝑋(𝑎)= ∫
+𝑎∞
+𝑎0
+𝛿(𝐴)𝑝(𝑀0+∫
+𝐴
+𝑎0
+𝑚(𝐵)̇ 𝑎−1
+𝐵 𝑑𝐵) ̇ 𝑎−1
+𝐴 𝑑𝐴.
+An acceleration from𝐴 to𝐴 weakly lowers cumulative risk both directly, by decreas-
+ing the time spent in each technology state𝐴∈(𝐴,𝐴) (raising the ̇ 𝑎𝐴 term in the outer
+integral), and indirectly, by decreasing the accrual during (𝐴,𝐴) and thus decreasing
+the hazardous stock in states𝐴>𝐴 (raising the ̇ 𝑎𝐵 term in the inner integral).14
+For simplicity, we will work with the simple state risk model going forward.
+3 Transition risk
+A hazard function of the form𝛿(𝐴) captures what we have called “state risk”. But risk
+may also be “transitional”: posed by the process of developing and deploying new tech-
+nologies, rather than by their existence once deployed. This is the intuition captured
+by Jones’s (2016) “Russian roulette” model of technological development and (2024)
+model of AI risk, and by Bostrom’s (2019) analogy to drawing potentially destructive
+balls from an urn.
+We will first consider the case in which all risk is transitional. In this case, stag-
+nation is safe. Nevertheless, even here, we will see that acceleration from a positive-
+growth baseline may lower or not impact cumulative risk, depending on the elasticity
+of the hazard rate to the speed of technological development.
+14If𝑚(⋅) may be negative, e.g. because in some states carbon is removed from the atmosphere, the
+risk impact of acceleration is ambiguous in such states. The impact on 𝑋 via decreasing time spent in
+each state is negative, but the impact via affecting the stock accrued in later states is positive. In states
+𝐴 with𝑚(𝐴)≥0, acceleration remains risk-minimizing.
+
+PDF PAGE 11
+10
+We will then consider the case in which we face both state and transition risk, and
+characterize risk-minimizing growth when the risks posed by faster growth trade off
+against the safety that comes from escaping existing risks more quickly.
+3.1 Transition risk only
+To consider the case in which technological development is the only source of risk,
+posit that the hazard rate takes the form
+𝛿(𝐴, ̇𝐴)= 𝑓(𝐴) ̇𝐴𝛾, 𝛾 >0 (7)
+where𝑓(⋅) is positive and continuous.
+The𝑓(𝐴) term appears in the hazard function because the safety of the “exper-
+iments” needed to develop technologies just beyond the frontier 𝐴 may depend on
+what this frontier is. Introducing one new technology in a given period ( ̇𝐴=1 ) poses
+greater risk the further advanced the technology frontier is if 𝑓(⋅) is increasing, and
+less risk if𝑓(⋅) is decreasing.15
+If𝛾 >1, a sequence of experiments poses more risk if they are performed in parallel
+than if they are performed in sequence. This may happen, for example, if society is
+resilient enough to withstand a sequence of small disasters but not to withstand many
+simultaneously. If𝛾 <1, the experiments pose less risk if performed in parallel.
+Consider the case of𝑓(𝐴)∝1/ 𝐴 and𝛾 =1 :
+𝛿𝑡 ∝ ̇𝐴𝑡/𝐴𝑡.
+Here, each proportional increase to𝐴 induces the same hazard, independently of how
+quickly it occurs. This model is essentially equivalent to the “Russian roulette” model
+of Jones (2016) and the AI risk model of Jones (2024).
+Acceleration and risk. Let𝑎 denote a technology path maintaining the conditions
+listed in Section 2.2.
+The impact of acceleration on cumulative risk depends on whether𝛾 is greater or
+15Alternatively, to interpret one “new technology” as aproportional increase to𝐴, rewrite (7) as𝛿 =
+̃𝑓(𝐴𝑡)( ̇𝐴𝑡/𝐴𝑡)𝛾 where ̃𝑓(𝐴) ≡𝑓(𝐴)𝐴𝛾 . On this interpretation, developing more advanced technology
+poses greater risk iff ̃𝑓(𝐴) increases in𝐴.
+
+PDF PAGE 12
+11
+less than 1. This can again be seen by integrating the hazard curve with respect to𝐴:
+𝑋(𝑎)= ∫
+∞
+0
+𝑓(𝑎𝑡)̇ 𝑎𝛾
+𝑡𝑑𝑡 = ∫
+𝑎∞
+𝑎0
+𝑥(𝐴, ̇ 𝑎𝐴)𝑑𝐴, where 𝑥(𝐴, ̇ 𝑎𝐴)= 𝑓(𝐴)̇ 𝑎𝛾−1
+𝐴 .
+As in (6), given an acceleration̂ 𝑎from𝐴 to𝐴,Δ𝑋(̂ 𝑎,𝑎)= ∫ 𝐴
+𝐴 (𝑥(𝐴, ̇̂ 𝑎𝐴)−𝑥(𝐴, ̇ 𝑎𝐴))𝑑𝐴.
+Observe that the integral is negative if𝛾 <1, zero if𝛾 =1 , and positive if𝛾 >1.
+Because the Jones models implicitly adopt 𝛾 = 1, they imply that the speed of
+technological development does not affect cumulative risk, except in that stagnation
+( ̇𝐴=0) eliminates risk entirely.16
+3.2 State risk and transition risk
+Suppose we face both risk types, so that
+𝛿(𝐴, ̇𝐴)= ℎ(𝐴)+ 𝑓(𝐴) ̇𝐴𝛾. (8)
+Assume thatℎ(⋅) and𝑓(⋅) are continuous. Assume also that ℎ(⋅) and𝑓(⋅) are strictly
+positive, to avoid the trivial case in which stagnation is perfectly safe, and that𝛾 >1,
+since we have shown that in the 𝛾 ≤ 1 cases acceleration is always risk-minimizing.
+We now face the tradeoff that acceleration lowers state risk but raises transition risk.
+We will see that a positive but finite growth rate is risk-minimizing.
+The risk-minimizing growth rate. Here, the risk density at state𝐴 equals
+𝛿(𝐴, ̇ 𝑎𝐴)/̇ 𝑎𝐴 =ℎ(𝐴)̇ 𝑎−1
+𝐴 +𝑓(𝐴)̇ 𝑎𝛾−1
+𝐴 , (9)
+which is minimized by
+̇ 𝑎∗
+𝐴≡ (
+1
+𝛾 −1
+ℎ(𝐴)
+𝑓(𝐴))
+1/𝛾
+. (10)
+Since the indexing of technology states is still arbitrary, we can without loss of gen-
+erality normalize the risk-minimizing growth rate at a given technology state 𝐴, ̇ 𝑎∗
+𝐴,
+16This is true even though the models imply a finite technology level 𝐴∗ at which it is welfare-
+maximizing to halt technological development: the speed at which we grow to 𝐴∗ does not affect cu-
+mulative risk.
+
+PDF PAGE 13
+12
+to 1. Under this normalization, transition hazard at the risk-minimizing growth rate
+equals𝑓(𝐴), and (10) shows that the risk-minimizing ratio of state to transition hazard
+is𝛾 −1 . That is, slower growth is safer if state hazard is less than𝛾 −1 times as high
+as transition hazard, and vice-versa. This follows straightforwardly from the fact that
+the elasticity of transition hazard to the growth rate is𝛾 −1 times the negative (unit)
+elasticity of state hazard to the growth rate. If𝛾 =2 , for instance, the risk-minimizing
+growth rate sets the state and transition hazards equal.
+Consider a cyclist beside a busy road, with some positive probability per unit time
+of being hit at any given speed (including zero). Even if the probability of an accident
+per unit time increases in the cycling speed, halting is not safe: it guarantees that an
+accident will occur eventually. Indeed, unless the hazard rate more than doubles as
+speed doubles, at some margin, the safest plan is to bike home as quickly as possible.
+If the hazard rate does increase superlinearly with speed, the risk-minimizing speed
+is such that moving 1% more quickly would produce a 1% increase to the hazard rate,
+just offsetting the 1% decrease in time spent on the road.
+The risk-minimizing technology path. Given𝐴0, let 𝑎∗ denote the technology
+path that satisfies (10) at all𝐴≥𝐴0. As we can see, ̇ 𝑎∗
+𝐴 rises withℎ(𝐴)/𝑓(𝐴). That is,
+risk-minimizing growth accelerates with time if, when the technology state advances,
+state hazard rises by a greater proportion (or falls by a smaller proportion) than tran-
+sition hazard does at any given growth rate.
+For illustration, suppose
+ℎ(𝐴)= ̄ℎ𝐴𝛼, 𝑓 (𝐴)= ̄𝑓𝐴𝜁 (11)
+for some ̄ℎ> 0, ̄𝑓 >0, and assume𝛾 >1. Then
+̇ 𝑎∗
+𝐴 ∝𝐴
+𝛼−𝜁
+𝛾 ,
+so𝑎∗𝑡 grows power-functionally if 𝛼 < 𝜁+𝛾, hyperbolically if the inequality is re-
+versed (!), and exponentially if the terms are equal. 17 Positive state risk ensures that
+stagnation, or even asymptotic stagnation, is never risk-minimizing.
+17In the last case, substituting (11) into (10) and dividing both sides by 𝐴 shows that the risk-
+minimizing growth rate is ((𝛾 −1) ̄𝑓/̄ℎ)
+−1/𝛾 : e.g. if ̄𝑓 = ̄ℎ and𝛾 =2 , 100% per year.
+
+PDF PAGE 14
+13
+Substituting (11) into (10), both into (9), and composing the integral, we have
+𝑋(𝑎∗)= [
+̄ℎ(
+1
+𝛾 −1
+̄ℎ
+̄𝑓 )
+−1
+𝛾
++ ̄𝑓(
+1
+𝛾 −1
+̄ℎ
+̄𝑓 )
+𝛾−1
+𝛾
+]∫
+∞
+𝐴0
+𝐴
+𝜁−𝛼+𝛼𝛾
+𝛾 𝑑𝐴.
+It follows that𝑋(𝑎∗) is finite, and survival feasible, iff the exponent on𝐴 in the integral
+is less than –1: that is, iff𝛼(𝛾−1)+𝛾+𝜁 <0.18 Because𝛾 >1, survival is possible only
+if𝛼 or𝜁 is negative. Intuitively, to survive, either more advanced technology states
+must (eventually, at least) carry hazard rates that fall toward zero—in this setting, 𝛼
+must be negative—or we must grow ever more quickly, so that the state hazard endured
+per state,ℎ(𝐴)/̇ 𝑎𝐴, diminishes. In the latter case, however, a positive value of𝜁 implies
+that the transition hazard increases.
+In summary:
+Proposition 2 (Risk-minimizing growth given state and transition risk).
+Given technology path “𝑎”, acceleration “̂ 𝑎”, and hazard function
+𝛿(𝐴, ̇𝐴)= ℎ(𝐴)+ 𝑓(𝐴) ̇𝐴𝛾, 𝛾 > 0
+with continuousℎ(⋅)≥0 and𝑓(⋅)>0:
+1. If 𝛾 <1[=1] ,𝑥(𝐴, ̇ 𝑎𝐴) [weakly] decreases in ̇ 𝑎𝐴, soΔ𝑋(̂ 𝑎,𝑎)≤0.
+Thus acceleration is always risk-minimizing.
+2. If 𝛾 >1,𝑥(𝐴, ̇ 𝑎𝐴) is uniquely minimized by ̇ 𝑎∗
+𝐴≡ (
+1
+𝛾−1
+ℎ(𝐴)
+𝑓(𝐴))
+1/𝛾
+.
+This is positive iff ℎ(𝐴)>0.
+Corollary 2.1.
+Supposeℎ(𝐴)∝ 𝐴𝛼 and𝑓(𝐴)∝ 𝐴𝜁 .
+• Survival is feasible iff 𝛼(𝛾 −1)+ 𝛾 +𝜁 <0.
+If this holds:
+• If𝛾 ≤1, acceleration always reduces risk.
+• If𝛾 >1, the risk-minimizing growth path 𝑎∗ satisfies ̇ 𝑎∗
+𝐴 ∝𝐴
+𝛼−𝜁
+𝛾 .
+18This condition is independent of the𝛾 vs.𝛼−𝜁 condition for the functional form of𝑎∗(⋅).
+
+PDF PAGE 15
+14
+4 Policy
+We have assumed so far that cumulative risk depends only on the technology path.
+More precisely, we have considered the risk impact of speeding or slowing our move-
+ment along a sequence of states, where the “state space” has been defined finely
+enough that our location in it and rate of motion through it captures every feature
+of the world relevant to the hazard rate.
+If we describe the risk-relevant state of the world by a pair of features (𝐴,𝐵), we
+can say nothing from first principles about the risk impact of accelerating the𝐴-path
+from𝑎 to ̂ 𝑎in isolation. As an important example, suppose the hazard rate depends
+on the state of technology𝐴 and policy𝐵, with
+𝛿(𝐴,𝐵)= 𝐴/𝐵,
+and our policy framework for mitigating risk improves exogenously:
+𝐵𝑡 =𝑒𝑔𝐵𝑡, 𝑔𝐵>0.
+Then trivially, if𝐴 cannot decrease, technological stagnation is safest. Indeed, if 𝑎𝑡 =
+𝑒𝑔𝐴𝑡 for𝑔𝐴 ∈[0,𝑔𝐵), the hazard rate declines exponentially, so𝑋 is finite and survival
+is possible; whereas given a permanent acceleration to ̂ 𝑎(𝑡) =𝑒̂ 𝑔𝐴𝑡 for ̂ 𝑔𝐴 ≥ 𝑔𝐵, the
+hazard rate is constant or rises exponentially, so𝑋 is infinite and survival impossible.
+In this section we explore the risk-minimizing technology path,𝑎∗, when the haz-
+ard rate depends on the state of technology and policy. Instead of an exogenous policy
+path as above, however, we assume that policy is set by a planner aiming to maxi-
+mize discounted expected utility. More precisely, we index technology states so that
+𝐴 equals feasible consumption per capita. 19 In each period, the planner decides how
+much consumption to forego to lower the hazard rate.
+As we will see, when policy is set optimally, the conclusion of Section 2—that a
+faster rate of technological development carries lower cumulative risk—is not only
+maintained but strengthened. We then consider how policy frictions, making policy
+less effective (or more costly) when technology changes more quickly, may reintroduce
+a kind of transition risk.
+19So the assumption that𝑎𝑡 increases is now substantive: potential consumption grows over time.
+
+PDF PAGE 16
+15
+4.1 Environment
+Preferences. A planner seeks to maximize discounted expected utility,20 where flow
+utility is isoelastic in consumption:
+∫
+∞
+0
+𝑒−𝜌𝑡𝑆𝑡𝑢(𝐶𝑡)𝑑𝑡, 𝜌> 0; (12)
+𝑢(𝐶)= 𝐶1−𝜂−1
+1− 𝜂 , 𝜂> 1. (13)
+The utility of death is normalized to 0 and the death-equivalent consumption level to
+1. We skip the𝜂< 1 case for two reasons (and the𝜂=1 edge case for simplicity).21
+First, it does not seem to be empirically relevant, either currently (see e.g. Hall
+(1988) and Lucas (1994)) or, especially, in the very long run (see Appendix A).
+Second, if𝜂> 1, marginal utility in consumption diminishes quickly enough that,
+given any choice between accelerating consumption growth and increasing the prob-
+ability of survival, the non-discounted benefits of the latter predominate in the long
+run (see Appendix A). By contrast, if 𝜂 <1 and consumption grows at rate 𝑔, flow
+utility grows at rate(1− 𝜂)𝑔 as consumption grows large, and accelerating consump-
+tion growth and reducing x-risk both produce streams of increases to expected flow
+utility that grow indefinitely at rate (1− 𝜂)𝑔. Thus concern for the long-term future
+would not generally motivate severely slowing consumption growth for safety in the
+first place.
+Production technology. Index technology states𝐴 by potential consumption. In-
+dex policy𝐵𝑡 ∈ [0,1] by the fraction of potential consumption that is forgone. Con-
+sumption at𝑡 then equals
+𝐶𝑡 =𝐴𝑡(1− 𝐵𝑡). (14)
+We will call𝐵 the safety share, but choices of𝐵 >0 may constitute explicit spending
+on services like pandemic monitoring and/or bans on risky production processes.
+20We may suppose that the population is fixed and (12) is the expected utility of a representative
+household, or that population grows exponentially at rate 𝑛 < 𝜌, the discount rate is 𝜌+𝑛, and the
+planner adopts the total utilitarian social welfare function.
+21As is not uncommon in the economics literature on catastrophic risk: e.g. Martin and Pindyck
+(2015, 2021) impose𝜂> 1.
+
+PDF PAGE 17
+16
+We assume that a technology path𝑎 satisfies𝑎0≥1.
+The hazard rate. The hazard rate is a flexible function of the technology and policy
+variables. For𝐴≥1, the hazard function𝛿(𝐴,𝐵) is 2;22
+D1 decreases and is convex in 𝐵, with𝛿(𝐴,1)=0 ; and
+D2 satisfies 𝛼(𝐴,𝐵)<𝛽 (𝐴,𝐵),
+where𝛼(𝐴,𝐵) denotes the elasticity of𝛿 to𝐴 (which may have any sign) and𝛽(𝐴,𝐵)
+denotes the elasticity of𝛿 to1− 𝐵 (which is non-negative).
+D1 ensures that the hazard rate is positive if the safety share is not maximal. If a
+safety share less than 1 can secure perfect safety, the result of Section 4.2—that growth
+can yield safety by motivating more stringent policy—is strengthened. D1 also ensures
+that there are weakly diminishing returns to safety spending.
+D2 ensures that when technology advances, it is feasible to lower the hazard rate
+by retaining the former consumption level, allocating all marginal productive capacity
+to safety measures. That is, if𝐴 increases by, say, 1% and1− 𝐵 falls by 1%, so that by
+(14)𝐶 stays fixed, the hazard rate falls. If D2 fails (indefinitely), survival is impossible
+unless consumption is driven to zero: an existential catastrophe by other means.
+Note that𝛿(⋅) allows the effectiveness of safety spending to depend arbitrarily on
+the technology state.
+A planner chooses a policy path 𝑏 = {𝐵𝑡}∞
+𝑡=0 to maximize discounted expected util-
+ity (12)–(13) subject to the budget constraint (14) and a technology path and hazard
+function.
+4.2 The existential risk Kuznets curve
+Preliminaries. Given technology path 𝑎, let 𝑏𝑎 denote the optimal continuous
+policy path. (Its existence and uniqueness are proved in Prop. 3.)
+Let𝑆(𝑎,𝑏) denote the survival curve given technology and policy paths 𝑎,𝑏 . De-
+fine𝑋(𝑎,𝑏) and the hazard curve𝛿(𝑎,𝑏) likewise.
+Let𝑣𝑡(𝑎,𝑏) denote the expected value of the future of civilization , as of𝑡 (assuming
+22We define 𝑑𝛿
+𝑑𝑦(𝐴,0)≡lim𝐵→0 𝑑𝛿
+𝑑𝑦(𝐴,𝐵) for𝑦 ∈{𝐴,𝐵}, and allow these derivatives to be infinite.
+
+PDF PAGE 18
+17
+survival to𝑡), given survival curve𝑆(𝑎,𝑏) and consumption path𝑎(1− 𝑏):
+𝑣𝑡(𝑎,𝑏)≡ ∫
+∞
+𝑡
+𝑒−𝜌(𝜏−𝑡)𝑆𝜏(𝑎,𝑏)
+𝑆𝑡(𝑎,𝑏)𝑢(𝑎𝜏(1− 𝑏𝜏))𝑑𝜏. (15)
+Denote𝑆(𝑎)≡𝑆(𝑎,𝑏𝑎), and𝑣(𝑎),𝑋(𝑎), and𝛿𝑡(𝑎) likewise.
+Denote the consumption share [path] ̃𝐵≡1− 𝐵, ̃𝑏 ≡1− 𝑏.
+Observation 1.𝑣𝑡(𝑎)>0.
+Proof. It is feasible for the planner to choose 𝑏𝑡 = 0 ∀𝑡. This implements a path of
+flow utility given survival that begins non-negative (with𝐶0 =𝑎0≥1) and rises.
+Observation 2. If ̂ 𝑎𝜏 ≥ 𝑎𝜏 for all 𝜏 ≥ 𝑡, with strict inequality for some 𝜏 ≥ 𝑡, then
+𝑣𝑡(̂ 𝑎)>𝑣 𝑡(𝑎).
+For a proof, see Appendix B.1. For intuition, define policy path𝑏 (from𝑡 onward) by
+̂ 𝑎𝑡̃𝑏𝑡 =𝑎𝑡̃𝑏𝑎𝑡, (16)
+so the consumption path from 𝑡 given ̂ 𝑎,𝑏equals that given 𝑎,𝑏𝑎. By D2, we have
+𝛿𝜏(̂ 𝑎,𝑏)≤𝛿𝜏(𝑎,𝑏𝑎) for all𝜏 >𝑡, with strict inequality for some𝜏 >𝑡. Thus ̂ 𝑎allows
+for weakly more consumption and safety than𝑎.
+Observation 3.𝑣𝑡(𝑎) increases to a finite limit.
+Proof. Given 𝜏 > 0, define ̂ 𝑎𝑡 ≡ 𝑎𝑡+𝜏. Because 𝑎 increases, ̂ 𝑎𝑡 > 𝑎𝑡. By Obs. 2,
+𝑣𝑡+𝜏(𝑎)[≡𝑣𝑡(̂ 𝑎)]>𝑣 𝑡(𝑎). Because𝑢(𝐶)< 1
+𝜂−1,𝑣𝑡 < ̄ 𝑣≡ 1
+𝜌(𝜂−1).
+Observation 4. Optimal policy at𝑡 must satisfy the first-order condition that the loss
+in flow utility from marginally increasing the safety share weakly exceeds the benefit
+via reducing the hazard rate and increasing the probability that𝑣𝑡 is realized:
+𝑑
+𝑑𝑏𝑎𝑡
+𝑢(𝑎𝑡(1− 𝑏𝑎𝑡))−[
+𝑑
+𝑑𝑏𝑎𝑡
+𝛿(𝑎𝑡,𝑏𝑎𝑡)]𝑣𝑡(𝑎)≤0, (17)
+with inequality only if the marginal value of safety spending is negative even at the
+𝐵 = 0corner. The lower Inada condition on 𝑢(⋅) ensures that𝐵 = 1is never optimal.
+A proof of the necessity of FOC (17) is given in the proof of Prop. 3 (Appendix B.3.)
+
+PDF PAGE 19
+18
+Example: constant elasticities. Suppose the technology path is𝑎𝑡 =𝑒𝑔𝑡 for𝑔 >0.
+Suppose that the hazard function features constant𝛼 and𝛽:
+𝛿(𝐴,𝐵)= ̄𝛿𝐴𝛼(1− 𝐵)𝛽, ̄𝛿> 0, 𝛽>𝛼 ≥0, 𝛽 ≥1, (18)
+so that the hazard rate falls from ̄𝛿𝐴𝛼 to0 as policy grows more stringent.
+𝛽 ≥ 1 maintains D1 and 𝛽 > 𝛼maintains D2. We here also impose 𝛼 ≥ 0 so
+that fixing𝐵< 1,𝛿 increases in𝐴. This grants that the direct impact of technological
+development is to weakly increase the hazard rate, against the indirect impact of po-
+tentially lowering the hazard rate by motivating more safety spending. If 𝛼 <0, the
+hazard rate falls due to technological development alone, as would be necessary for
+survival in the policy-free model of Section 2.
+Substituting (13) and (18) into (17), differentiating, and rearranging:
+̃𝑏𝑎𝑡 =min ((̄𝛿𝛽𝑣𝑡(𝑎))
+− 1
+𝛽+𝜂−1𝑎
+−𝛼+𝜂−1
+𝛽+𝜂−1
+𝑡 , 1). (19)
+Recalling that𝑎𝑡 and𝑣𝑡(𝑎) increase, the optimal policy is to spend nothing on safety
+until the first term of the maximum is positive; ̃𝑏𝑎 then falls from 1 toward 0.
+The reason why has been understood at least since Hall and Jones (2007): when
+𝜂 >1, safety is a luxury good. As 𝐴 rises, if the consumption share ̃𝐵 is fixed, the
+safety benefits of marginally lowering it are valued more highly, because “life” (here,
+civilization) is more valuable.23 On the other hand, the utility cost of a proportional
+consumption cut falls given𝜂> 1.
+Let𝑡𝑎 denote the last period at which zero safety spending is optimal.
+Initial risk increases — At𝑡 <𝑡𝑎, the hazard rate equals𝛿𝑡 = ̄𝛿𝑎𝛼𝑡 and grows at rate24
+𝑔𝛿𝑡 =𝛼𝑔 ≥0. (20)
+23Here, also because the hazard rate is higher when𝐴 rises and its elasticity in ̃𝐵 is constant.
+24We let𝑔𝑥𝑡 denote the exponential growth rate of variable𝑥 at𝑡.
+
+PDF PAGE 20
+19
+Eventual risk declines — After𝑡𝑎, by (19), the consumption share ̃𝐵 grows at rate
+𝑔̃𝑏𝑎,𝑡 =− 1
+𝛽+𝜂−1𝑔𝑣(𝑎),𝑡−𝛼+𝜂−1
+𝛽+𝜂−1𝑔 <0. (21)
+The hazard rate in turn grows as
+𝑔𝛿𝑡 =𝛼𝑔 +𝛽𝑔̃𝑏𝑎,𝑡
+=− (𝛽−𝛼)(𝜂−1)
+𝛽+𝜂−1 𝑔− 𝛽
+𝛽+𝜂−1𝑔𝑣(𝑎),𝑡 <0, (22)
+which is negative by 𝛽 > 𝛼, 𝜂 > 1, and Obs. 3. The indirect negative impact of
+growth on the hazard rate, by increasing the safety share, outweighs any positive
+impact imposed by𝛼.
+The boundedness of𝑣 (Obs. 3) gives us the asymptotic negative growth rates of ̃𝐵
+and𝛿, as well as that of consumption𝐶 =𝐴̃𝐵:25
+lim𝑡→∞𝑔𝐶𝑡 = (1− 𝛼+𝜂−1
+𝛽+𝜂−1 )𝑔 = 𝛽−𝛼
+𝛽+𝜂−1𝑔 >0. (23)
+Survival — Because𝛽 >𝛼, by (22) the hazard rate falls exponentially in the limit. So
+𝑋(𝑎)<∞ and𝑆∞(𝑎)>0.
+General result. Increases in productive capacity motivate increases to the “safety
+share”𝐵 under conventional assumptions which imply that safety is a luxury good.
+Furthermore, our example illustrates that if 𝛼 and𝛽 are fixed and technology grows
+exponentially, the rise in the safety share renders the probability of survival positive
+whenever survival is compatible with non-negative consumption growth (𝛽>𝛼 ).
+However, the “Kuznetsian” dynamic is not strong enough to produce a positive
+probability of survival in general. We now characterize whether a given hazard func-
+tion and technology path permit survival, given a planner with preferences (12)–(13),
+in close to full generality. Though the condition is somewhat complex, it offers a help-
+ful way to evaluate this key property of a hazard function. It also illustrates why, given
+slow growth or low risk aversion (𝜂), the planner may sometimes choose a policy that
+25The fact that𝑣 rises to an upper bound does not strictly imply𝑔𝑣 →0. A proof that𝑔𝑣 →0 in this
+example is available upon request.
+
+PDF PAGE 21
+20
+precludes survival despite its feasibility.
+Proposition 3 (The existential risk Kuznets curve and survival).
+Given a hazard function 𝛿(⋅), a technology path “ 𝑎” that is either 1 with a positive
+derivative or an acceleration to one that is, and preferences (12)–(13):
+1. An optimal continuous policy path 𝑏𝑎 exists and is unique.
+Define ̄ 𝑎(𝑝)≡lim𝑡→∞𝑎𝑡𝑡− 𝑝
+𝜂−1 and
+𝐷(𝑘)≡
+⎧⎪⎪⎪
+⎨⎪⎪⎪⎩
+lim𝑡→∞ [− 𝑑𝛿
+𝑑𝐵(𝑎𝑡,1− 𝑡
+𝑘
+𝜂−1/𝑎𝑡)]𝑡
+𝑘𝜂
+𝜂−1/𝑎𝑡, lim𝑝→1+ ̄ 𝑎(𝑝)>0;
+lim𝑡→∞ [− 𝑑𝛿
+𝑑𝐵(𝑎𝑡,0)]𝑡𝑘, ̄ 𝑎 (1)=0 .
+2a. If lim𝑘→1+𝐷(𝑘)=0 , then𝑆∞(𝑎)>0.
+2b. If 𝐷(1)>0 and𝛽(⋅) is upper-bounded, then 𝑆∞(𝑎)=0 .
+Proof. See Appendix B.3. Note that the result does not cover cases in which the 𝐷(𝑘)
+limit is undefined at or near 1.
+To interpret the survival condition, recall that if the optimal consumption share (1−
+𝑏𝑎𝑡) is interior in the limit, the flow utility gained by marginally raising it 𝑎𝑡𝑢′(𝐶𝑡)
+must equal the cost, via increased risk, of marginally raising it. Rearranging (17):
+(𝑎𝑡(1− 𝑏𝑎𝑡))
+1−𝜂 (24)
+= 𝑑𝛿(𝑎𝑡,𝑏𝑎𝑡)
+𝑑(1− 𝑏𝑎𝑡)(1− 𝑏𝑎𝑡)𝑣𝑡(𝑎). (25)
+Suppose that𝑣𝑡 = ̄ 𝑣is constant (c.f. Obs. 3). Suppose also that𝛽(⋅) is constant:
+(1− 𝑏𝑡)𝑑𝛿(𝑎𝑡,𝑏𝑡)
+𝑑(1− 𝑏𝑡) =𝛽𝛿𝑡(𝑎,𝑏). (26)
+Substituting (26) into (25), we see that if the optimal safety share is eventually interior,
+the integral of the hazard curve𝑋(𝑎) converges and𝑆∞>0 if (24) is bounded above in
+the limit by𝑡−𝑘 for𝑘> 1. If (24) is bounded below in the limit by a curve proportional
+to𝑡−1,𝑋(𝑎)=∞ and𝑆∞ =0 .
+Let𝑏𝑘𝑡 ≡1−𝑡
+𝑘
+𝜂−1/𝑎𝑡 denote the policy path maintaining(𝑎𝑡(1−𝑏𝑘𝑡))1−𝜂 =𝑡−𝑘. If
+𝑎𝑡 grows faster than𝑡
+𝑝
+𝜂−1 for some𝑝> 1,𝐷(𝑘) is proportional to the limit of (25)/(24)
+
+PDF PAGE 22
+21
+with𝑏𝑘 in place of𝑏𝑎. If there is a𝑘∈(1,𝑝) with𝐷(𝑘)=0 , then even policy path𝑏𝑘—
+which is feasible and permits survival—lowers the hazard rate too slowly. If𝐷(1)>0,
+even𝑏1—which does not—lowers the hazard rate too fast.
+If ̄ 𝑎(1) = 0,𝑎 grows so slowly that 𝑏𝑘 is infeasible (i.e. eventually exceeds 1) for
+any𝑘> 1. We are thus functionally in the state-risk-only case of Section 2. Unless𝛽(⋅)
+can grow arbitrarily high, so that small safety expenditures grow arbitrarily effective,
+survival requires technology growth eventually to lower the hazard rate faster than
+1/𝑡 on its own.
+4.3 Illustration
+Example 1: constant elasticities. The optimal policy path and the corresponding
+hazard curve are simulated below, for hazard function (18), technology path
+𝑎𝑡 =2𝑒𝑔𝑡, (27)
+and the parameter values in Table 1.
+𝜌 0.02 ̄𝛿 0.00012
+𝜂 1.5 𝛼 1
+𝑔 0.02 𝛽 2
+Table 1: Simulation parameters for Figure 2
+The values of𝜌,𝜂, and𝑔 have been chosen as central estimates from the macroe-
+conomics literature.𝑎0 =2 is chosen so that the value of a statistical life-year (VSLY)
+at𝑡 =75 is 4x consumption per capita, roughly matching Klenow et al. (2025).26 That
+is, the simulation might be taken to begin in 1950, with year 75 being the present. ̄𝛿,
+𝛼, and𝛽 are chosen so that the present hazard rate is ∼0.1%, matching Stern’s (2007)
+oft-cited figure; the hazard rate begins to fall at𝑡 ≈100 ; and the growth and decay of
+the hazard rate are non-negligible.
+Example 2: a lower Inada condition on safety spending. As (20) and (22) show,
+26They estimate that this ratio was approximately 5 in the United States in 2019. The figure must be
+adjusted upward in light of economic growth since 2019, but downward insofar as the model is intended
+to describe the path of optimal policy across all countries advanced enough to be deploying existentially
+hazardous technology.
+
+PDF PAGE 23
+22
+an arguably unrealistic feature of hazard function (18) is that as soon as it is worth
+spending on safety at all, optimal spending rises rapidly enough that the hazard rate
+falls. This can be modified without altering the intuition of the example by using a
+hazard function with a lower Inada condition on safety spending, such as
+𝛿(𝐴,𝐵)= ̄𝛿𝐴𝛼(1− 𝐵)𝛽−1(1− 𝐵𝜖), 𝜖 ∈ (
+1
+2,1). (28)
+We choose𝜖 = 0.6 and the parameter values of Table 1. The lower Inada condition
+ensures that the optimal safety share 𝑏𝑎 is always positive, and as it rises smoothly,
+the hazard rate rises and falls smoothly.27
+On these parameters, the probability of survival𝑆∞ from𝑡 =75 onward is∼69%.
+0 50 100 150 200 250 300 350 400
+Time
+0
+0.05
+0.1
+0.15
+0.2
+Hazard rate  (%)
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+1
+Safety share  B
+Figure 2: Evolution of policy and risk given hazard functions (18) (dashed) and (28) (solid)
+Derivations and code for replicating the simulations may be found in Appendix C.
+4.4 Acceleration
+If the policy choice at 𝑡 depended only on the technology state at 𝑡—if we had𝑏𝑎𝑡 =
+𝑏(𝑎𝑡)—then, given optimal policy, the hazard function could be expressed as a function
+27Note that (18) is the special case of (28) with𝜖=1 . Iff𝜖< 1/2, the hazard rate always falls instead
+of exhibiting a Kuznets curve. When𝑏𝑡 ≈0 , from (61) we have ̇𝑏𝑡 ≈𝐾𝑏𝑡 (for some𝐾 >0); and so from
+(62), ̇𝛿𝑡 has the same sign as𝛼𝑔 −𝜖𝐾𝑏2𝜖−1𝑡 .
+
+PDF PAGE 24
+23
+of 𝐴. The impact of acceleration on cumulative risk would thus be precisely as in
+Section 2, stated in Prop. 1.
+Here, with𝑏𝑎𝐴 ≡𝑏𝑎,𝑡−1(𝐴) denoting the optimal safety share on technology path
+𝑎 when the technology state equals𝐴, cumulative risk equals
+𝑋(𝑎)≡ ∫
+𝑎∞
+𝑎0
+𝑥(𝐴,𝑏𝑎𝐴, ̇ 𝑎𝐴)𝑑𝐴, where 𝑥(𝐴,𝑏𝑎𝐴, ̇ 𝑎𝐴)= 𝛿(𝐴,𝑏𝑎𝐴)/̇ 𝑎𝐴.
+Define𝑣𝐴(𝑎) analogously to𝑏𝑎𝐴. By (17), 𝑏𝑎𝐴 depends not only on𝐴 but also on
+𝑣𝐴(𝑎). In particular, because𝛿(⋅) in convex in𝐵 (D1) and is 2,28
+𝑏𝑎𝐴 is continuous and weakly increasing in𝑣𝐴(𝑎). (29)
+When the future is more valuable, at a given technology state, it is worth spending
+more to save it, except perhaps in the𝑏𝑎𝐴 =0 corner solution.
+Let ̂ 𝑎be an acceleration to𝑎 from𝐴 to𝐴.29
+Observation 5.𝑣𝐴(̂ 𝑎)>𝑣 𝐴(𝑎)∀𝐴< 𝐴.
+For a proof, see Appendix B.2. The intuition is straightforward: when one is in a given
+state, a faster-growing future is more valuable, because (by Obs. 2) it allows for more
+consumption and more safety.
+Acceleration thus lowers cumulative risk not only by shrinking the time spent at each
+technology state, as in Prop. 1, but also potentially by motivating more stringent pol-
+icy at each state before the acceleration ends. Assuming that the acceleration is not
+anticipated before𝐴, we have:
+Δ𝑋(̂ 𝑎,𝑎)≡ ∫
+𝐴
+𝐴
+(𝑥(𝐴,𝑏 ̂ 𝑎𝐴, ̇̂ 𝑎𝐴)− 𝑥(𝐴,𝑏𝑎𝐴, ̇ 𝑎𝐴))𝑑𝐴
+= ∫
+𝐴
+𝐴
+(𝛿(𝐴,𝑏𝑎𝐴)/̇̂ 𝑎𝐴−𝛿(𝐴,𝑏𝑎𝐴)/̇ 𝑎𝐴)𝑑𝐴
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+<0 as in Prop. 1:𝛿> 0, ̇̂ 𝑎𝐴> ̇ 𝑎𝐴.
++∫
+𝐴
+𝐴
+(𝛿(𝐴,𝑏 ̂ 𝑎𝐴)/̇̂ 𝑎𝐴−𝛿(𝐴,𝑏𝑎𝐴)/̇̂ 𝑎𝐴)𝑑𝐴.
+⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏞⏟
+≤0∶𝑣𝐴(̂ 𝑎)>𝑣𝐴(𝑎) (Obs. 5)⟹𝑏̂ 𝑎𝐴≥𝑏𝑎𝐴 (29).
+(An anticipated acceleration would motivate more stringent policy even before𝐴.)
+In summary:
+28I.e. its derivative is1, so the continuity of𝑏𝑎𝐴 in𝑣𝐴(𝑎) follows from the implicit function theorem.
+29Note that if𝑎 grows exponentially, ̂ 𝑎is a level effect.
+
+PDF PAGE 25
+24
+Proposition 4 (Risk impact of acceleration given optimal policy).
+Given a technology path “𝑎” and an acceleration “ ̂ 𝑎”,Δ𝑋(̂ 𝑎,𝑎)<0.
+Thus acceleration is always risk-minimizing.
+Furthermore, acceleration lowers cumulative risk by weakly more than in the absence of
+a policy response.
+Comparing this to Prop. 1, Δ𝑋(̂ 𝑎,𝑎) is here strictly negative only because we have
+assumed𝛿(𝐴,𝐵)>0 (unless𝐵=1 , which never obtains). More substantively, optimal
+policy strengthens the tendency for acceleration to lower state risk for two reasons.
+1. Whereas a state-risk-only model is agnostic about whether later states will be
+safer, policy introduces a tendency in this direction: when consumption grows,
+the utility cost of marginally sacrificing consumption falls and the value of life
+rises, often quickly enough to permit survival (Prop. 3).
+2. The prospect of future increases to consumption growth lowers thepresent haz-
+ard rate, because when the value of the future is greater, it is worth sacrificing
+more today to prevent its ruin (Prop. 4).
+With reference to Fig. 1, the first implication of optimal policy is that𝑋 is more likely
+finite, and the second is that the hazard rate decreases in anticipated future growth.
+1 2
+𝛿(𝐴1)
+𝛿(𝐴2) ←
+𝑋
+𝑡
+𝛿𝑡
+1 2
+𝛿(𝐴1)
+𝛿(𝐴2) ←
+𝑋
+𝑡
+𝛿𝑡
+Figure 3: Optimal policy (i) facilitates finite𝑋 (the left graph rather than the right) and
+(ii) lowers the hazard rate associated with each technology level during an acceleration
+(the gap between the blue and gray lines from𝛿(𝐴1) to𝛿(𝐴2))
+
+PDF PAGE 26
+25
+4.5 Policy frictions
+We have assumed so far that as the technology state changes, policy can friction-
+lessly reallocate resources in the way that best balances consumption and safety. This
+has shown that lack of concern for the future is not enough to overturn the posi-
+tive relationship between growth and safety: for any value of 𝜌, if the planner can
+always maintain her ideal resource allocation, giving her more resources by acceler-
+ating growth lowers cumulative risk in the long run.
+However, this frictionlessness is unrealistic. When technology changes more
+quickly, safety regulations and expenditures may not be appropriate to the threats
+of the day.30 Indeed, this is a primary motivation for positing that the hazard rate in-
+creases in the speed of technological change, as explored in Section 3. Suppose there-
+fore that the hazard rate is a function of technology 𝐴 and effective safety spending
+𝐵eff, where𝐵eff increases in𝐵 but decreases in ̇𝐴.
+Analogy to transition risk — We will model the risks of faster growth, via less effective
+safety spending, in terms cleanly comparable to the reduced-form analysis of transi-
+tion risk in Section 3. Recalling that𝐵∈[0,1], consider the possibilities
+𝐵eff =𝐵1+𝑚(𝐴) ̇𝐴𝛾
+, (30)
+𝐵eff =𝐵𝑒−𝑚(𝐴) ̇𝐴𝛾
+, (31)
+where arbitrary𝑚(𝐴)>0 allows the effect of rapidly introducing some technology on
+the contemporaneous effectiveness of safety spending to depend on the technology
+in question. In (30), the effective safety share ranges from 0 to 1 as 𝐵 does, such that
+in principle allocating all economic activity to safety efforts would eliminate risk. In
+(31), a positive growth rate upper-bounds 𝐵eff below 1, and so introduces some risk
+that safety spending cannot eliminate.
+Then consider the hazard function
+𝛿(𝐴,𝐵 eff)= ℎ(𝐴)ln(1/𝐵eff), (32)
+where the elasticity ofℎ(⋅) is bounded below 1 to satisfy D2. Substituting (30) and (31)
+30See Shulman and Thornley (2024) and Jones (2025), who argue that the current policy response to
+existential risk is far from optimal even under a relatively high discount rate.
+
+PDF PAGE 27
+26
+into (32), we have, letting𝑓(𝐴)≡ℎ(𝐴)𝑚(𝐴),
+𝛿 = (ℎ(𝐴)+ 𝑓(𝐴) ̇𝐴𝛾)ln(1/𝐵), (33)
+𝛿 =ℎ(𝐴)ln(1/𝐵)+ 𝑓(𝐴) ̇𝐴𝛾. (34)
+Fixing𝐵∈(0,1), each case reduces to the hazard function of Section 3.2.
+If we drop the “1” in the exponent of (30), we drop the ℎ(𝐴) term from (33) and
+reproduce the transition-risk-only hazard function of Section 3.1.
+Acceleration — Let𝑎 be a technology path and ̂ 𝑎be an acceleration to it. If𝑏̂ 𝑎=𝑏𝑎, it
+follows from the above thatΔ𝑋(̂ 𝑎,𝑎)<0 or>0 under the same conditions as in Prop.
+2, and the risk-minimizing growth path𝑎∗ is as characterized there.31 Here, however,
+the policy path depends on the technology path. We will see that faster growth tends
+to increase safety spending, as in Section 4.4, making the risk-minimizing growth path
+faster than characterized in Prop. 2; but that here in general the effect is ambiguous.
+By the first-order condition (17), noting that (32) exhibits a lower Inada condition
+on safety spending and thus that safety spending is always interior, we have
+𝑑𝑢
+𝑑𝑏𝑎𝑡
+= 𝑑𝛿
+𝑑𝑏𝑎𝑡
+𝑣𝑡(𝑎),
+⟹ 𝑏𝑎𝑡(1− 𝑏𝑎𝑡)
+−𝜂 =𝑎𝜂−1
+𝑡 (ℎ(𝑎𝑡)+ 𝑓(𝑎𝑡)̇ 𝑎𝛾
+𝑡 )𝑣𝑡(𝑎),
+𝑏𝑎𝐴(1− 𝑏𝑎𝐴)
+−𝜂 =𝐴𝜂−1(ℎ(𝐴)+ 𝑓(𝐴)̇ 𝑎𝛾
+𝐴)𝑣𝐴(𝑎) in case (30), (35)
+⟹ 𝑏𝑎𝐴(1− 𝑏𝑎𝐴)−𝜂 =𝐴𝜂−1ℎ(𝐴)𝑣𝐴(𝑎) in case (31). (36)
+Thus𝑏̂ 𝑎𝐴may differ from𝑏𝑎𝐴 for two reasons: because ̇̂ 𝑎𝛾
+𝐴> ̇ 𝑎𝛾
+𝐴 (in case (30) only) or
+because𝑣𝐴(̂ 𝑎)≠𝑣𝐴(𝑎).
+Fixing𝑣𝐴, faster growth motivates more safety spending in case (30): in riskier
+situations, safety efforts tend to be prioritized more highly because they accomplish
+more in absolute terms. In case (31), however, speeding growth has no direct effect on
+policy: the fact that mitigating risk is more difficult fully offsets the fact that there is
+more risk to mitigate.
+Fixing ̇ 𝑎𝐴, here, unlike in Section 4.2 (Obs. 2), faster growth after 𝐴 has an am-
+biguous effect on𝑣𝐴. This is because here, when growth is faster, it is more costly to
+31As detailed throughout the rest of this section, the existence of a policy response will tend to make
+the𝑋(𝑎)<∞ case more likely, so that inducingΔ𝑋 <0 raises𝑆∞ instead of having no effect.
+
+PDF PAGE 28
+27
+achieve a given degree of safety. Indeed, if𝛾 >1, a catastrophe at𝐴 is guaranteed as
+̇ 𝑎𝐴 →∞ for any𝐵< 1 (even if𝐵 = 1, in case (31)). For moderate accelerations, how-
+ever, the𝑣𝐴(̂ 𝑎)>𝑣 𝐴(𝑎) case, in which the planner prefers (marginally) faster growth,
+is presumably more empirically relevant. States generally subsidize R&D, not tax it.
+5 Conclusion
+Technologies can pose or mitigate existential risks. Stagnation is safe, as assumed in
+existing literature, only if the current technology state poses no such risks. Other-
+wise, for any fixed direction of technological development, safety requires growth,
+and perhaps rapid growth. The conventional wisdom that slower is safer holds only if
+policy frictions, or risks posed directly by the process of technological development,
+are sufficiently severe.
+State risk Transition risk
+Alone
+Frictionless
+policy Alone With state risk
+With state risk;
+due to frictions
+↑𝐴 ⟹↓↓ 𝛿 ∞ ∞ 𝛾 <1 ∞ ∞ ∞
+↑𝐴 ̸⟹↓↓ 𝛿;
+strict policy
+effective
++ desirable
+any ∞ 𝛾 =1 any ∞ ∞
+↑𝐴 ̸⟹↓↓ 𝛿;
+strict policy
+ineffective
+or undesirable
+any any 𝛾 >1 0 finite
+typically
+faster than
+←
+Table 2: Summary of risk-minimizing growth rates
+We omit the “accrued state risk” case of Section 2.3, as it behaves largely like simple state risk, and the
+“Transition risk” table omits cases in which survival is impossible. Recall that given both risk types
+and𝛾 >1, the finite risk-minimizing growth rate may rise to∞ or fall to 0, depending on how the
+relative contributions of state and transition risk evolve.
+Even if technological development to date has raised the hazard rate on balance,
+
+PDF PAGE 29
+28
+and will do so in the immediate future, the tendency for safety to be a luxury good
+suggests that x-risk is likely to exhibit a Kuznets curve. That is, we may indeed be
+in Sagan’s (1997) “time of perils” (see Appendix A). If so, securing safety today comes
+with a massive long-term benefit. Even putting aside the consumption benefits of
+faster growth, however, the safety benefit of slower (and thus perhaps less disruptive
+or better regulated) technological development trades off against that of escaping the
+perils more quickly.
+This is not an argument against ever regulating risky technologies. Indeed, an
+important way technological development can lower cumulative risk is by hastening
+the day when regulation is strict. Some reactions to calls for heavy AI regulation, e.g.
+by Andreessen (2023), might be read as arguing that our “safety share” should never
+be high. If that is so, it is not for reasons presented in this paper.
+Our framework highlights that for those interested in reducing cumulative exis-
+tential risk, quantifying the relative contributions of state and transition risk, and fore-
+casting how these will evolve, would be valuable. A more precise understanding of the
+policy distortions around the regulation of risky technologies would be particularly
+valuable, both for determining whether they are severe enough to contribute signif-
+icantly to transition risk and for determining how responsive policy is likely to be if
+the hazard rate sharply rises. Slower growth may well be safer. For now, however, our
+results suggest that even those exclusively concerned with long-term survival should
+often encourage technological advances despite their short-term hazards, and advo-
+cate risk-reduction measures today only when they are sufficiently targeted and the
+costs to broad-based technological progress are sufficiently small.
+References
+Acemoglu, Daron and Todd Lensman , “Regulating Transformative Technologies, ”
+American Economic Review: Insights , 2024, 6 (3), 359–76.
+Andreessen, Marc, “The Techno-Optimist Manifesto, ” 2023. Open letter.
+Aurland-Bredesen, Kine Josefine, “The Optimal Economic Management of Catas-
+trophic Risk. ” PhD dissertation, Norwegian University of Life Sciences School of
+Economics and Business 2019.
+
+PDF PAGE 30
+29
+Baranzini, Andrea and François Bourguinion , “Is Sustainable Growth Optimal?, ”
+International Tax and Public Finance , 1995, 2, 341–356.
+Barro, Robert J. , “Rare Disasters and Asset Markets in the Twentieth Century, ”The
+Quarterly Journal of Economics , 2006, 121 (3), 823–66.
+, “Rare Disasters, Asset Prices, and Welfare Costs, ”American Economic Review, 2009,
+99 (1), 243–64.
+Beckstead, Nick , “Differential technological development: Some early thinking, ”
+2015. GiveWell blog post.
+Bostrom, Nick, “Existential Risks: Analyzing Human Extinction Scenarios, ” Journal
+of Evolution and Technology, March 2002, 9 (1), 1–35.
+, “Astronomical Waste: The Opportunity Cost of Delayed Technological Develop-
+ment, ”Utilitas, November 2003, 15 (3), 1–35.
+, “The Vulnerable World Hypothesis, ”Global Policy, 2019, 10 (4), 455–476.
+Caputo, Michael R. , Foundations of Dynamic Economic Analysis: Optimal Control
+Theory and Applications, Cambridge University Press, 2005.
+Center for AI Safety , “Statement on AI Risk, ” 2023.
+Christiano, Paul, “What Failure Looks Like, ” 2019. Blog post, LessWrong.
+Farquhar, Sebastian, John Halstead, and Owen Cotton-Barratt, “Existential Risk:
+Diplomacy and Governance, ” Technical Report 2017.
+Future of Life Institute, “Pause Giant AI Experiments: An Open Letter, ” March 2023.
+Geist, Edward, Alvin Moon, Henry H. Willis, and Anu Narayanan , “Chapter 8.
+Nuclear War: Summary of Risk, ” in “Global Catastrophic Risk Assessment, ” RAND
+Corporation, 2024.
+Grace, Katja, Harlan Stewart, Julia Fabienne Sandkühler, Stephen Thomas,
+Ben Weinstein-Raun, and Jan Brauner, “Thousands of Authors on the Future of
+AI, ” 2024. Preprint.
+Hall, Robert, “Intertemporal Substitution in Consumption, ”Journal of Political Econ-
+omy, 1988, 96 (2), 339–357.
+Hall, Robert E. and Charles I. Jones , “The Value of Life and the Rise in Health
+Spending, ”Quarterly Journal of Economics , 2007, 122 (1), 39–72.
+Hanson, Robin, “Limits To Growth, ” 2009. Blog post, Overcoming Bias.
+
+PDF PAGE 31
+30
+Harrod, Roy F., Towards a Dynamic Economics, London: Macmillian, 1948.
+Jones, Charles I., “Life and Growth, ”Journal of Political Economy, 2016, 124 (2), 539–
+578.
+, “The A.I. Dilemma: Growth Versus Existential Risk, ” American Economic Review:
+Insights, 2024, 6 (4), 575–590.
+, “How Much Should We Spend to Reduce A.I. ’s Existential Risk?, ” 2025. Working
+paper.
+Karnofsky, Holden, “This Can’t Go On, ” 2021. Blog post, Cold Takes.
+Kasirzadeh, Atoosa, “Two Types of AI Existential Risk: Decisive and Accumulative, ”
+Philosophical Studies, 2025, 1 (7), 1–29.
+Klenow, Peter J., Charles I. Jones, Mark Bils, and Mohamad Adhami , “Popula-
+tion and Welfare: Measuring Growth when Life is Worth Living, ” 2025. Working
+paper.
+Koopmans, Tjalling C. , “On the Concept of Optimal Economic Growth, ” 1963.
+Cowles Foundation Discussion Paper 392.
+Kulveit, Jan, Raymond Douglas, Nora Ammann, Deger Turan, David Krueger,
+and David Duvenaud , “Gradual Disempowerment: Systemic Existential Risks
+from Incremental AI Development, ” 2025. Working paper.
+Lucas, Deborah, “Asset Pricing with Undiversifiable Risk and Short Sales Constraints:
+Deepening the Equity Premium Puzzle, ”Journal of Monetary Economics, 1994, 34 (3),
+325–342.
+Martin, Ian W. R. and Robert S. Pindyck, “Averting Catastrophes: The Strange Eco-
+nomics of Scylla and Charybdis, ” American Economic Review, 2015, 105 (10), 2947–
+2985.
+and , “Welfare Costs of Catastrophes: Lost Consumption and Lost Lives, ” The
+Economic Journal, 2021, 131 (634), 946–969.
+Millett, Piers and Andrew Snyder-Beattie , “Existential Risk and Cost-Effective
+Biosecurity, ”Health Security, 2017, 15, 373–383.
+Méjean, Aurélie, Antonin Pottier, Marc Fleurbaey, and Stéphane Zuber, “Catas-
+trophic Climate Change, Population Ethics and Intergenerational Equity, ”Climatic
+Change, 2020, 163, 873–890.
+
+PDF PAGE 32
+31
+Nordhaus, William , “A Review of the Stern Review on the Economics of Climate
+Change, ”Journal of Economic Literature , 2007, 45 (3), 686–702.
+, “The Economics of Tail Events with an Application to Climate Change, ”Review of
+Environmental Economics and Policy , 2011, 5 (2), 240–57.
+and Paul Sztorc, “DICE 2013R: Introduction and User’s Manual, ” April 2013.
+Ord, Toby , The Precipice: Existential Risk and the Future of Humanity , New York:
+Bloomsbury, 2020.
+, “Shaping humanity’s longterm trajectory, ” 2024.
+Parfit, Derek, Reasons and Persons, Oxford: Oxford University Press, 1984.
+Posner, Richard A. , Catastrophe: Risk and Response , New York: Oxford University
+Press, 2004.
+Romps, David M., Jacob T. Seeley, and Jacob P. Edman , “Why the Forcing from
+Carbon Dioxide Scales as the Logarithm of Its Concentration, ” Journal of Climate ,
+2022, 35 (13), 4027–47.
+Sagan, Carl, Pale Blue Dot: A Vision of the Human Future in Space , Ballantine Books,
+1997.
+Shulman, Carl and Elliott Thornley, “How Much Should Governments Pay to Pre-
+vent Catastrophes? Longtermism’s Limited Role, ” in Jacob Barrett, Hilary Greaves,
+and David Thorstad, eds., Essays on Longtermism, Oxford: Oxford University Press,
+2024.
+Snyder-Beattie, Andrew E., Toby Ord, and Michael B. Bonsall, “An Upper Bound
+for the Background Rate of Human Extinction, ”Scientific Reports, December 2019, 9
+(1), 11054.
+Solow, Robert M. , “The Economics of Resources or the Resources of Economics, ”
+American Economic Review, 1974, 64 (2), 1–14.
+Steffen, Will, Johan Rockström, Katherine Richardson, Timothy M. Lenton,
+Carl Folke, Diana Liverman, Colin P. Summerhayes, Anthony D. Barnosky,
+Sarah E. Cornell, Michel Crucifix, Jonathan F. Donges, Ingo Fetzer, Steven J.
+Lade, Marten Scheffer, Ricarda Winkelmann, and Hans Joachim Schellnhu-
+ber, “Trajectories of the Earth System in the Anthropocene, ”The Proceedings of the
+National Academy of Sciences of the United States of America , 2018, 115 (33), 8252–9.
+
+PDF PAGE 33
+32
+Stern, Nicholas, The Economics of Climate Change: The Stern Review , Cambridge and
+New York: Cambridge University Press, 2007.
+Stokey, Nancy, “Are There Limits to Growth?, ”International Economic Review, 1998,
+39 (1), 1–31.
+Thorstad, David , “Existential Risk Pessimism and the Time of Perils, ” 2022. GPI
+Working Paper Series No. 1-2022.
+Weitzman, Martin L., “On Modeling and Interpreting the Economics of Catastrophic
+Climate Change, ”Review of Economics and Statistics , 2009, 91, 1–19.
+A Why focus on survival?
+When making tradeoffs over time, it is uncontroversial to discount later periods for
+reasons of uncertainty. Whether to include a rate of pure time preference in the
+social welfare function as well—even across long time horizons involving multiple
+generations—has been a matter of disagreement at least since the objections of Harrod
+(1948, p. 40), Koopmans (1963), and Solow (1974). This question is especially central
+to the debate over optimal climate policy: Nordhaus (2007) prominently argues that
+pure time preference should be included, Stern (2007) that it should not.
+Bostrom (2003) argues that with no pure time preference, welfare-maximizing pol-
+icy is, to a close approximation, whatever minimizes existential risk. We here formalize
+his argument by providing simple conditions under which the approximation holds.
+Notation. We build on the notation of Section 2. Let
+•  denote the space of technology states and𝐴 denote a generic technology state;
+• 𝑎, with𝑎𝑡 ∈  for𝑡 ∈[0,∞), denote a technology path; and
+• 𝑆𝑡(𝑎) for 𝑡 ∈ [0,∞] denote the probability that no anthropogenic existential
+catastrophe has occurred by𝑡 given technology path𝑎.
+A technology state is a description of the state of human civilization fine-grained
+enough that (i) the survival curve {𝑆𝑡} depends only on the technology path and (ii)
+flow utility at time 𝑡 depends only on the technology state, i.e. 𝑢𝑡 = 𝑢(𝐴𝑡). Call a
+technology path𝑎 continuous if𝑢(𝑎𝑡) is continuous in𝑡.
+
+PDF PAGE 34
+33
+Suppose that at some (known or unknown) time 𝑇 , an exogenous natural event
+will occur which will unavoidably end human civilization if it has not ended already,
+such as the death of the sun or the heat death of the universe. Discounting only for
+uncertainty, the expected utility of the future given continuous technology path𝑎 and
+exogenous end-time𝑇 equals
+𝑈(𝑎,𝑇)≡ ∫
+𝑇
+0
+𝑆𝑡(𝑎)𝑢(𝑎𝑡)𝑑𝑡. (37)
+Result. A pair of continuous technology paths 𝑎, ̂ 𝑎is asymptotically utility-
+equivalent if
+lim𝑡→∞
+𝑢(̂ 𝑎𝑡)
+𝑢(𝑎𝑡) =1 (38)
+and, for some𝑡,𝑢(𝑎𝑡) is bounded above 0 across𝑡 >𝑡.32
+For example, suppose lim𝑡→∞𝑢(𝑎𝑡) = lim𝑡→∞𝑢(̂ 𝑎𝑡) = ̄ 𝑢 >0. Perhaps on both
+paths, the population is constant, consumption per person grows without bound, and
+flow utility in consumption is bounded above by ̄ 𝑢. Then
+lim𝑡→∞
+𝑢(̂ 𝑎𝑡)
+𝑢(𝑎𝑡) = ̄ 𝑢
+̄ 𝑢=1.
+Throughout Section 4—the only section in which utility appears at all—accelerations
+from𝑎 to ̂ 𝑎are always asymptotically utility-equivalent for this reason.33
+Alternatively, suppose that on either path, individual flow utility approaches the
+same limit ̄ 𝑢, and population eventually grows cubically as we expand into space at
+some maximum feasible speed; but expansion begins one period earlier on ̂ 𝑎than on
+𝑎. Then
+lim𝑡→∞
+𝑢(̂ 𝑎𝑡)
+𝑢(𝑎𝑡) = lim𝑡→∞
+(𝑡+1)3̄ 𝑢
+𝑡3̄ 𝑢 =1.
+32Prop. 5 also holds if 𝑢(𝑎𝑡) is asymptotically bounded below zero. In this case the implication is
+that all that matters in the long run is to increase x-risk.
+33This is because when𝜂> 1, ̄ 𝑢= 1
+𝜂−1. Note that in the𝜂=1 (logarithmic) case, flow utility grows
+linearly like 𝑔𝑡 if consumption grows exponentially at rate 𝑔, so an acceleration from 𝑎 to ̂ 𝑎is still
+asymptotically utility-equivalent, bylim𝑡→∞
+𝑔(𝑡+𝑘)
+𝑔𝑡 =1∀ 𝑘.
+
+PDF PAGE 35
+34
+Proposition 5 (Only survival matters).
+If continuous technology paths 𝑎, ̂ 𝑎are asymptotically utility-equivalent and 𝑆∞(𝑎)>0,
+lim
+𝑇→∞
+𝑈(̂ 𝑎,𝑇)
+𝑈(𝑎,𝑇) = 𝑆∞(̂ 𝑎)
+𝑆∞(𝑎).
+Proof. Since 𝑢(𝑎𝑡) is continuous and asymptotically bounded above zero,
+lim𝑇→∞𝑈(𝑎,𝑇)=∞ . By (38), iflim𝑇→∞𝑈(̂ 𝑎,𝑇)<∞, we must have𝑆∞(̂ 𝑎)=0 , so the
+proposition follows immediately. Iflim𝑇→∞𝑈(̂ 𝑎,𝑇)=∞ , by L’Hôpital’s Rule and the
+fundamental theorem of calculus the limit equalslim𝑇→∞[𝑆𝑇(̂ 𝑎)𝑢(̂ 𝑎𝑇)]/[𝑆𝑇(𝑎)𝑢(𝑎𝑇)].
+𝑆∞(̂ 𝑎) is defined by the monotone convergence theorem, and the proposition follows
+by (38).
+The time of perils. This result is only relevant if 𝑇 is high enough that, for any
+pair of paths that might reasonably be under consideration, 𝑈(̂ 𝑎,𝑇)/𝑈(𝑎,𝑇) is near
+its limit. This seems likely for the following reasons.
+From very-long-run historical data on large-scale natural catastrophes, and the
+typical survival rate of other mammal species, Snyder-Beattie et al. (2019) estimate
+that the hazard rate from natural x-risk is below one in 870,000 per year. Insofar as
+we, unlike other species, will develop technological solutions to some natural x-risks,
+we should expect𝑇 to be even greater than 870,000.
+Karnofsky (2021), building on Hanson (2009), offers an intuitive case that techno-
+logical development in a welfare-relevant sense cannot continue at anything close to
+its current pace for over 10,000 more years. This suggests that a very long-term fail-
+ure to achieve our potential, flow utility must stagnate (or at best grow cubically; see
+above) well before a natural catastrophe’s expected arrival date.
+Finally, to maintain that on a path 𝑎 we can roughly apply the discount factor
+𝑆∞(𝑎) to the entire interval [0,𝑇], we must argue that (i) 𝑆𝑇(𝑎) is non-negligible and
+(ii)𝑆𝑡(𝑎) approaches its limit well before𝑇 . That is, we must argue that on the tech-
+nology paths under consideration, humanity may not destroy itself, but if it does, it
+will probably do so within the next, say, few thousand years. Parfit (1984) called this
+the view that we live at the “hinge of history”, and Sagan (1997) the “time of perils”. As
+both recognized, and as Thorstad (2022) emphasizes, this hypothesis underlies the case
+for taking survival to be approximately all that matters in our present circumstances.
+The “existential risk Kuznets curve” we find in Section 4 supports the hypothesis.
+
+PDF PAGE 36
+35
+B Proofs
+B.1 Proof of Observation 2
+Suppose ̂ 𝑎𝑡 ≥ 𝑎𝑡 for all 𝑡 ≥ 0, with strict inequality for some 𝑡. Define 𝑏 as in (16),
+observing that
+𝑏𝑡 =1− 𝑎𝑡
+̂ 𝑎𝑡
+(1− 𝑏𝑎𝑡)∈[ 𝑏𝑎𝑡,1],
+𝑢(̂ 𝑎𝑡(1− 𝑏𝑡))=𝑢(𝑎𝑡(1− 𝑏𝑎𝑡))≡𝑢𝑡.
+Then
+𝑣0(̂ 𝑎,𝑏)− 𝑣0(𝑎,𝑏𝑎)= ∫
+∞
+0
+𝑒−𝜌𝑡(𝑆𝑡(̂ 𝑎,𝑏)− 𝑆𝑡(𝑎,𝑏𝑎))𝑢𝑡𝑑𝑡
+= ∫
+∞
+0
+ℎ(𝑡)𝑓(𝑡)𝑑𝑡; (39)
+ℎ(𝑡)≡ (
+𝑆𝑡(̂ 𝑎,𝑏)
+𝑆𝑡(𝑎,𝑏𝑎) −1), 𝑓 (𝑡)≡𝑒−𝜌𝑡𝑆𝑡(𝑎,𝑏𝑎)𝑢𝑡.
+Because by D2 and (16)
+𝛿𝑡(̂ 𝑎,𝑏)≤𝛿𝑡(𝑎,𝑏𝑎), (40)
+by (1) we have
+ℎ(0)=0 , ℎ ′(𝑡)≥0. (41)
+By Obs. 1,
+𝐹(𝑡)≡ ∫
+∞
+𝑡
+𝑓(𝜏)𝑑𝜏> 0. (42)
+Integrating (39) by parts, and observing that𝑓(𝑡)=− 𝐹′(𝑡), we have
+𝑣0(̂ 𝑎,𝑏)− 𝑣0(𝑎,𝑏𝑎)= [−𝐹(𝑡)ℎ(𝑡)]
+∞
+0 +∫
+∞
+0
+𝐹(𝑡)ℎ′(𝑡)𝑑𝑡. (43)
+
+PDF PAGE 37
+36
+By (41) and (42), the last term is non-negative. By (41),−𝐹(0)ℎ(0)=0 . Finally
+lim𝑡→∞−𝐹(𝑡)ℎ(𝑡)
+= lim𝑡→∞(𝑆𝑡(𝑎,𝑏𝑎)− 𝑆𝑡(̂ 𝑎,𝑏))∫
+∞
+𝑡
+𝑒−𝜌𝜏𝑆𝜏(𝑎,𝑏𝑎)
+𝑆𝑡(𝑎,𝑏𝑎)𝑢𝜏𝑑𝜏.
+Since (i) the term outside the integral lies between 0 and 1 in absolute value, (ii)
+𝑆𝜏(𝑎,𝑏𝑎)/𝑆𝑡(𝑎,𝑏𝑎)≤1, and (iii)𝑢𝜏 < 1
+𝜂−1, the limit is zero.
+Because ̂ 𝑎𝑡 > 𝑎𝑡 for some 𝑡, the continuity of technology paths implies that the
+inequalities of (40) and thus (41) are strict for a positive measure of times. It follows
+that the last term of (43) is positive.
+The proofs for an initial period greater than 0 are precisely analogous.
+B.2 Proof of Observation 5
+Let𝑡−1(𝐴), ̂𝑡−1(𝐴) denote when technology state 𝐴 is reached on paths 𝑎, ̂ 𝑎respec-
+tively. Choose𝐴′<𝐴, letΔ𝑡 ≡𝑡−1(𝐴′)− ̂𝑡−1(𝐴′)≥0, and define ̃ 𝑎by
+̃ 𝑎𝑡 = ̂ 𝑎𝑡−Δ𝑡,
+so “̃𝑡−1(𝐴′)”=𝑡−1(𝐴′). Observe that 𝑣𝐴(̂ 𝑎) =𝑣𝐴(̃ 𝑎) ∀𝐴, so𝑣𝐴′(̂ 𝑎) =𝑣𝑡−1(𝐴′)(̃ 𝑎). Since
+̃ 𝑎𝜏 ≥ 𝑎𝜏 ∀𝜏 > 𝑡−1(𝐴′), with strict equality for some such 𝜏, we have 𝑣𝑡−1(𝐴′)(̃ 𝑎) >
+𝑣𝑡−1(𝐴′)(𝑎)≡𝑣𝐴′(𝑎) by Obs. 2.
+B.3 Proof of Proposition 3
+Proof of part 1. We will prove that a unique continuous optimal policy path 𝑏𝑎
+exists for any technology path𝑎 that either (i) has a continuous, positive derivative or
+(ii) is an acceleration to a path that does.
+Necessary and sufficient conditions — The planner’s optimization problem features one
+choice variable ̃𝑏 and one state 𝑆. Expected flow utility at 𝑡 is 𝑆𝑡𝑢(𝑎𝑡̃𝑏𝑡) for a 2
+function𝑢(⋅) that is strictly concave and obeys the lower Inada condition. The law of
+motion for𝑆 is−𝑆𝑡𝛿(𝑎𝑡,1− ̃𝑏𝑡) for a 2 function𝛿(⋅). Because𝑎 is independent of ̃𝑏,
+we may treat it as a function of time.
+
+PDF PAGE 38
+37
+Letting𝑣 denote the costate variable on 𝑆, the current value Hamiltonian corre-
+sponding to the problem is
+(𝑆𝑡, ̃𝑏𝑡,𝑣𝑡,𝜇𝑡,𝑡)= 𝑆𝑡𝑢(𝑎𝑡̃𝑏𝑡)− 𝑣𝑡𝑆𝑡𝛿(𝑎𝑡,1− ̃𝑏𝑡)+ 𝜇𝑡(1− ̃𝑏𝑡), (44)
+where𝜇𝑡 is the the Lagrange multiplier on ̃𝑏𝑡. We impose ̃𝑏𝑡 ≤ 1 but not ̃𝑏𝑡 ≥ 0
+because the latter can never bind, by the lower Inada condition on𝑢(⋅).
+Equation (44) satisfies the Mangasarian concavity condition that𝑡 is weakly con-
+cave in𝑆𝑡 and ̃𝑏𝑡. So applying Caputo (2005), Theorems 14.3-4 and Lemma 14.1,34 given
+continuous paths of ̃𝑏 ∈ [0,1] and𝑆 ∈ [0,1] with𝑆0 = 1and ̇𝑆𝑡 = −𝑆𝑡𝛿(𝑎𝑡, ̃𝑏𝑡), we
+have that thẽ𝑏,𝑆 path is optimal if—and, among continuous paths̃𝑏 and𝑆, only if—for
+some semi-differentiable path of 𝑣 and some semi-continuous path of 𝜇 ≥ 0, at all 𝑡
+the first-order and transversality conditions are satisfied:
+𝑑
+𝑑̃𝑏𝑡
+(𝑆𝑡, ̃𝑏𝑡,𝑣𝑡,𝜇𝑡,𝑡)= 𝜇𝑡
+𝑑
+𝑑𝜇𝑡
+(𝑆𝑡, ̃𝑏𝑡,𝑣𝑡,𝜇𝑡,𝑡)=0 , 𝑑
+𝑑𝜇𝑡
+(𝑆𝑡, ̃𝑏𝑡,𝑣𝑡,𝜇𝑡,𝑡)≥0, (45)
+lim𝑡→∞𝑒−𝜌𝑡𝑣𝑡 = lim𝑡→∞𝑒−𝜌𝑡𝑣𝑡𝑆𝑡 =0. (46)
+Given paths𝑏,𝑆 satisfying the above and corresponding paths𝑣 and𝜇,𝑣𝑡 is continuous
+and satisfies
+̇𝑣𝑡 =𝜌𝑣𝑡−𝑑
+𝑑𝑆𝑡
+=𝜌𝑣𝑡−𝑢(𝑎𝑡̃𝑏𝑡)− 𝑣𝑡 ̇𝑆𝑡 = (𝜌+𝛿(𝑎𝑡,1− ̃𝑏𝑡))𝑣𝑡−𝑢(𝑎𝑡̃𝑏𝑡) (47)
+except at discontinuity points of ̃𝑏, where𝑣’s right and left derivatives may differ.
+The first-order condition — Given a continuous path𝑣, only
+̃𝑏𝑡(𝑣)=
+⎧⎪⎪
+⎨⎪⎪⎩
+1, 𝑎 𝑡𝑢′(𝑎𝑡)− 𝑑𝛿
+𝑑̃𝑏𝑡
+(𝑎𝑡,0)𝑣𝑡 ≥0,
+̃𝑏𝑡 ∶ 𝑎𝑡𝑢′(𝑎𝑡̃𝑏𝑡)− 𝑑𝛿
+𝑑̃𝑏𝑡
+(𝑎𝑡,1− ̃𝑏𝑡)𝑣𝑡 =0, otherwise;
+(48)
+𝜇𝑡(𝑣)= 𝑎𝑡𝑢′(𝑎𝑡)− 𝑑𝛿
+𝑑̃𝑏𝑡
+(𝑎𝑡,1− ̃𝑏𝑡)𝑣𝑡 (49)
+satisfy (45) for all𝑡. The path ̃𝑏(𝑣) is well-defined by the continuous differentiability of
+34Caputo (2005) uses the more general present value notation. Because the control problem at hand
+is exponentially discounted, we here use the simpler current value notation.
+
+PDF PAGE 39
+38
+𝛿(⋅) in ̃𝑏𝑡 and the fact that𝑢(⋅) and𝛿(⋅) strictly increase in ̃𝑏𝑡, with the former strictly
+concave and the latter convex. Also, ̃𝑏(𝑣) is right-continuous by the twice continuous
+differentiability of𝑢(⋅) and𝛿(⋅), the right-continuity of the right derivative of 𝑎, and
+the implicit function theorem. The path 𝜇(𝑣) is then also right-continuous by the
+composition of continuous functions.
+To show that there exists an optimal path, and that only one such path is semi-
+continuous, it will now suffice to show that there is a unique path𝑣 for which (46)–(47)
+are satisfied given ̃𝑏(𝑣) and its implied𝑆 path, and that ̃𝑏(𝑣) is continuous.
+The transversality condition — The solution to differential equation (47) is
+𝑣𝑡 =𝑒∫ 𝑡
+0 (𝜌+𝛿𝜏)𝑑𝜏
+(𝑣0−∫
+𝑡
+0
+𝑒−∫ 𝜏
+0 (𝜌+𝛿𝑞)𝑑𝑞𝑢(𝑎𝜏̃𝑏𝜏)𝑑𝜏) (50)
+⟹ 𝑣0 = ∫
+𝑡
+0
+𝑒−𝜌𝜏𝑆𝜏𝑢(𝑎𝜏̃𝑏𝜏)𝑑𝜏+𝑒−𝜌𝑡𝑆𝑡𝑣𝑡. (51)
+Since (51) is continuous in𝑡 (by the boundedness of𝑢(⋅) and the continuous evolution
+of𝑆) and holds for all𝑡,𝑣 satisfies (46)–(47) iff
+𝑣0 = ∫
+∞
+0
+𝑒−𝜌𝑡𝑆𝑡𝑢(𝑎𝑡̃𝑏𝑡)𝑑𝑡. (52)
+Given (48), 𝑣𝑡 determines ̃𝑏𝑡(𝑣) for all 𝑡. Given (47), 𝑣𝑡 and ̃𝑏𝑡 determine the right
+derivative of𝑣 for all𝑡. Given𝑣0, therefore, there is a unique path𝑣—and thus ̃𝑏, and
+thus𝑆—compatible with (47)–(48). We will now show that there is at least one value
+of𝑣0 for which (52) is satisfied, given the corresponding ̃𝑏 and𝑆 paths. For such a𝑣0,
+the corresponding variable paths by construction satisfy (45)–(46).
+Existence — Let 𝑣(𝑣0) and ̃𝑏(𝑣0) denote the unique paths of 𝑣 and ̃𝑏 compatible with
+(47)–(48) for which 𝑣0(𝑣0) = 𝑣0. By (50), lim𝑣0→−∞𝑣𝑡(𝑣0) = −∞ ∀𝑡 > 0. By (48),
+therefore, for each 𝑡 >0, there is a ̃ 𝑣0 such that ̃𝑏𝑡(𝑣0) = 1 ∀𝑣0 < ̃ 𝑣0. Choose 𝜏 >0
+and ̃ 𝑣0 low enough that𝑣𝜏(̃ 𝑣0)<0 and thus ̃𝑏𝜏(̃ 𝑣0) = 1. By (47), because 𝑢(𝑎𝑡̃𝑏𝑡)≥0,
+̇̃ 𝑣𝑡 <0. We thus have𝑣𝑡(̃ 𝑣0)<0, and thus ̃𝑏𝑡 =1 , for all𝑡 ≥𝜏.
+Observe that if𝑣0 < ̃ 𝑣0,𝑣𝑡(𝑣0)<𝑣 𝑡(̃ 𝑣0) for all𝑡. Otherwise, by the continuity of 𝑣,
+there would be a𝑡 with𝑣𝑡(𝑣0) =𝑣𝑡(̃ 𝑣0), and integrating (47), with (48) substituted for
+̃𝑏𝑡, would allow us to identify 𝑣0 = ̃ 𝑣0. Thus, if 𝑣0 < ̃ 𝑣0, ̃𝑏𝑡(𝑣0) ≥ ̃𝑏𝑡(̃ 𝑣0)∀𝑡. It follows
+
+PDF PAGE 40
+39
+that some𝑣0 is less than (52) at ̃𝑏 = ̃𝑏(𝑣0).
+Because (52) is upper-bounded (Obs. 3), some𝑣0 exceeds (52) at ̃𝑏 = ̃𝑏(𝑣0).
+By (48) and the implicit function theorem,̃𝑏𝑡 is continuous in𝑣𝑡 for all𝑡. (47) then
+implies that ̇𝑣𝑡 is defined and continuous in𝑣𝑡 for all𝑡, and thus that𝑣𝑡(𝑣0), then𝑥𝑡(𝑣0),
+and then the right-hand side of (52) are continuous in 𝑣0 for all𝑡. It follows from the
+intermediate value theorem that (52) holds for some𝑣0 ∈(𝑣0,𝑣0).
+Uniqueness — The uniqueness condition of Caputo (2005), Thm. 14.4 does not directly
+apply because the Hamiltonian is linear, not strictly concave, in𝑆. This can be reme-
+died by defining the state variable as e.g.𝑆2 without affecting any other results.
+Uniqueness (among continuous ̃𝑏 paths) also follows from the facts that a path is
+optimal iff 𝑣0 attains its maximum feasible value and that, given (45)–(46), 𝑣0 deter-
+mines a unique path for every variable.
+Proof of part 2. By first-order condition (17), on𝑏 =𝑏𝑎 we have
+(𝑎𝑡(1− 𝑏𝑡))
+1−𝜂 (53)
+≥ [− 𝑑
+𝑑𝑏𝑡
+𝛿(𝑎𝑡,𝑏𝑡)](1− 𝑏𝑡)𝑣𝑡. (54)
+Fast “𝑎” case — If lim𝑝→1+ ̄ 𝑎(𝑝) > 0, there is a 𝑝 >1 with lim𝑡→∞𝑎𝑡𝑡− 𝑘
+𝜂−1 > 0 for
+𝑘<𝑝 . For such𝑘, define𝑏𝑘 and the corresponding consumption path𝑎(1− 𝑏𝑘) by
+𝑏𝑘𝑡 =1− 𝑡
+𝑘
+𝜂−1/𝑎𝑡,
+𝑎𝑡(1− 𝑏𝑘𝑡)= 𝑡
+𝑘
+𝜂−1. (55)
+a. If lim𝑘→1+𝐷(𝑘)=0 , then for some𝑘∈(1,𝑝), for any𝜅> 0,𝑏𝑎𝑡 < ̄ 𝑣𝑏𝑘𝑡 for large𝑡.
+Choose𝜅= ̄ 𝑣(Obs. 3). Given that𝑎𝑡(1− 𝑏𝑎𝑡) is lower-bounded in the limit by ̄ 𝑣⋅ (55),
+(53) is upper-bounded in the limit bȳ 𝑣1−𝜂𝑡−𝑘 on𝑏 =𝑏𝑎. By D1,𝛿 is concave in𝐵 and
+thus in ̃𝐵, and𝛿(⋅,1)=0 . So for large𝑡 we have
+̄ 𝑣−𝜂𝑡−𝑘> [− 𝑑
+𝑑𝑏𝑎𝑡
+𝛿(𝑎𝑡,𝑏𝑎𝑡)](1− 𝑏𝑎𝑡)≡ [
+𝑑
+𝑑̃𝑏𝑎𝑡
+𝛿(𝑎𝑡,1− ̃𝑏𝑎𝑡)]̃𝑏𝑎𝑡 ≥𝛿𝑡(𝑎). (56)
+Thus the integral𝑋(𝑎) is finite and𝑆∞(𝑎)>0.
+
+PDF PAGE 41
+40
+b. If 𝐷(1) > 0,𝑎𝑡(1− 𝑏𝑎𝑡) is upper-bounded in the limit by 𝜅𝑡
+1
+𝜂−1 for some𝜅 >0.
+Thus𝑏𝑎 is interior, and (53–54) holds with equality on𝑏 =𝑏𝑎, with both sides lower-
+bounded in the limit by𝜅𝑡−1. Because for any𝑏
+𝛽(𝑎𝑡,𝑏𝑡)𝛿(𝑎𝑡,𝑏𝑡)= [− 𝑑
+𝑑𝑏𝑡
+𝛿(𝑎𝑡,𝑏𝑡)](1− 𝑏𝑡), (57)
+upper-boundedness of𝛽(⋅) implies that𝜅𝑡−1 lower-bounds𝛿𝑡(𝑎) as well.
+Slow “a” case — Suppose ̄ 𝑎(1)=0 .
+a. If lim𝑘→1+𝐷(𝑘) = 0, then for some 𝑘 >1,𝑡−𝑘/𝑣 upper-bounds𝛿𝑡(𝑎,0) as in (56)
+(with 0 in place of𝑏𝑎). Because𝛿(⋅) decreases in𝐵, the bound also applies to𝛿𝑡(𝑎).
+b. If 𝐷(1) > 0 and𝛽(⋅) ≤ ̄𝛽, then there is a 𝑇0 and𝜅0 > 0 such that, for all 𝑡 > 𝑇0
+with𝑏𝑎𝑡 =0 ,
+− 𝑑𝛿
+𝑑𝑏𝑎𝑡
+(𝑎𝑡,0)>𝜅 0/𝑡.
+Because (57) holds for all 𝑏 and all 𝑡, we have 𝛿𝑡(𝑎) ≥ (𝜅0/̄𝛽)/𝑡 for all 𝑡 > 𝑇0 with
+𝑏𝑎𝑡 =0 . For𝑡 with𝑏𝑎𝑡 >0, optimality requires (53)=(54). So, in conjunction with (57),
+𝛿𝑡(𝑎)>𝑎 1−𝜂
+𝑡 /̄𝛽.
+By ̄ 𝑎(1) = 0, there is a 𝑇1 and𝜅1 > 0 such that for all 𝑡 > 𝑇1 with𝑏𝑎𝑡 > 0,𝛿𝑡(𝑎) >
+(𝜅1/̄𝛽)/𝑡.
+C Transition dynamics for simulations
+For simulating the transition dynamics, it is helpful to find ̇̃𝑏𝑎𝑡 and ̇𝛿𝑡(𝑎) as functions
+of𝑡 and ̃𝑏𝑎𝑡 in the regime wherẽ𝑏𝑎𝑡 is interior. Since hazard function (18) is the special
+case of (28) with𝜖=1 , the calculations below apply to both simulations. For simplicity
+we will drop the “𝑎” arguments and subscripts.
+
+PDF PAGE 42
+41
+FOC:
+𝑑
+𝑑𝑏𝑡
+𝑢(𝑎𝑡(1− 𝑏𝑡))= 𝑑
+𝑑𝑏𝑡
+𝛿(𝑎𝑡,𝑏𝑡)𝑣𝑡
+⟹ 𝑎1−𝜂
+𝑡 ̃𝑏−𝜂
+𝑡 = ̄𝛿𝑎𝛼
+𝑡 ̃𝑏𝛽−2
+𝑡 ((𝛽−1)(1−(1− ̃𝑏𝑡)𝜖)+𝜖̃𝑏𝑡(1− ̃𝑏𝑡)𝜖−1
+)𝑣𝑡
+⟹ 𝑣𝑡 = 1
+̄𝛿
+𝑎1−𝜂−𝛼
+𝑡 ̃𝑏2−𝜂−𝛽
+𝑡
+(𝛽−1)(1−(1− ̃𝑏𝑡)𝜖)+𝜖̃𝑏𝑡(1− ̃𝑏𝑡)𝜖−1 (58)
+⟹ ̇𝑣𝑡 =𝑣𝑡((1− 𝜂−𝛼)𝑔+(2− 𝜂−𝛽)̇̃𝑏𝑡/̃𝑏𝑡 (59)
+−𝜖 𝛽+(1− 𝛽−𝜖)̃𝑏𝑡
+(𝛽−1)((1− ̃𝑏𝑡)1−𝜖−1)+(𝜖+𝛽)̃𝑏𝑡
+̇̃𝑏𝑡
+1− ̃𝑏𝑡).
+From the first-order condition with respect to the state variable𝑆𝑡,
+̇𝑣𝑡 =𝑣𝑡(𝜌+𝛿𝑡)−𝑢(𝑎𝑡̃𝑏𝑡)=𝑣𝑡(𝜌+ ̄𝛿𝑎𝛼
+𝑡 ̃𝑏𝛽−1
+𝑡 (1−(1− ̃𝑏𝑡)𝜖))− (𝑎𝑡̃𝑏𝑡)1−𝜂−1
+1− 𝜂 . (60)
+Substituting (58) into (59) and (60), setting the results equal, and solving for ̇̃𝑏𝑡 yields
+̇̃𝑏𝑡 = ̃𝑏𝑡((𝛽−1)(1− ̃𝑏𝑡)1−𝜖−𝛽+(𝜖+𝛽)̃𝑏𝑡)(1− ̃𝑏𝑡)
+((2− 𝜂−𝛽)((𝛽−1)((1− ̃𝑏𝑡)1−𝜖−1)+( 𝜖+𝛽)̃𝑏𝑡)(1− ̃𝑏𝑡)− 𝜖(𝛽−(𝜖+𝛽)̃𝑏𝑡)̃𝑏𝑡)
+−1
+(𝜌+ ̄𝛿𝑎𝛼
+𝑡 ̃𝑏𝛽−1
+𝑡 (1−(1− ̃𝑏𝑡)𝜖)−𝑔(1− 𝛼−𝜂)− (61)
+(𝑎𝑡̃𝑏𝑡)1−𝜂−1
+1− 𝜂
+̄𝛿𝑎𝛼+𝜂−1
+𝑡 ̃𝑏𝛽+𝜂−2
+𝑡 ((𝛽−1)(1−(1− ̃𝑏𝑡)𝜖)+𝜖̃𝑏𝑡(1− ̃𝑏𝑡)𝜖−1)).
+Differentiating the hazard function (28) with respect to𝑡 yields
+̇𝛿𝑡 = ̄𝛿𝑎𝛼
+𝑡 ̃𝑏𝛽−1
+𝑡 (1−(1− ̃𝑏𝑡)𝜖)(𝛼𝑔 +(𝛽−1)
+̇̃𝑏𝑡
+̃𝑏𝑡
++𝜖 (1− ̃𝑏𝑡)𝜖−1
+1−(1− ̃𝑏𝑡)𝜖
+̇̃𝑏𝑡). (62)
+Scripts for replicating Figure 2 using (61) and (62), and the estimate of𝑆∞ in Example
+2, are provided here: https://philiptrammell.com/static/ERAG_code.zip.

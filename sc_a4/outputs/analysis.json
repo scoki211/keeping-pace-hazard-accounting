@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "new_scientific_paths": 0,
+  "logistic_direction_comparisons": 96,
+  "logistic_comparison_status": {
+    "preserved": 96
+  },
+  "dependence_reversal_comparisons": 24,
+  "dependence_reversal_status": {
+    "preserved": 24
+  },
+  "reach_intervention_directions": {
+    "decrease": 218,
+    "increase": 206,
+    "numerical_zero": 8
+  },
+  "reach_tail_assumption_groups": 72,
+  "earned_history_example_rows": 24,
+  "tail_labels_are_analytic_not_T400_inferences": true
+}

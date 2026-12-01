@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "historical_preservation": {
+    "source_files": 143,
+    "local_files": 11,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS",
+    "SC_A3_manifest": "PASS"
+  },
+  "unrelated_starting_status_exact": true,
+  "numerical_lock_files_unchanged": [
+    "sc_a4/core.py",
+    "sc_a4/logistic.py",
+    "sc_a4/reach.py",
+    "sc_a4/pilot.py",
+    "sc_a4/config.json",
+    "sc_a4/validate.py",
+    "sc_a4/OUTPUT_SCHEMAS.json",
+    "tests/test_sc_a4.py"
+  ],
+  "derived_saved_output_counts": {
+    "logistic_reversal_comparison": 96,
+    "logistic_reversal_summary": 24,
+    "reach_tail_assumptions": 72,
+    "reach_earned_history_examples": 24
+  },
+  "SVG_editable_text_and_no_raster": true,
+  "attached_prompt_path": "/Users/scoki64p/Downloads/SURVIVORSHIP_RISK_SC_A4_CODEX_PROMPT_2026-10-05.md",
+  "attached_prompt_SHA256": "ab1773c761b9e8677a78b54d92aa3a81fed73ac5ecd4c1ef4fdb300cd8d8741f",
+  "scientific_production_invocations": 1,
+  "scientific_design_amendments": 0,
+  "presentation_amendment": "Logistic diagnostic ticks restricted to prescribed g=.01/.02/.03; CSV-only redraw, no numerical changes",
+  "first_plotting_pass_seconds": 1.3674105000100099,
+  "final_plotting_pass_seconds": 4.930175458997837
+}

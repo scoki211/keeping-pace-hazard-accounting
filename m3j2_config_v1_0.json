@@ -1,0 +1,92 @@
+{
+  "alpha": 0.7,
+  "barrier": 517947.4679232027,
+  "cells": [
+    {
+      "cell_id": "A_unit_fully_retirable",
+      "expected_closure_class": "conditional_finite_drain_closure",
+      "persistence": {
+        "kind": "all_retirable"
+      },
+      "remediation": {
+        "capacity": 1,
+        "kind": "one"
+      },
+      "role": "exact I2 unit-capacity null"
+    },
+    {
+      "cell_id": "B_fast_fully_retirable",
+      "expected_closure_class": "conditional_finite_drain_closure",
+      "persistence": {
+        "kind": "all_retirable"
+      },
+      "remediation": {
+        "capacity": 4,
+        "kind": "constant"
+      },
+      "role": "closure compression and banked survival"
+    },
+    {
+      "cell_id": "C_unit_persistent",
+      "expected_closure_class": "no_closure_under_ordinary_remediation",
+      "persistence": {
+        "kind": "first_created_unit_persistent"
+      },
+      "remediation": {
+        "capacity": 1,
+        "kind": "one"
+      },
+      "role": "exact I2 persistent unit-capacity null"
+    }
+  ],
+  "config_sha256": "7e105b90d4021318f07cbb0c02feaedaa41be041ebd46f3fc7c0a50cf2c6920f",
+  "creation": {
+    "first_eligible_step": 1,
+    "kind": "origin_fixed_stock",
+    "total_created": 12
+  },
+  "dependence": {
+    "denominator": 1,
+    "kind": "constant_u",
+    "numerator": 1,
+    "t_start": 1
+  },
+  "fast_persistent_qualification": {
+    "capacity": 4,
+    "expected_relation": "same_gate_hazard_survival_path",
+    "persistence_kind": "first_created_unit_persistent"
+  },
+  "g": 0.0,
+  "horizon": 80,
+  "inherited_authority": {
+    "common_mode_dependence_py_sha256": "ede196d43770118d9434e389d6f8c533d8a6035ccbb0ce81cd1351223de2e4cc",
+    "exact_g_py_sha256": "7ffed4c3bf72704090aef93af1a885d33026c23ffffe9d73561143f47d3bf8cf",
+    "exposure_intensity_py_sha256": "d89fb2eb8c3f69e02a16f6f4961f850954d0f3562dd40920d6d22d8bae27aede",
+    "hazard_py_sha256": "16a7db2b1446f58bb1a16c4d3c25b6d19b276412bf1f2982c24d3d74fb9b8d8a",
+    "i2_config_file_sha256": "361be14f040cdaf084977c39196eecf327a4ac62e871dbf762eea372e90b35e4",
+    "i2_manifest_sha256": "24d89315adf94e98de38881681385df0c75580599d583176aaf8e59e1c47d8a4",
+    "i2_results_commit": "07de6245b0afb0eee4706f11f6028d15bcbb91a4",
+    "j1_commit": "e4e53a7d77673a7fb49d665d2c67e9523937253d",
+    "j1_sha256": "4bf392708d5e218747cc4acbfd0d3f52424afa8922e7c871ffedfd0e10d9a772",
+    "persistent_danger_py_sha256": "d921eac79afd765791da0a5e14c9ad48eb01e6f243f83d5370e2bdf697b339e8",
+    "scalable_remediation_certification_py_sha256": "2e8d7a2bc2f675f735ffde668bab00b89260ce73ab3e30539f4eb162cdd83038",
+    "scalable_remediation_py_sha256": "e73212b8e05602a29d4ed55e4946597291cbb4a2cf77097d68ed78e707e03b00"
+  },
+  "intensity": {
+    "kind": "one",
+    "t_start": 1
+  },
+  "kappa": 0.8,
+  "milestone": "M3-J2",
+  "numerical_contract": {
+    "exact_integer_stock": true,
+    "finite_float_rtol": 1e-12,
+    "nonunderflowing_survival_precision": 18
+  },
+  "q": 0.0,
+  "reporting_contract": {
+    "overwrite_retained_output": false,
+    "transactional_retention": true
+  },
+  "scientific_monte_carlo": "NO"
+}

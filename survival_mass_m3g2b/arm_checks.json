@@ -1,0 +1,40 @@
+{
+  "A": {
+    "base_exact": true,
+    "different_mass": true,
+    "load_ratio": 2,
+    "same_delta": true,
+    "step_mass_exact": true
+  },
+  "B": {
+    "aggregate_tail_exact": true,
+    "base_tail_exact": true,
+    "observed_survival_ratio": 0.9880711199795562,
+    "predicted_survival_ratio": 0.9880711199795562,
+    "ratio_matches": true
+  },
+  "C": {
+    "all_certified": true,
+    "deltas_descending": true,
+    "tail_mass_increases": true
+  },
+  "D": {
+    "all_convergent": true,
+    "certified": true,
+    "finite_mass_ordered": true
+  },
+  "E": {
+    "both_convergent": true,
+    "premises_verified": true,
+    "smaller_power_more_certified_tail": true,
+    "smaller_power_more_finite_mass": true
+  },
+  "F": {
+    "both_closed": true,
+    "delayed_RMST_higher": true,
+    "equal_Lambda_infinity": true,
+    "equal_exposure_count": true,
+    "equal_terminal_survival": true,
+    "survival_paths_differ": true
+  }
+}

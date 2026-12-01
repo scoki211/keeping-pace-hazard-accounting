@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "path": "REPLICATION_MANIFEST.json",
+      "before": "d56d48e050189cb205916951b334bd94070f784d1bcb1113e2f10c37800def97",
+      "after": "a6d73e4c466bf3354c4ec11662498e53f6531427c2a66e89bb784f50239ad8d2"
+    },
+    {
+      "path": "RELEASE_MANIFEST.json",
+      "before": "9d245ba34527b5b28abf71ce142f767a959497103e20f83957ee53677b6b00f7",
+      "after": "2c11af2c4f0093b300c1fe91b05b1407a353f4197a40c7220e9b61122ea3e3c3"
+    },
+    {
+      "path": "provenance/GATE_APPROVAL.json",
+      "before": "ab19f6aec7c2a589209339fdc5b1ff6cb603ace212e9ce34554a98842b98cc66",
+      "after": "2c2ad9166f5d212d3eb3242f8d0804e7e575804c9e6fc5a8ed85067a870c5e4c"
+    }
+  ],
+  "scientific_inputs_or_scripts_changed": false,
+  "reason": "Record author approval;all previously tested ordinary/scientific source bytes unchanged;only Figure5 adapter depends on this approval"
+}

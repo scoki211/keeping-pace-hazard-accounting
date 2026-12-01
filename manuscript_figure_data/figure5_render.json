@@ -1,0 +1,43 @@
+{
+  "canvas_pixels_at_layout_dpi": [
+    700,
+    881
+  ],
+  "text_outside_canvas": [],
+  "overlapping_text_boxes": [],
+  "panel_C_shared_scales": true,
+  "render_seconds": 2.3546378329920117,
+  "figure_size_mm": [
+    178,
+    224
+  ],
+  "publication_png_dpi": 600,
+  "outputs": [
+    "/Users/scoki64p/PycharmProjects/Xrisk/manuscript_figure_data/figure5_capability_safety_exposure.svg",
+    "/Users/scoki64p/PycharmProjects/Xrisk/manuscript_figure_data/figure5_capability_safety_exposure.png",
+    "/Users/scoki64p/PycharmProjects/Xrisk/manuscript_figure_data/figure5_capability_safety_exposure.pdf"
+  ],
+  "encodings": {
+    "independent": [
+      "#A64B3E",
+      "o",
+      "-"
+    ],
+    "fixed_half": [
+      "#B48732",
+      "s",
+      "--"
+    ],
+    "declining_half": [
+      "#56699B",
+      "^",
+      ":"
+    ],
+    "perfect_common": [
+      "#3B6F73",
+      "D",
+      "-."
+    ]
+  },
+  "new_scientific_trajectories": 0
+}

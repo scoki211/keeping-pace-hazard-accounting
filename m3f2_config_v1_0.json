@@ -1,0 +1,109 @@
+{
+  "milestone": "M3-F2",
+  "version": "1.0",
+  "scientific_route": "exact deterministic independent-parallel aggregate survival",
+  "scientific_monte_carlo": "NO",
+  "horizon": 1200,
+  "t_start": 200,
+  "prehistory_g": 0.02,
+  "alpha": 0.7,
+  "beta_target": 0.006931471805599453,
+  "q_freeze": 0.009902102579427792,
+  "g_corroboration": 0.01,
+  "q_corroboration": 0.019902102579427792,
+  "arrivals": {
+    "kind": "steady",
+    "rate": 1,
+    "t_start": 200
+  },
+  "gate_assumption": "eventually_always_open",
+  "retirement": "inherited at-most-one unit per survived open timestep; independent of L and E",
+  "schedule_clock": "u=t-t_start; load is one before t_start",
+  "cells": [
+    {
+      "cell_id": "freeze_A",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "one", "t_start": 200}
+    },
+    {
+      "cell_id": "freeze_B",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "constant", "t_start": 200, "constant": 4}
+    },
+    {
+      "cell_id": "freeze_C",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "polynomial", "t_start": 200, "degree": 2}
+    },
+    {
+      "cell_id": "freeze_D",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "binary_exponential", "t_start": 200, "bit_num": 1, "bit_den": 200}
+    },
+    {
+      "cell_id": "freeze_E",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "binary_exponential", "t_start": 200, "bit_num": 1, "bit_den": 50}
+    },
+    {
+      "cell_id": "freeze_F1",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "binary_exponential_over_power", "t_start": 200, "bit_num": 1, "bit_den": 100, "power": 1, "residual_scale": 100}
+    },
+    {
+      "cell_id": "freeze_F2",
+      "slice": "freeze",
+      "g_post": 0.0,
+      "q_post": 0.009902102579427792,
+      "schedule": {"kind": "binary_exponential_over_power", "t_start": 200, "bit_num": 1, "bit_den": 100, "power": 2, "residual_scale": 100}
+    },
+    {
+      "cell_id": "growth_A",
+      "slice": "matched_margin_growth",
+      "g_post": 0.01,
+      "q_post": 0.019902102579427792,
+      "schedule": {"kind": "one", "t_start": 200}
+    },
+    {
+      "cell_id": "growth_D",
+      "slice": "matched_margin_growth",
+      "g_post": 0.01,
+      "q_post": 0.019902102579427792,
+      "schedule": {"kind": "binary_exponential", "t_start": 200, "bit_num": 1, "bit_den": 200}
+    },
+    {
+      "cell_id": "growth_E",
+      "slice": "matched_margin_growth",
+      "g_post": 0.01,
+      "q_post": 0.019902102579427792,
+      "schedule": {"kind": "binary_exponential", "t_start": 200, "bit_num": 1, "bit_den": 50}
+    },
+    {
+      "cell_id": "growth_F1",
+      "slice": "matched_margin_growth",
+      "g_post": 0.01,
+      "q_post": 0.019902102579427792,
+      "schedule": {"kind": "binary_exponential_over_power", "t_start": 200, "bit_num": 1, "bit_den": 100, "power": 1, "residual_scale": 100}
+    },
+    {
+      "cell_id": "growth_F2",
+      "slice": "matched_margin_growth",
+      "g_post": 0.01,
+      "q_post": 0.019902102579427792,
+      "schedule": {"kind": "binary_exponential_over_power", "t_start": 200, "bit_num": 1, "bit_den": 100, "power": 2, "residual_scale": 100}
+    }
+  ],
+  "config_sha256": "f5d8e1170e0c737fd17f2eca7fa8de9ec0482484a067f778f3e944b7f4895c60"
+}

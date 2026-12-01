@@ -1,0 +1,33 @@
+{
+  "banked_survival": {
+    "same_tail_ratio_identity": true,
+    "strict_RMST_gain": true,
+    "strict_hazard_reduction": true,
+    "strict_survival_gain": true
+  },
+  "closure": {
+    "A_closes_at_13": true,
+    "B_closes_at_4": true,
+    "C_does_not_close": true,
+    "all_match_independent_analytic": true
+  },
+  "exact_nulls": {
+    "A_unit_capacity_delegates_I2": true,
+    "C_persistent_unit_capacity_delegates_I2": true,
+    "all_H_independence_delegated": true
+  },
+  "matched_path": {
+    "common_zero_tail_after_both_close": true,
+    "fast_R_weakly_lower": true,
+    "fast_gate_weakly_lower": true,
+    "fast_hazard_zero_after_closure": true,
+    "same_created_stock": true,
+    "same_first_step_gate_exposure_hazard": true,
+    "same_hazard_while_both_open": true
+  },
+  "persistent": {
+    "analytic_nonclosure": true,
+    "gate_open_at_horizon": true,
+    "persistent_remainder_one": true
+  }
+}

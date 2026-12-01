@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": {
+    "file_hashes": 406,
+    "copy_identity": 366
+  },
+  "python": "3.12.13"
+}
+/private/tmp/exrisk-standalone-validation-2026-11-05/package/runs/G2/recomputed

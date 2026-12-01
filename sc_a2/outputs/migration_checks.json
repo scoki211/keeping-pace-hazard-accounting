@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "g0.01_theta1.5_psi0.7_independent_q0.03",
+    "SC_A1_cell_id": "primary_028",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1.5_psi0.7_fixed_half_q0.03",
+    "SC_A1_cell_id": "primary_029",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1.5_psi0.7_perfect_common_q0.03",
+    "SC_A1_cell_id": "primary_030",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1.5_psi0.7_declining_half_q0.03",
+    "SC_A1_cell_id": "primary_031",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1.5_psi0.7_independent_q0.03",
+    "SC_A1_cell_id": "primary_076",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1.5_psi0.7_fixed_half_q0.03",
+    "SC_A1_cell_id": "primary_077",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1.5_psi0.7_perfect_common_q0.03",
+    "SC_A1_cell_id": "primary_078",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1.5_psi0.7_declining_half_q0.03",
+    "SC_A1_cell_id": "primary_079",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1.5_psi0.7_independent_q0.03",
+    "SC_A1_cell_id": "primary_124",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1.5_psi0.7_fixed_half_q0.03",
+    "SC_A1_cell_id": "primary_125",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1.5_psi0.7_perfect_common_q0.03",
+    "SC_A1_cell_id": "primary_126",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1.5_psi0.7_declining_half_q0.03",
+    "SC_A1_cell_id": "primary_127",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1_psi0_independent_q0",
+    "SC_A1_cell_id": "control_000",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1_psi0_perfect_common_q0",
+    "SC_A1_cell_id": "control_001",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1.5_psi0_independent_q0",
+    "SC_A1_cell_id": "control_002",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.01_theta1.5_psi0_perfect_common_q0",
+    "SC_A1_cell_id": "control_003",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1_psi0_independent_q0",
+    "SC_A1_cell_id": "control_004",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1_psi0_perfect_common_q0",
+    "SC_A1_cell_id": "control_005",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1.5_psi0_independent_q0",
+    "SC_A1_cell_id": "control_006",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.02_theta1.5_psi0_perfect_common_q0",
+    "SC_A1_cell_id": "control_007",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1_psi0_independent_q0",
+    "SC_A1_cell_id": "control_008",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1_psi0_perfect_common_q0",
+    "SC_A1_cell_id": "control_009",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1.5_psi0_independent_q0",
+    "SC_A1_cell_id": "control_010",
+    "bitwise_Lambda_S": true
+  },
+  {
+    "case_id": "g0.03_theta1.5_psi0_perfect_common_q0",
+    "SC_A1_cell_id": "control_011",
+    "bitwise_Lambda_S": true
+  }
+]

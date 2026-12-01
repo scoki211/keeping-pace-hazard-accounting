@@ -1,0 +1,14 @@
+{
+  "denied_reads": [
+    {
+      "path": "/Users/scoki64p/PycharmProjects/Xrisk/sc_a4/config.json",
+      "read_denied": true
+    },
+    {
+      "path": "/Users/scoki64p/PycharmProjects/ExRisk-replication/sc_a4/config.json",
+      "read_denied": true
+    }
+  ],
+  "historical_git_access_denied": true,
+  "package_symlinks": []
+}

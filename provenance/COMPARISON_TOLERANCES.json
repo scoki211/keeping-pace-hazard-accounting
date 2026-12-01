@@ -1,0 +1,50 @@
+{
+  "F2": {
+    "source": "run_m3f2.py:114; exact_intensity implementation; frozen analytic classification",
+    "rule": "Exact case membership, integer accounts, rational and phase labels. Original beta guard abs=1e-18. No generic retained-float comparator is declared: require exact parsed numeric equality initially; record all deltas. No additional floating tolerance authorised."
+  },
+  "G2": {
+    "source": "survival_mass_m3g2b/config.json; run_m3g2b.py:135,235,248,265; survival_mass_math.py; build_figure3_data.py:83-89",
+    "rule": "Original numeric_conformance_rtol=1e-9 applies only to its conformance target; equal-tail arrays bitwise; predicted/observed survival ratio rtol=2e-14,atol=0. Original Decimal bound display exact at 18 significant digits; rational fields exact. epsilon_lambda=1e-12 is series truncation, not comparison slack. Unspecified regenerated float fields initially exact parsed equality."
+  },
+  "H2": {
+    "source": "common_mode_dependence_m3h2b/config.json:13-14; run_m3h2b.py:147,225",
+    "rule": "Finite account rtol=1e-12,atol=1e-15 at original account check; numeric marginal rtol=2e-15 at original marginal check; matched source arrays bitwise; case and analytic labels exact. No use of these as blanket absolute tolerance."
+  },
+  "I2": {
+    "source": "persistent_danger_m3i2/config.json:numerical_contract; run_m3i2.py:212-214",
+    "rule": "finite_float_rtol=1e-12, original nonunderflowing Decimal survival precision=18; original partition/null arrays bitwise. Integer stock, gate, stop and phase exact; unspecified absolute slack=0."
+  },
+  "J2": {
+    "source": "scalable_remediation_m3j2/config.json:numerical_contract; run_m3j2.py:243-266",
+    "rule": "finite_float_rtol=1e-12; original account check atol=1e-15; Decimal survival precision=18; created stock and shared-open hazards bitwise. Retained three cells exact; quota-four qualification is separately labelled reconstructed evidence."
+  },
+  "D2-profiles": {
+    "source": "manuscript_figure_data/build_figure3_data.py:22,34-35,145",
+    "rule": "D2 matched-state absolute tolerance=1e-12,rtol=0; original exact identity/endpoint guards retained. Check all 1200 retained time rows with case/step keys, not only last row."
+  },
+  "SC-A1": {
+    "source": "sc_a1/config.json:58-59; sc_a1/pilot.py",
+    "rule": "path_tolerance=1e-12; phase_boundary_tolerance=1e-14 is original boundary snapping, not arbitrary comparison tolerance. Preserve original binary64 exposure ceiling; exact initial states, counts, keys and grids. Compare full saved paths under original path checks; unspecified fields exact until justified otherwise."
+  },
+  "SC-A2": {
+    "source": "sc_a2/config.json:61-70; sc_a2/pilot.py",
+    "rule": "destination_atol=1e-12; recovery_atol=1e-12; raw_level_rtol=1.01e-12 at raw-level recovery only. Exact migration endpoint and bitwise retained source checks take precedence. Pair zero=1e-12+1e-10*max(abs(a),abs(b)); Decimal counts precision80. bound_rounding_rel=1e-12 is procedural padding, not comparison slack."
+  },
+  "SC-A3": {
+    "source": "sc_a3/config.json:49-52; sc_a3/pilot.py",
+    "rule": "recovery_atol=1e-12,recovery_rtol=1e-12 at designated checks; original exact SC-A2 full path recovery retained as a stronger target. Pair zero=1e-12+1e-10*maxabs. Ordered/symmetric allocation closure must satisfy original producer absolute1e-12 checks; exact stock partition and persistence exposure null."
+  },
+  "SC-A4": {
+    "source": "sc_a4/config.json:37-39,113-115; sc_a4/logistic.py; sc_a4/reach.py:138-145",
+    "rule": "destination_atol=1e-12; count_precision80; recovery_atol=1e-12; original 110-digit count qualification is a separate check. Homogeneous/source recoveries bitwise, closure abs<=1e-12. Pair zero=1e-12+1e-10*maxabs. Bound padding1e-12 retained as part of formula. No full logistic/reach trajectory reference exists."
+  },
+  "SC-A5": {
+    "source": "sc_a5/common.py:20,30; profiles.py:69; cutoffs.py; validate_derived.py",
+    "rule": "Original near: equality or math.isclose(rel=abs=1e-12); pair label=1e-12+1e-10*maxabs. Preserve source precision string equality where demanded. Display-specific .001 relative exemplar and 1e-10 rounded-exemplar checks apply only to those display claims, not underlying calculations. Compare interval endpoints, order, directions, denominators and source bindings; never midpoints as exact results."
+  },
+  "analytic/specification": {
+    "source": "current main.tex and supplement.tex; cited theory files and frozen configs",
+    "rule": "Exact formulas, domain assumptions, grid values, indices and identities; display values must match stated rounding of appropriate intervals or computed quantities. No numeric tolerance turns an analytic phase statement into finite evidence."
+  }
+}

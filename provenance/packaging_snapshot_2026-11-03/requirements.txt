@@ -1,0 +1,7 @@
+# Direct third-party imports in the copied scientific and figure modules.
+# No complete historical dependency lock survives; these are intentionally unpinned.
+numpy
+scipy
+matplotlib
+Pillow
+pandas
