@@ -1,0 +1,86 @@
+{
+  "completion": "COMPLETED_WITH_EXPLICIT_QUALIFICATIONS",
+  "review_script_lock": "52c0ee8ea77a683915f0ad40310aba6095868075",
+  "review_script_hashes": {
+    "sc_a5/__init__.py": "61d73137187865f5dd8e347c2b3b7d9cfa1bd8151e5068fe026e377a6af14df5",
+    "sc_a5/build_editorial_tables.py": "f3b76d2f30c13b0c1ef7db3706d537a5624536bf4416b398142806e06ce11bd9",
+    "sc_a5/close_review.py": "9d3784d3702a223430eecb8fdba609d53dfda64ea17cada8faa8f0b1cdc4fc8b",
+    "sc_a5/common.py": "a1915158eb24ef363786ead8eeaf9cb337633d69cc489372b0a8392e5f6e8732",
+    "sc_a5/cutoffs.py": "1ef14fa4c01123430dca23608d7fbf52cfcb20d0dd46837f19d4882c6a52e243",
+    "sc_a5/magnitudes.py": "5664ca9c6fcd46337876d133d3d22a688c7f945ac397220c56d817f400e41d2b",
+    "sc_a5/normalized.py": "77293af858e1f5fa54f782aa91c4f99021f073de5f16bc8bf6000f357125ae76",
+    "sc_a5/profiles.py": "06420f22c1212d8676ed01800d9a3b5d1f1cb73111bc79b321ba0065e8787506",
+    "sc_a5/reach.py": "8e46f2eb391151ad303e6f64d8f29d01b0a3ad310e8c077efafa9afa102d3f50",
+    "sc_a5/review.py": "d6e04c783909ed2b7eef2436f5a12813d665093b79246aba6032157ef51f9a86",
+    "sc_a5/test_review_arithmetic.py": "366ce0e8da0a95cb437423a7e6df8c811d8c5c8815ba19e7866f0300f173772c",
+    "sc_a5/validate_derived.py": "c6a8d8c575553c678d466c4b2164a9cc771b73a4c18273a960f8b6bc01f3b3be"
+  },
+  "input_hashes_verified_before": 181,
+  "input_hashes_verified_after": 181,
+  "wall_clock_seconds": 2.5580959170038113,
+  "peak_RSS_MiB": 203.484375,
+  "timings": {
+    "normalized_seconds": 0.9586403340072138,
+    "profiles_seconds": 0.7544210420019226,
+    "reach_seconds": 0.19431579200318083,
+    "cutoffs_seconds": 0.01685829101188574,
+    "magnitudes_seconds": 0.014017584006069228
+  },
+  "component_errors": {},
+  "stats": {
+    "normalized": {
+      "retained_rows_evaluated": 24000,
+      "endpoint_rankings": 96,
+      "terminal_envelopes": 104,
+      "logistic_witness_rows": 168,
+      "matched_logistic_directions": 96,
+      "new_trajectories": 0
+    },
+    "profiles": {
+      "stock_rows": 33600,
+      "source_recovery_rows": 16800,
+      "decompositions": 72,
+      "max_decomposition_discrepancy": 0.0,
+      "original_Figure3_rows": 1200,
+      "new_trajectories": 0
+    },
+    "reach": {
+      "witnesses": 9072,
+      "homogeneous_endpoint_bindings": 84,
+      "homogeneous_witness_bindings": 1512,
+      "tail_groups": 72,
+      "max_witness_mixture_error": 1.734723475976807e-18,
+      "new_trajectories": 0
+    },
+    "cutoffs": {
+      "paths": 36,
+      "pairs": 24,
+      "beyond_prefix_rows": 4,
+      "exact_cutoff_rows": 0,
+      "minimum_pre_fraction_lower": 0.9933261821600339,
+      "pre_difference_agrees_with_terminal_count": 24,
+      "new_trajectories": 0
+    },
+    "magnitudes": {
+      "rows": 228,
+      "new_trajectories": 0
+    }
+  },
+  "scientific_trajectories_generated": 0,
+  "scientific_runners_imported": false,
+  "randomness": false,
+  "seeds_added": 0
+}
+{"claim_verdict_rows": 77, "primary_rows": 12, "script_sha256": "f3b76d2f30c13b0c1ef7db3706d537a5624536bf4416b398142806e06ce11bd9"}
+{
+  "status": "VERIFIED_DERIVED_ARTIFACT_CHECKS",
+  "checks": 2061,
+  "targeted_arithmetic_tests": "6 passed in 0.73s using vsa-tree-actions Python",
+  "initial_default_python": "pytest unavailable; no tests ran with that interpreter",
+  "validator_sha256": "c6a8d8c575553c678d466c4b2164a9cc771b73a4c18273a960f8b6bc01f3b3be",
+  "protected_inputs_preserved": 181,
+  "new_scientific_trajectories": 0,
+  "broad_suite_run": false
+}
+......
+6 passed in 0.02s

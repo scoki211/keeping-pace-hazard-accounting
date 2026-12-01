@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "source_repository_heads_and_worktrees_unchanged": true,
+  "original_release_files_verified": 504,
+  "anonymous_scientific_csv_files_byte_identical": 97,
+  "anonymous_scientific_csv_rows": 317695,
+  "anonymous_PNG_pixel_payloads_identical": 15,
+  "anonymous_python_files_compile": 113,
+  "anonymous_identifier_hits": 0,
+  "anonymous_git_directory": false,
+  "curated_input_files_verified_in_each_copy": 440,
+  "png_files": [
+    "sc_a6/b1_regime_heatmap.png",
+    "manuscript_figure_data/figure5_capability_safety_exposure.png",
+    "manuscript_figure_data/figure5_capability_safety_exposure_v2.png",
+    "manuscript_figure_data/figure5_capability_safety_exposure_v3.png",
+    "manuscript_figure_data/figure6_restraint_channels.png",
+    "manuscript_figure_data/figure5_visual_qa_preview.png",
+    "manuscript_figure_data/figure3_phase_path_survival_v2.png",
+    "manuscript_figure_data/figure3_phase_path_survival.png",
+    "sc_a6/figures/Figure_5.png",
+    "sc_a6/figures/Figure_6.png",
+    "sc_a6/figures/Figure_S1.png",
+    "sc_a6/figures/Figure_S2.png",
+    "sc_a6/figures/Figure_S3.png",
+    "sc_a6/figures/Figure_S4.png",
+    "manuscript_figure_data/final_artwork/figure4_dependence.png"
+  ],
+  "anonymous_export_files": 598,
+  "anonymized_files": 62,
+  "anonymized_archive_or_file_locations": 76
+}

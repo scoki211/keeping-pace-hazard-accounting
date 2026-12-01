@@ -1,0 +1,30 @@
+{
+  "python": "3.12.13",
+  "executable": "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "packages": {
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.68.0",
+    "iniconfig": "2.3.1",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.4",
+    "packaging": "26.3",
+    "pandas": "3.1.1",
+    "pillow": "13.0.0",
+    "pip": "25.0.1",
+    "pluggy": "1.7.0",
+    "Pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "pytest": "9.2.0",
+    "python-dateutil": "4.0.0",
+    "scipy": "1.18.1",
+    "tzdata": "2026.6"
+  },
+  "pinned_versions_exact": true,
+  "bootstrap": {
+    "setuptools": "84.2.1",
+    "wheel": "0.48.0"
+  }
+}

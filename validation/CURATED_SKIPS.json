@@ -1,0 +1,3287 @@
+{
+  "records": [
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A1",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a1/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A2",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a1/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a2/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A3",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a1/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a2/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a3/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A4",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "SC-A5",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file CODEX_HANDOFF.md",
+      "path": "CODEX_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "figure5",
+      "status": "skipped: depends on excluded file manuscript_figure_data/figure5_v2_verification.json",
+      "path": "manuscript_figure_data/figure5_v2_verification.json",
+      "context": "Original whole-working-tree checksum guard includes excluded files; curated release inputs are verified by the native checksum loop"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "path": "supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "context": "replication/verify_retained.py validation block"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file manifest['command_routes']",
+      "path": "manifest['command_routes']",
+      "context": "replication/verify_retained.py validation block"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CODEX_HANDOFF.md",
+      "path": "CODEX_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/FIGURE_2_DATA_PROVENANCE_CENSUS_2026-10-01.md",
+      "path": "docs/FIGURE_2_DATA_PROVENANCE_CENSUS_2026-10-01.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_F1_NONBINARY_EXPOSURE_INTENSITY_THEORY_V1_0.md",
+      "path": "docs/M3_F1_NONBINARY_EXPOSURE_INTENSITY_THEORY_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_F2_EXACT_NONBINARY_EXPOSURE_INTENSITY_RESULTS_V1_0.md",
+      "path": "docs/M3_F2_EXACT_NONBINARY_EXPOSURE_INTENSITY_RESULTS_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_F2_NONBINARY_EXPOSURE_INTENSITY_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_F2_NONBINARY_EXPOSURE_INTENSITY_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G1_SURVIVAL_MASS_GEOMETRY_THEORY_V1_0.md",
+      "path": "docs/M3_G1_SURVIVAL_MASS_GEOMETRY_THEORY_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G2A_SURVIVAL_MASS_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_G2A_SURVIVAL_MASS_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G2B_SURVIVAL_MASS_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_G2B_SURVIVAL_MASS_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G2B_SURVIVAL_MASS_RESULTS_V1_0.md",
+      "path": "docs/M3_G2B_SURVIVAL_MASS_RESULTS_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_I1_PERSISTENT_NONRETIRABLE_DANGER_THEORY_V1_0.md",
+      "path": "docs/M3_I1_PERSISTENT_NONRETIRABLE_DANGER_THEORY_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_RESULTS_V1_0.md",
+      "path": "docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_RESULTS_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J1_SCALABLE_REMEDIATION_THEORY_V1_0.md",
+      "path": "docs/M3_J1_SCALABLE_REMEDIATION_THEORY_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J2_SCALABLE_REMEDIATION_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_J2_SCALABLE_REMEDIATION_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J2_SCALABLE_REMEDIATION_RESULTS_V1_0.md",
+      "path": "docs/M3_J2_SCALABLE_REMEDIATION_RESULTS_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K2_HARMFUL_PROPENSITY_FACTORIZATION_AND_GENERIC_HAZARD_COMPOSITION_V1_0.md",
+      "path": "docs/M3_K2_HARMFUL_PROPENSITY_FACTORIZATION_AND_GENERIC_HAZARD_COMPOSITION_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file provenance/MANUSCRIPT_WORDING_PROPOSALS.json",
+      "path": "provenance/MANUSCRIPT_WORDING_PROPOSALS.json",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file replication/export_tables.py",
+      "path": "replication/export_tables.py",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/main.pdf",
+      "path": "sc_a5/Manuscript_draft/main.pdf",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/main.tex",
+      "path": "sc_a5/Manuscript_draft/main.tex",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/supplement.pdf",
+      "path": "sc_a5/Manuscript_draft/supplement.pdf",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/supplement.tex",
+      "path": "sc_a5/Manuscript_draft/supplement.tex",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/HOLDING_SECTION_CROSSWALK.csv",
+      "path": "supplement_reconciliation_2026-11-01/HOLDING_SECTION_CROSSWALK.csv",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/MAIN_TEXT_REFERENCE_EDITS.md",
+      "path": "supplement_reconciliation_2026-11-01/MAIN_TEXT_REFERENCE_EDITS.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "path": "supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/PRESERVED_WORKTREE_STATUS.txt",
+      "path": "supplement_reconciliation_2026-11-01/PRESERVED_WORKTREE_STATUS.txt",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/README.md",
+      "path": "supplement_reconciliation_2026-11-01/README.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/SOURCE_MANIFEST.json",
+      "path": "supplement_reconciliation_2026-11-01/SOURCE_MANIFEST.json",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/SUPPLEMENT_METHODS_AND_DERIVATIONS.md",
+      "path": "supplement_reconciliation_2026-11-01/SUPPLEMENT_METHODS_AND_DERIVATIONS.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/SUPPLEMENT_RECONCILIATION_REPORT.md",
+      "path": "supplement_reconciliation_2026-11-01/SUPPLEMENT_RECONCILIATION_REPORT.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/VALIDATION.json",
+      "path": "supplement_reconciliation_2026-11-01/VALIDATION.json",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/design_settings.csv",
+      "path": "supplement_reconciliation_2026-11-01/design_settings.csv",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/extraction_summary.json",
+      "path": "supplement_reconciliation_2026-11-01/extraction_summary.json",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/main_pdf_extracted.txt",
+      "path": "supplement_reconciliation_2026-11-01/main_pdf_extracted.txt",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/main_text_edits.json",
+      "path": "supplement_reconciliation_2026-11-01/main_text_edits.json",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/source_snapshot.json",
+      "path": "supplement_reconciliation_2026-11-01/source_snapshot.json",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/supplement_comparison_inventory.csv",
+      "path": "supplement_reconciliation_2026-11-01/supplement_comparison_inventory.csv",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file provenance/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "path": "provenance/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "context": "REPLICATION_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CODEX_HANDOFF.md",
+      "path": "CODEX_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/FIGURE_2_DATA_PROVENANCE_CENSUS_2026-10-01.md",
+      "path": "docs/FIGURE_2_DATA_PROVENANCE_CENSUS_2026-10-01.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_F1_NONBINARY_EXPOSURE_INTENSITY_THEORY_V1_0.md",
+      "path": "docs/M3_F1_NONBINARY_EXPOSURE_INTENSITY_THEORY_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_F2_EXACT_NONBINARY_EXPOSURE_INTENSITY_RESULTS_V1_0.md",
+      "path": "docs/M3_F2_EXACT_NONBINARY_EXPOSURE_INTENSITY_RESULTS_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_F2_NONBINARY_EXPOSURE_INTENSITY_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_F2_NONBINARY_EXPOSURE_INTENSITY_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G1_SURVIVAL_MASS_GEOMETRY_THEORY_V1_0.md",
+      "path": "docs/M3_G1_SURVIVAL_MASS_GEOMETRY_THEORY_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G2A_SURVIVAL_MASS_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_G2A_SURVIVAL_MASS_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G2B_SURVIVAL_MASS_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_G2B_SURVIVAL_MASS_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_G2B_SURVIVAL_MASS_RESULTS_V1_0.md",
+      "path": "docs/M3_G2B_SURVIVAL_MASS_RESULTS_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_I1_PERSISTENT_NONRETIRABLE_DANGER_THEORY_V1_0.md",
+      "path": "docs/M3_I1_PERSISTENT_NONRETIRABLE_DANGER_THEORY_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_RESULTS_V1_0.md",
+      "path": "docs/M3_I2_PERSISTENT_NONRETIRABLE_DANGER_RESULTS_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J1_SCALABLE_REMEDIATION_THEORY_V1_0.md",
+      "path": "docs/M3_J1_SCALABLE_REMEDIATION_THEORY_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J2_SCALABLE_REMEDIATION_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_J2_SCALABLE_REMEDIATION_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J2_SCALABLE_REMEDIATION_RESULTS_V1_0.md",
+      "path": "docs/M3_J2_SCALABLE_REMEDIATION_RESULTS_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K2_HARMFUL_PROPENSITY_FACTORIZATION_AND_GENERIC_HAZARD_COMPOSITION_V1_0.md",
+      "path": "docs/M3_K2_HARMFUL_PROPENSITY_FACTORIZATION_AND_GENERIC_HAZARD_COMPOSITION_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file provenance/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "path": "provenance/CURRENT_MANUSCRIPT_CLAIMS.csv",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file provenance/MANUSCRIPT_WORDING_PROPOSALS.json",
+      "path": "provenance/MANUSCRIPT_WORDING_PROPOSALS.json",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file replication/export_tables.py",
+      "path": "replication/export_tables.py",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/main.pdf",
+      "path": "sc_a5/Manuscript_draft/main.pdf",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/main.tex",
+      "path": "sc_a5/Manuscript_draft/main.tex",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/supplement.pdf",
+      "path": "sc_a5/Manuscript_draft/supplement.pdf",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/Manuscript_draft/supplement.tex",
+      "path": "sc_a5/Manuscript_draft/supplement.tex",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/HOLDING_SECTION_CROSSWALK.csv",
+      "path": "supplement_reconciliation_2026-11-01/HOLDING_SECTION_CROSSWALK.csv",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/MAIN_TEXT_REFERENCE_EDITS.md",
+      "path": "supplement_reconciliation_2026-11-01/MAIN_TEXT_REFERENCE_EDITS.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "path": "supplement_reconciliation_2026-11-01/MANUSCRIPT_SOURCE_CENSUS.csv",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/PRESERVED_WORKTREE_STATUS.txt",
+      "path": "supplement_reconciliation_2026-11-01/PRESERVED_WORKTREE_STATUS.txt",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/README.md",
+      "path": "supplement_reconciliation_2026-11-01/README.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/SOURCE_MANIFEST.json",
+      "path": "supplement_reconciliation_2026-11-01/SOURCE_MANIFEST.json",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/SUPPLEMENT_METHODS_AND_DERIVATIONS.md",
+      "path": "supplement_reconciliation_2026-11-01/SUPPLEMENT_METHODS_AND_DERIVATIONS.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/SUPPLEMENT_RECONCILIATION_REPORT.md",
+      "path": "supplement_reconciliation_2026-11-01/SUPPLEMENT_RECONCILIATION_REPORT.md",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/VALIDATION.json",
+      "path": "supplement_reconciliation_2026-11-01/VALIDATION.json",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/design_settings.csv",
+      "path": "supplement_reconciliation_2026-11-01/design_settings.csv",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/extraction_summary.json",
+      "path": "supplement_reconciliation_2026-11-01/extraction_summary.json",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/main_pdf_extracted.txt",
+      "path": "supplement_reconciliation_2026-11-01/main_pdf_extracted.txt",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/main_text_edits.json",
+      "path": "supplement_reconciliation_2026-11-01/main_text_edits.json",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/source_snapshot.json",
+      "path": "supplement_reconciliation_2026-11-01/source_snapshot.json",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file supplement_reconciliation_2026-11-01/supplement_comparison_inventory.csv",
+      "path": "supplement_reconciliation_2026-11-01/supplement_comparison_inventory.csv",
+      "context": "RELEASE_MANIFEST.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a1/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a1/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a3/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a3/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "sc_a4/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a4/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CODEX_HANDOFF.md",
+      "path": "CODEX_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "sc_a5/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "sc_a5/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "sc_a2/ARTIFACT_SHA256.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "sc_a2/source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CODEX_HANDOFF.md",
+      "path": "CODEX_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_v2_verification.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CLAUDE_CODE_HANDOFF.md",
+      "path": "CLAUDE_CODE_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "path": "docs/M3_C1_EXACT_TIME_VARYING_G_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "path": "docs/M3_D1_AUTONOMOUS_SAFETY_RACE_THEORY.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "path": "docs/M3_D2_EXACT_AUTONOMOUS_SAFETY_DYNAMICS.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "path": "docs/M3_E2_EXACT_DISCRETE_EXPOSURE_REPLENISHMENT.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "path": "docs/M3_H1_DEPENDENCE_COMMON_MODE_RISK_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "path": "docs/M3_H2A_COMMON_MODE_DEPENDENCE_ARCHITECTURE_AND_AUTHORITY_FREEZE_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_IMPLEMENTATION_REPORT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "path": "docs/M3_H2B_COMMON_MODE_DEPENDENCE_RESULTS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "path": "docs/M3_J3_STOCK_SENSITIVE_EXPOSURE_AND_PERSISTENT_FLOOR_THEORY_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "path": "docs/M3_K1_GENERIC_HAZARD_AND_PARETO_SPECIALIZATION_AUDIT_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "path": "docs/M3_K3A_TIME_DISCRETIZATION_INDEPENDENT_FALSIFICATION_REVIEW_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "path": "docs/M3_K3_TIME_DISCRETIZATION_RATE_COVARIANCE_AND_EVENT_CLOCK_ROBUSTNESS_V1_0.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-09-17_WITH_CITATIONS(1)(1).md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_CLAIM_LEDGER_AND_MANUSCRIPT_ARCHITECTURE_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_PHILOSOPHY_ECOLOGICAL_MAP_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-09-17_POST_M3K3A(1)(1).md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "path": "docs/SURVIVORSHIP_RISK_SCIENCE_SYNTHESIS_2026-10-06_SC_A4.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "path": "docs/SURVIVORSHIP_RISK_WEBAPP_HANDOFF_2026-10-03_RESULTS_FIGURES_DISCUSSION_READY(1).md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a1/SC_A1_HANDOFF.md",
+      "path": "sc_a1/SC_A1_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a2/SC_A2_HANDOFF.md",
+      "path": "sc_a2/SC_A2_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a3/SC_A3_HANDOFF.md",
+      "path": "sc_a3/SC_A3_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a4/SC_A4_HANDOFF.md",
+      "path": "sc_a4/SC_A4_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file sc_a5/SC_A5_HANDOFF.md",
+      "path": "sc_a5/SC_A5_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "retained",
+      "status": "skipped: depends on excluded file CODEX_HANDOFF.md",
+      "path": "CODEX_HANDOFF.md",
+      "context": "manuscript_figure_data/figure5_refinement_source_inventory.json"
+    },
+    {
+      "task": "tables",
+      "status": "skipped: depends on excluded file replication/export_tables.py",
+      "path": "replication/export_tables.py",
+      "context": "Excluded manuscript-dependent production exporter; no replacement is used"
+    }
+  ],
+  "total": 547
+}

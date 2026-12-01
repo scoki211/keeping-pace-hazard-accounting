@@ -1,0 +1,338 @@
+[
+  {
+    "task": "F2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "F2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/F2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 4.327135375002399,
+    "log": "validation/curated_baseline_01/F2.log",
+    "output": "runs/curated_baseline_01/F2"
+  },
+  {
+    "task": "G2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "G2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/G2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 8.100069584004814,
+    "log": "validation/curated_baseline_01/G2.log",
+    "output": "runs/curated_baseline_01/G2"
+  },
+  {
+    "task": "H2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "H2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/H2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.3005506670015166,
+    "log": "validation/curated_baseline_01/H2.log",
+    "output": "runs/curated_baseline_01/H2"
+  },
+  {
+    "task": "I2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "I2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/I2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.1862372909963597,
+    "log": "validation/curated_baseline_01/I2.log",
+    "output": "runs/curated_baseline_01/I2"
+  },
+  {
+    "task": "J2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "J2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/J2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.1293431660014903,
+    "log": "validation/curated_baseline_01/J2.log",
+    "output": "runs/curated_baseline_01/J2"
+  },
+  {
+    "task": "D2-profiles",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "D2-profiles",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/D2-profiles"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.4328130829962902,
+    "log": "validation/curated_baseline_01/D2-profiles.log",
+    "output": "runs/curated_baseline_01/D2-profiles"
+  },
+  {
+    "task": "SC-A1",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "SC-A1",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/SC-A1"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 6.4416994159983005,
+    "log": "validation/curated_baseline_01/SC-A1.log",
+    "output": "runs/curated_baseline_01/SC-A1"
+  },
+  {
+    "task": "SC-A2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "SC-A2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/SC-A2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 7.020170916992356,
+    "log": "validation/curated_baseline_01/SC-A2.log",
+    "output": "runs/curated_baseline_01/SC-A2"
+  },
+  {
+    "task": "SC-A3",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "SC-A3",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/SC-A3"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 5.875953458002186,
+    "log": "validation/curated_baseline_01/SC-A3.log",
+    "output": "runs/curated_baseline_01/SC-A3"
+  },
+  {
+    "task": "SC-A4",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "SC-A4",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/SC-A4"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 6.022913916996913,
+    "log": "validation/curated_baseline_01/SC-A4.log",
+    "output": "runs/curated_baseline_01/SC-A4"
+  },
+  {
+    "task": "SC-A5",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "SC-A5",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/SC-A5"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 7.961680833002902,
+    "log": "validation/curated_baseline_01/SC-A5.log",
+    "output": "runs/curated_baseline_01/SC-A5"
+  },
+  {
+    "task": "figure-paths",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure-paths",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure-paths"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.551662124998984,
+    "log": "validation/curated_baseline_01/figure-paths.log",
+    "output": "runs/curated_baseline_01/figure-paths"
+  },
+  {
+    "task": "section34",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "section34",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/section34"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.219194500008598,
+    "log": "validation/curated_baseline_01/section34.log",
+    "output": "runs/curated_baseline_01/section34"
+  },
+  {
+    "task": "figure1",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure1",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure1"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.0335663330042735,
+    "log": "validation/curated_baseline_01/figure1.log",
+    "output": "runs/curated_baseline_01/figure1"
+  },
+  {
+    "task": "figure2",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure2",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure2"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 33.711433000004035,
+    "log": "validation/curated_baseline_01/figure2.log",
+    "output": "runs/curated_baseline_01/figure2"
+  },
+  {
+    "task": "figure3",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure3",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure3"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 15.603027459001169,
+    "log": "validation/curated_baseline_01/figure3.log",
+    "output": "runs/curated_baseline_01/figure3"
+  },
+  {
+    "task": "figure4",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure4",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure4"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 15.121281667001313,
+    "log": "validation/curated_baseline_01/figure4.log",
+    "output": "runs/curated_baseline_01/figure4"
+  },
+  {
+    "task": "figure5",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure5",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure5"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 16.257047167004202,
+    "log": "validation/curated_baseline_01/figure5.log",
+    "output": "runs/curated_baseline_01/figure5"
+  },
+  {
+    "task": "figure6",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "figure6",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/figure6"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 14.919719416997395,
+    "log": "validation/curated_baseline_01/figure6.log",
+    "output": "runs/curated_baseline_01/figure6"
+  },
+  {
+    "task": "retained",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "retained",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/retained"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 3.7554718750034226,
+    "log": "validation/curated_baseline_01/retained.log",
+    "output": "runs/curated_baseline_01/retained"
+  },
+  {
+    "task": "tables",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "tables",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_baseline_01/tables"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 1.0418460830114782,
+    "log": "validation/curated_baseline_01/tables.log",
+    "output": "runs/curated_baseline_01/tables"
+  }
+]

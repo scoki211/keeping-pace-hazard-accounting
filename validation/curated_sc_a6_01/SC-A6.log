@@ -1,0 +1,278 @@
+Required reproduction gate PASS
+B1--B4 complete
+C1 complete
+/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_sc_a6_01/SC-A6/workspace/exposure_intensity.py:276: RuntimeWarning: invalid value encountered in scalar subtract
+  step_lam[i] = cumulative - previous
+C2 complete
+Matplotlib is building the font cache; this may take a moment.
+Memo and draft figure complete
+{
+  "B": {
+    "B1": {
+      "trajectories": 720,
+      "endpoints": 2880,
+      "comparisons": 2880
+    },
+    "B2": {
+      "rows": 36
+    },
+    "B3": {
+      "rows": 8
+    },
+    "B4": {
+      "retained_records": 504,
+      "comparison_groups": 168,
+      "strict_reversals": 0,
+      "null_to_benefit": 12
+    }
+  },
+  "C1": {
+    "path_rows": 5040,
+    "profile_endpoint_rows": 20160,
+    "delay_rows": 240,
+    "figure_rows": 1920,
+    "phase_changes": 0,
+    "delay_censored_rows": 24
+  },
+  "C2": {
+    "binary_rows": 756,
+    "graded_rows": 168,
+    "delay_rows": 528,
+    "max_stock": 762769492360806528,
+    "guard_active": false,
+    "guard_limited_delay_rows": 48
+  },
+  "report": {
+    "unresolved": 54,
+    "endpoint_label_changes": 1073,
+    "strict_reversals": 229,
+    "prediction_rows": 12
+  },
+  "status": "PASS",
+  "python": "3.12.13 | packaged by conda-forge | (main, Aug 11 2026, 10:25:41) [Clang 19.1.7 ]",
+  "executable": "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+  "implementation_commit": "fbd38d10403bbd2790db9d1dd4e84c97fdce725b",
+  "elapsed_seconds": 162.12389987499046,
+  "peak_RSS_MiB": 257.15625,
+  "scientific_randomness": false,
+  "exploratory_runs": 0
+}
+{
+  "status": "PASS",
+  "stable_probability_checks": 26168,
+  "max_stock": 1137918367311135744,
+  "probability_rounding_nulls_P10": 8,
+  "predictions": {
+    "P1": "supported",
+    "P2": "partly supported",
+    "P3": "supported",
+    "P4": "partly supported",
+    "P5": "supported",
+    "P6": "supported",
+    "P7": "supported",
+    "P8": "supported",
+    "P9": "partly supported",
+    "P10": "supported",
+    "P11": "partly supported",
+    "P12": "supported"
+  }
+}
+Reproduction gate PASS before corrected C1
+Corrected C1 complete
+test_aggregate_per_step_envelope (sc_a6.test_numerics.Numerics.test_aggregate_per_step_envelope) ... ok
+test_all_exposure_variant_baselines_equal (sc_a6.test_numerics.Numerics.test_all_exposure_variant_baselines_equal) ... ok
+test_destination_allocation_closure (sc_a6.test_numerics.Numerics.test_destination_allocation_closure) ... ok
+test_graded_c2_exposure_earned_stock (sc_a6.test_numerics.Numerics.test_graded_c2_exposure_earned_stock) ... ok
+test_guard_limit_before_cap (sc_a6.test_numerics.Numerics.test_guard_limit_before_cap) ... ok
+test_joint_law_one_unit (sc_a6.test_numerics.Numerics.test_joint_law_one_unit) ... ok
+test_overlapping_bounds_unresolved (sc_a6.test_numerics.Numerics.test_overlapping_bounds_unresolved) ... ok
+test_pure_exponential_equality (sc_a6.test_numerics.Numerics.test_pure_exponential_equality) ... ok
+test_same_danger_distinct_destination (sc_a6.test_numerics.Numerics.test_same_danger_distinct_destination) ... ok
+test_terminal_common_independent_decimal_series (sc_a6.test_numerics.Numerics.test_terminal_common_independent_decimal_series) ... ok
+test_all_variant_baseline_counts_through_delay_horizon (sc_a6.test_correction.Correction.test_all_variant_baseline_counts_through_delay_horizon) ... ok
+test_divergent_probability_identity (sc_a6.test_correction.Correction.test_divergent_probability_identity) ... ok
+test_prescribed_equalities_remain_exact (sc_a6.test_correction.Correction.test_prescribed_equalities_remain_exact) ... ok
+test_stable_probability_difference_against_decimal (sc_a6.test_correction.Correction.test_stable_probability_difference_against_decimal) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.615s
+
+OK
+{
+  "status": "PASS",
+  "C1": {
+    "path_rows": 5040,
+    "profile_endpoint_rows": 20160,
+    "delay_rows": 432,
+    "figure_rows": 1920,
+    "phase_changes": 0,
+    "delay_censored_rows": 72
+  },
+  "report": {
+    "unresolved": 54,
+    "endpoint_label_changes": 1073,
+    "strict_reversals": 229,
+    "prediction_rows": 12
+  }
+}
+Figure 5 rendered and geometry checked
+Figure 6 rendered and geometry checked
+Figure S1 rendered and geometry checked
+Figure S2 rendered and geometry checked
+Figure S3 rendered and geometry checked
+Figure S4 rendered and geometry checked
+{
+  "status": "PASS",
+  "protected_inputs": 56,
+  "figure_count": 6,
+  "table_counts": {
+    "Table5": 8,
+    "sensitivity": 192,
+    "delay": 480,
+    "endpoint": {
+      "grouped_rows": 22,
+      "strict_C1_reversals": 229,
+      "strict_B1_reversals": 0
+    }
+  },
+  "checks": {
+    "status": "PASS",
+    "headline_checks": [
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V0",
+        "arm": "combined_s0",
+        "actual": -0.3294583888211261,
+        "rounded": -0.329,
+        "status": "PASS"
+      },
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V0",
+        "arm": "capability_only_s0",
+        "actual": -0.1936184450382873,
+        "rounded": -0.194,
+        "status": "PASS"
+      },
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V1",
+        "arm": "capability_only_s0",
+        "actual": 0.0010045990998896119,
+        "rounded": 0.001,
+        "status": "PASS"
+      },
+      {
+        "quantity": "C1 terminal change pp",
+        "variant": "V2",
+        "arm": "capability_only_s0",
+        "actual": 0.21798259542506146,
+        "rounded": 0.218,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Graded gate combined pause change pp",
+        "actual": "-12.435167681012468",
+        "rounded": -12.4,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Reach absolute probability pp",
+        "capability": "fixed_at_creation",
+        "uptake": 0,
+        "actual": "2.6316232640266914",
+        "rounded": 2.63,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Reach absolute probability pp",
+        "capability": "global",
+        "uptake": 0,
+        "actual": "61.6826210921243",
+        "rounded": 61.68,
+        "status": "PASS"
+      },
+      {
+        "quantity": "Reach absolute probability pp",
+        "capability": "fixed_at_creation",
+        "uptake": 1,
+        "actual": "0.8882608281137436",
+        "rounded": 0.89,
+        "status": "PASS"
+      }
+    ],
+    "C1_memo_value_bindings": 48,
+    "allocations": {
+      "6": {
+        "cells": 60,
+        "max_residual": 0.0
+      },
+      "S1": {
+        "cells": 24,
+        "max_residual": 1.3877787807814457e-17
+      },
+      "S2": {
+        "cells": 48,
+        "max_residual": 2.8421709430404007e-13
+      }
+    },
+    "S1_retained_SC_A4_SC_A5_bindings": 48,
+    "plotted_row_counts": {
+      "5": 108,
+      "6": 180,
+      "S1": 72,
+      "S2": 144,
+      "S3": 240,
+      "S4": 8
+    },
+    "map_hatching": {
+      "null": 12
+    },
+    "maximum_Figure5C_probability_interval_width_pp": 8.950809293750694e-08,
+    "C1_strict_endpoint_comparisons": 229,
+    "B1_strict_reversals": 0,
+    "vector_pdfs": [
+      "Figure_5.pdf",
+      "Figure_6.pdf",
+      "Figure_S1.pdf",
+      "Figure_S2.pdf",
+      "Figure_S3.pdf",
+      "Figure_S4.pdf"
+    ],
+    "presentation": {
+      "vector_svgs": [
+        "Figure_5.svg",
+        "Figure_6.svg",
+        "Figure_S1.svg",
+        "Figure_S2.svg",
+        "Figure_S3.svg",
+        "Figure_S4.svg"
+      ],
+      "corrected_safety_axis_counts": {
+        "5": 2,
+        "6": 6,
+        "S3": 8
+      },
+      "colour_ticks_pp": [
+        -100,
+        -10,
+        -1,
+        -0.05,
+        0,
+        0.05,
+        1,
+        10,
+        100
+      ],
+      "colour_norm_symmetric": true,
+      "high_probability_changes_not_clipped": true,
+      "small_hazard_ticks_symmetric": true,
+      "leading_zeros_retained": true,
+      "Figure5_minimum_label_side_padding_pt": 2.6574803149606314
+    },
+    "all_scripts_ascii": true,
+    "new_trajectories": 0,
+    "new_parameters": 0,
+    "new_bounds": 0
+  }
+}

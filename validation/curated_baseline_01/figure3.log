@@ -1,0 +1,149 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "profiles": {
+    "pause": {
+      "closed_steps": [
+        38,
+        40,
+        43,
+        46,
+        49,
+        52,
+        56,
+        62,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "retained_closed_steps": [
+        38,
+        40,
+        43,
+        46,
+        49,
+        52,
+        56,
+        62,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "extra_closed_steps": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "S400": 0.8593335806742246,
+      "requested_S400": 0.859334
+    },
+    "slowdown_0_5": {
+      "closed_steps": [
+        38,
+        40,
+        43,
+        46,
+        49,
+        52,
+        56,
+        62
+      ],
+      "retained_closed_steps": [
+        38,
+        40,
+        43,
+        46,
+        49,
+        52,
+        56,
+        62
+      ],
+      "extra_closed_steps": [],
+      "S400": 0.8568647227113875,
+      "requested_S400": 0.856865
+    },
+    "slowdown_0_75": {
+      "closed_steps": [
+        38,
+        40,
+        43,
+        46,
+        49,
+        52,
+        56,
+        62
+      ],
+      "retained_closed_steps": [
+        38,
+        40,
+        43,
+        46,
+        49,
+        52,
+        56,
+        62
+      ],
+      "extra_closed_steps": [],
+      "S400": 0.855494613172665,
+      "requested_S400": 0.855495
+    }
+  },
+  "allocation": {
+    "symmetric_danger": -0.0662614825028858,
+    "symmetric_exposure": -0.0025252007815716924,
+    "source_delta_Lambda": -0.0687866832844575
+  },
+  "mismatches": [],
+  "verified_before_plotting": true
+}
+{
+  "canvas_pixels": [
+    720,
+    590
+  ],
+  "text_outside_canvas": [],
+  "png_pixels": [
+    4320,
+    3540
+  ],
+  "png_dpi": [
+    599.9988,
+    599.9988
+  ],
+  "svg_text_objects": 72,
+  "svg_total_elements": 659,
+  "source_ascii": true,
+  "existing_series_unchanged": true,
+  "existing_panel_dimensions_unchanged": true,
+  "new_scientific_trajectories": 0,
+  "mismatches": []
+}

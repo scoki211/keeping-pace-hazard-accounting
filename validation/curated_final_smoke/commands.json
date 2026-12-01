@@ -1,0 +1,18 @@
+[
+  {
+    "task": "retained",
+    "command": [
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/.venv/bin/python",
+      "-B",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/replication/curated_replay.py",
+      "--task",
+      "retained",
+      "--output",
+      "/Users/scoki64p/PycharmProjects/ExRisk-release/runs/curated_final_smoke/retained"
+    ],
+    "exit_status": 0,
+    "elapsed_seconds": 4.539489999995567,
+    "log": "validation/curated_final_smoke/retained.log",
+    "output": "runs/curated_final_smoke/retained"
+  }
+]

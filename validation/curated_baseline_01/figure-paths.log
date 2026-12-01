@@ -1,0 +1,10 @@
+{
+  "rows": {
+    "F2": 4800,
+    "H2": 7200
+  },
+  "fields_compared": 148,
+  "mismatches": 0,
+  "max_abs_discrepancy": 0.0,
+  "outcome": "passed"
+}
