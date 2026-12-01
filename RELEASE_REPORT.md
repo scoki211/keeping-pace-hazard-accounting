@@ -1,3 +1,185 @@
+# Release report: version 3 curation preflight
+
+Date: 2026-12-02 (Pacific/Auckland). Status: stopped before the curated baseline commit under version 3 Section 1.5.3. The seven imported SC-A6 commits and the existing report commit are retained. No scientific code, preservation record or original release file was changed.
+
+## Specification commit
+
+**SPECIFICATION COMMIT IN THIS REPOSITORY: `4636080be6bf897c6357d428eba0ad03495006e7`.**
+
+Author date: 2026-11-16T19:47:37+13:00. Original hash: `97801a09bf3a7b5e840271533388ce7841642436`. The imported history was not redone. The complete graph remains the seven filtered SC-A6 commits, version 2 report commit `edcb55ef12eeda3c08e55d3a4afe013a4390c3d3`, and the current report-only update. No baseline or adapter commit has been added.
+
+## Curation completed in staging
+
+The original release directory was read only. A separate staging copy was prepared at `/private/tmp/sc-a6-release-v3.vdCKTi/curated_baseline`. Every included file is byte-identical to its source. All 415 original manifest entries match their recorded SHA-256 values.
+
+| Reconciliation | Count |
+|---|---:|
+| Full original release files | 504 |
+| Included original files | 442 |
+| Excluded original files | 62 |
+| Included within original manifest | 354 |
+| Excluded within original manifest | 61 |
+| Original files outside manifest coverage | 89 |
+| Included outside original manifest | 88 |
+| Excluded outside original manifest | 1 |
+
+Included and excluded sets are disjoint and their union equals all 504 original files. Equivalently, 354 included manifested files + 61 excluded manifested files + 89 originally unmanifested files = 504. The staged generated curation manifests are additional files and are not counted as original baseline files.
+
+- [EXCLUDED_FILES.json](/private/tmp/sc-a6-release-v3.vdCKTi/curated_baseline/EXCLUDED_FILES.json) records every excluded path, original SHA-256, byte size and specified reason.
+- [CURATED_MANIFEST.json](/private/tmp/sc-a6-release-v3.vdCKTi/curated_baseline/CURATED_MANIFEST.json) records all 442 included original files and their hashes; its generated curation manifests are excluded from self hashing.
+- The original RELEASE_MANIFEST.json and REPLICATION_MANIFEST.json are retained unchanged as historical records in staging.
+- Neither the staged baseline nor the two curation manifests have been committed to the release repository because the pre-commit checks have not all passed.
+
+### Conditional decisions
+
+| Path | Decision and reason |
+|---|---|
+| `sc_a5/close_review.py` | kept: The output is included in figure3_v2_validation.json and figure5_v2_verification.json preservation inputs. The script itself is also hashed by figure validation. |
+| `manuscript_figure_data/close_figure5.py` | kept: The output is included in figure5_v2_verification.json and figure5_refinement_ARTIFACT_SHA256.json preservation inputs. |
+| `validation/MILESTONE_MANIFEST.json` | kept: Parsed JSON contains artifact paths, SHA-256 values, byte sizes and a kind field; no document text. |
+
+The two closure scripts have outputs used as validation preservation inputs; therefore the condition for removing packaging-only scripts is not satisfied. Their retained files and the retained outputs were not edited. The milestone manifest was parsed structurally and contains only its kind label and artifact path/hash/size records.
+
+### Content and dependency checks
+
+- Required staged T1 and T2 searches: zero hits, including recursive ZIP scanning.
+- Existing release history T1 and T2 searches: zero hits across all 156 distinct committed blobs, including recursive ZIP members.
+- T3-T5 reference lines in the 442 staged original files: 62; permitted and left unchanged. Every location is listed below.
+- All 11 SC-A6 dependency modules are present at their expected paths and have exactly the SHA-256 recorded in the first port report. All are enumerated in CURATION_AUDIT.json.
+
+### Every permitted T3-T5 staging hit
+
+| Path | Line | Pattern |
+|---|---:|---|
+| `RELEASE_MANIFEST.json` | 20 | T4 |
+| `RELEASE_MANIFEST.json` | 27 | T5 |
+| `REPLICATION_MANIFEST.json` | 30 | T4 |
+| `REPLICATION_MANIFEST.json` | 32 | T4 |
+| `REPLICATION_MANIFEST.json` | 43 | T5 |
+| `REPLICATION_MANIFEST.json` | 45 | T5 |
+| `manuscript_figure_data/FIGURE3_DATA_AND_PLOT_REPORT.md` | 14 | T4 |
+| `manuscript_figure_data/close_figure5.py` | 19 | T5 |
+| `manuscript_figure_data/close_figure5.py` | 31 | T5 |
+| `manuscript_figure_data/close_figure5.py` | 47 | T5 |
+| `manuscript_figure_data/figure5_ARTIFACT_SHA256.json` | 23 | T4 |
+| `manuscript_figure_data/figure5_ARTIFACT_SHA256.json` | 1384 | T5 |
+| `manuscript_figure_data/figure5_refinement_ARTIFACT_SHA256.json` | 14 | T4 |
+| `manuscript_figure_data/figure5_refinement_ARTIFACT_SHA256.json` | 1329 | T5 |
+| `manuscript_figure_data/figure5_refinement_source_inventory.json` | 14 | T4 |
+| `manuscript_figure_data/figure5_refinement_source_inventory.json` | 1310 | T5 |
+| `manuscript_figure_data/figure5_source_inventory.json` | 22 | T4 |
+| `manuscript_figure_data/figure5_v2_verification.json` | 129 | T4 |
+| `manuscript_figure_data/figure5_v2_verification.json` | 1424 | T5 |
+| `provenance/COPIED_FILES.json` | 3 | T4 |
+| `provenance/COPIED_FILES.json` | 5 | T4 |
+| `provenance/COPIED_FILES.json` | 15 | T5 |
+| `provenance/COPIED_FILES.json` | 17 | T5 |
+| `provenance/EXECUTION_ENVIRONMENTS.csv` | 7 | T4 |
+| `provenance/FILE_DEPENDENCIES.json` | 475 | T5 |
+| `provenance/FILE_DEPENDENCIES.json` | 482 | T5 |
+| `provenance/FILE_DEPENDENCIES.json` | 503 | T5 |
+| `provenance/FILE_DEPENDENCIES.json` | 2764 | T5 |
+| `provenance/FILE_DEPENDENCIES.json` | 2771 | T5 |
+| `provenance/HISTORICAL_GATE_DEPENDENCIES.json` | 94 | T4 |
+| `provenance/HISTORICAL_GATE_DEPENDENCIES.json` | 346 | T4 |
+| `provenance/HISTORICAL_GATE_DEPENDENCIES.json` | 856 | T4 |
+| `provenance/HISTORICAL_GATE_DEPENDENCIES.json` | 1618 | T4 |
+| `provenance/HISTORICAL_GATE_DEPENDENCIES.json` | 2548 | T4 |
+| `provenance/packaging_snapshot_2026-11-03/ENVIRONMENT_AUDIT.md` | 14 | T4 |
+| `sc_a1/DESIGN.md` | 3 | T4 |
+| `sc_a1/source_inventory.json` | 70 | T4 |
+| `sc_a2/DESIGN.md` | 7 | T4 |
+| `sc_a2/source_inventory.json` | 10 | T4 |
+| `sc_a3/DESIGN.md` | 7 | T4 |
+| `sc_a3/source_inventory.json` | 10 | T4 |
+| `sc_a4/source_inventory.json` | 10 | T4 |
+| `sc_a5/ARTIFACT_SHA256.json` | 28 | T4 |
+| `sc_a5/ARTIFACT_SHA256.json` | 1077 | T5 |
+| `sc_a5/DESIGN.md` | 44 | T4, T5 |
+| `sc_a5/REVIEW_REPORT.md` | 198 | T5 |
+| `sc_a5/REVIEW_REPORT.md` | 202 | T4, T5 |
+| `sc_a5/close_review.py` | 36 | T5 |
+| `sc_a5/close_review.py` | 75 | T5 |
+| `sc_a5/source_inventory.json` | 14 | T4 |
+| `validation/PRESERVATION_CHECK.json` | 7 | T4 |
+| `validation/PRESERVATION_CHECK.json` | 11 | T5 |
+| `validation/baseline_REPLICATION_MANIFEST.json` | 30 | T4 |
+| `validation/baseline_REPLICATION_MANIFEST.json` | 32 | T4 |
+| `validation/baseline_REPLICATION_MANIFEST.json` | 43 | T5 |
+| `validation/baseline_REPLICATION_MANIFEST.json` | 45 | T5 |
+| `validation/pre_approval_release_manifest.json` | 19 | T4 |
+| `validation/pre_approval_release_manifest.json` | 26 | T5 |
+| `validation/release_source_inventory.json` | 11 | T4 |
+| `validation/release_source_inventory.json` | 15 | T4 |
+| `validation/release_source_inventory.json` | 19 | T5 |
+| `validation/release_source_inventory.json` | 23 | T5 |
+
+## Stop: non-validation read of excluded sources
+
+`replication/export_tables.py:28` reads `sc_a5/Manuscript_draft/main.tex` and `sc_a5/Manuscript_draft/supplement.tex`. This is an actual `.read_text()` call in a production exporter, not a preservation check or a reference string. `replication/standalone.py:74` invokes it for the tables route.
+
+The exporter writes manuscript table environments and their index, then produces retained scalar CSV selections: main_table_4_values.csv, main_table_5_values.csv, supplement_remediation_retained_rows.csv and supplement_remediation_qualification.csv. An exception before the CSV portion prevents those products from being written.
+
+Version 3 Section 1.5.3 states: "Any other hit: stop and report." The Section 2.2 exception permits skipping validation checks; it does not authorize skipping production table export. Therefore no baseline commit, environment recreation or model execution followed this finding.
+
+### Other reads and references reviewed
+
+| Script | Line | Classification |
+|---|---:|---|
+| `replication/compare_release.py` | 46 | Read of the same excluded manuscript sources for exact table-environment validation; may be skipped under Section 2.2. |
+| `replication/verify_retained.py` | 96 | Read of excluded reconciliation/MANUSCRIPT_SOURCE_CENSUS.csv through table(); may be skipped under Section 2.2. |
+| `sc_a5/close_review.py` | 75 | Handoff file appended to closing hash manifest; preservation-only audit. |
+| `manuscript_figure_data/close_figure5.py` | 19 | Historical Git read of excluded handoff; lines 31 and 47 also hash that path for closing validation. |
+| `replication/standalone.py` | 21 | Manifest-driven input hashing includes excluded RELEASE_MANIFEST entries. |
+| `replication/verify_retained.py` | 28 | Historical REPLICATION_MANIFEST entry hashing includes excluded paths. |
+| `sc_a1/pilot.py` | 197 | source_inventory sources/local_preservation guard includes excluded paths. |
+| `sc_a2/pilot.py` | 58 | source_inventory guard and historical SC-A1 artifact hash guard include excluded paths (line 61). |
+| `sc_a3/pilot.py` | 42 | source_inventory guard and historical artifact hash guards include excluded paths (line 45). |
+| `sc_a4/core.py` | 24 | source_inventory guard and historical artifact hash guards include excluded paths (line 27). |
+| `sc_a5/validate_derived.py` | 32 | source_inventory protected-input hashing includes excluded paths. |
+| `replication/standalone.py` | 21 | Manifest-driven input hashing includes excluded RELEASE_MANIFEST entries. |
+| `replication/verify_retained.py` | 23 | Historical REPLICATION_MANIFEST entry hashing includes excluded paths. |
+| `sc_a1/pilot.py` | 197 | source_inventory sources/local_preservation guard includes excluded paths. |
+| `sc_a2/pilot.py` | 58 | source_inventory guard and historical SC-A1 artifact hash guard include excluded paths (line 61). |
+| `sc_a3/pilot.py` | 42 | source_inventory guard and historical artifact hash guards include excluded paths (line 45). |
+| `sc_a4/core.py` | 24 | source_inventory guard and historical artifact hash guards include excluded paths (line 27). |
+| `sc_a5/validate_derived.py` | 26 | source_inventory protected-input hashing includes excluded paths. |
+| `sc_a5/common.py` | 54 | SC-A5 protected-input preservation hash check includes excluded paths. |
+| `manuscript_figure_data/build_figure5_data.py` | 36 | Protected-input hash check from Figure 5 source inventory includes excluded paths. |
+| `manuscript_figure_data/validate_figure5.py` | 107 | Protected earlier-file hash check includes excluded paths. |
+| `manuscript_figure_data/figure5_capability_safety_exposure_v2.py` | 239 | Frozen protected-input checksum loop includes excluded paths. |
+| `replication/render_original_figures.py` | 41 | Historical Figure 5 preservation dependency materialization includes excluded paths; this preservation route must not reconstruct excluded documents. |
+| `replication/replay_profiles_complete.py` | 38 | Historical preservation requirements aggregate excluded paths from frozen inventories; excluded document recovery must not be used. |
+
+`manuscript_figure_data/build_figure3_data.py:25-26` contains two excluded documentation paths, but uses them only as source_report strings in emitted CSV rows (lines 98 and 176). They are permitted references, not reads. `sc_a5/close_review.py:36` mentions the handoff path only in Git-status filtering. The closure script hash reads are preservation validation, not scientific inputs.
+
+All retained scripts were parsed and their excluded-path literal candidates inspected. Manifest-driven preservation reads were also reviewed; the audit enumerates every excluded-path occurrence within retained JSON inventories, including nested records. These validation guards require explicit skipped-check receipts under Section 2.2 when execution becomes possible. No excluded document will be reconstructed for them.
+
+## Additional conflict: manuscript excerpts in an explicitly kept file
+
+`provenance/MANUSCRIPT_WORDING_PROPOSALS.json` is retained by Section 1.3 (the rest of provenance), but the `old` fields of both records are verbatim excerpts from the original manuscript source. Exact string membership in the original source was checked for both. The text itself is not copied into this report; the audit records record indices, source paths and excerpt hashes.
+
+The required T1/T2 search does not detect these excerpts. Consequently, passing that search does not establish the broader no-manuscript-content rule. This file has been left only in staging, and no content from it has entered a new release commit. A decision to exclude this additional file is needed to reconcile the explicit keep list with the excluded-content rule.
+
+## Smallest decision needed to continue
+
+1. Authorize skipping the manuscript-TeX export portion while retaining the four scientific scalar CSV exports, through a separate adapter commit. The two TeX comparison checks may then be recorded as skipped under Section 2.2.
+2. Authorize excluding `provenance/MANUSCRIPT_WORDING_PROPOSALS.json` as a manuscript text extract. Its source hash and size would be added to EXCLUDED_FILES.json, and the curated manifest and counts updated.
+
+These changes would preserve all scientific code, parameters, configurations, grids, bounds, retained numerical outputs and historical manifests. The source exporters would remain unchanged; any authorized wrapper would be separate and reported. They have not been implemented pending the required decision.
+
+## Reruns, figures and anonymization
+
+Environment recreation, the earlier 63-CSV/284087-row validation, SC-A6 Section 6 checks, corrected C1 and other prescribed components, output comparisons, figure regeneration, README completion, full-repository manifest and anonymized export remain pending. No exact-reproduction, plotted-value agreement or zero-identifier-hit claim is made.
+
+Both existing repositories and the source release directory remain unchanged. No push or publication was performed. The new report-only commit uses Jack Scott <jack.scott@otago.ac.nz> as author and committer, with the matching Signed-off-by trailer; no cryptographic signature is claimed.
+
+Full curation evidence is retained in [CURATION_AUDIT.json](/private/tmp/sc-a6-release-v3.vdCKTi/CURATION_AUDIT.json). The audit code and staging manifests are in the same temporary work directory.
+
+## Previous version 2 report (historical record)
+
+The following report documents the earlier gate. Its baseline findings are superseded by the version 3 staging work above.
+
 # Release report: baseline exclusion gate failed
 
 Date: 2026-12-02 (Pacific/Auckland). Specification: release repository version 2. Status: stopped at Section 2.2. The seven-commit SC-A6 root history was installed successfully; the release baseline was not imported.
