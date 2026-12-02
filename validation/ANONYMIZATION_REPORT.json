@@ -2,7 +2,7 @@
   "status": "PASS",
   "source_files": 598,
   "altered_files": [
-    "RELEASE_REPORT.md",
+    "validation/RELEASE_ASSEMBLY_REPORT.md",
     "REPLICATION_MANIFEST.json",
     "REPOSITORY_MANIFEST.json",
     "manuscript_figure_data/FIGURE3_DATA_AND_PLOT_REPORT.md",
@@ -66,7 +66,7 @@
     "validation/release_source_inventory.json"
   ],
   "changed_locations": {
-    "RELEASE_REPORT.md": {
+    "validation/RELEASE_ASSEMBLY_REPORT.md": {
       "before_sha256": "55f5f7a91e9d2db67b039612706b3c8ac7ac7e1eefcab8efda3a91a7e7f386b1",
       "after_sha256": "7bb6139b11713d6b33c6398e2e4ce198ffb81afe443598184f18bc06990905c9",
       "kind": "file"
@@ -550,7 +550,7 @@
     }
   ],
   "historical_hashes_invalidated": [
-    "RELEASE_REPORT.md",
+    "validation/RELEASE_ASSEMBLY_REPORT.md",
     "REPLICATION_MANIFEST.json",
     "REPOSITORY_MANIFEST.json",
     "manuscript_figure_data/FIGURE3_DATA_AND_PLOT_REPORT.md",

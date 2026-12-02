@@ -8279,7 +8279,7 @@
       "locations": [
         {
           "commit": "edcb55ef12eeda3c08e55d3a4afe013a4390c3d3",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         }
       ]
     },
@@ -8288,35 +8288,35 @@
       "locations": [
         {
           "commit": "d8ab3f4647e05744aa1aaef3cd6cc8758df4fc2f",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "3748625fe0028377c8a0c928c3e8a268f944c018",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "21a6040a36c85f65947f7d9959217b19ca67f308",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "fbd38d10403bbd2790db9d1dd4e84c97fdce725b",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "d4d5b7545f0406f3de7bc1ce6332ca4d8e28e5ed",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "d7d4eadbed0af49c44c7ed55119b5f94232aef40",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "2c97e40c3c91522753f55c15a202a1b8b2624ed5",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         },
         {
           "commit": "fbeed4fe173b3a0405e7b3537a4f528729caede4",
-          "path": "RELEASE_REPORT.md"
+          "path": "validation/RELEASE_ASSEMBLY_REPORT.md"
         }
       ]
     },
@@ -22901,5 +22901,5 @@
       "bytes": 5092435
     }
   ],
-  "scope": "Every historical blob through recorded commit and current package payloads; this generated audit is not recursively embedded in itself."
+  "scope": "Every historical blob through recorded commit and current package payloads; this generated audit is not recursively embedded in itself. Report-path references are normalized to the current repository layout; recorded hashes and commit IDs remain historical."
 }

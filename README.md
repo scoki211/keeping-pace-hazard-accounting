@@ -179,7 +179,7 @@ V1 and V2 decimal rates are converted exactly before binary64 evaluation
 
 ## Review export and current evidence
 
-[RELEASE_REPORT.md](RELEASE_REPORT.md) records the complete graph, adapters,
+[validation/RELEASE_ASSEMBLY_REPORT.md](validation/RELEASE_ASSEMBLY_REPORT.md) records the complete graph, adapters,
 curation, reruns, figures, metadata differences and remaining limitations.
 The separate `ExRisk-release_anon/` review export contains no Git directory.
 Its own anonymization report lists changed files and checks. The full identifying

@@ -10,10 +10,10 @@
     },
     {
       "path": ".gitignore",
-      "sha256": "dc5b5a07544c86dfb04c29c562c4c43a18742e6c125ca27f2b818822610bfbba",
-      "bytes": 57,
+      "sha256": "07303fce6d807c53a574fa45c93dfa5af9ea855bec05cd6d05eebd8e1224fd11",
+      "bytes": 72,
       "baseline_sha256": "dc5b5a07544c86dfb04c29c562c4c43a18742e6c125ca27f2b818822610bfbba",
-      "role": "unchanged curated baseline"
+      "role": "requested release documentation"
     },
     {
       "path": ".vscode/settings.json",
@@ -21,12 +21,6 @@
       "bytes": 132,
       "baseline_sha256": "fb68765dabb197cac60376c803ac61894961b835ca8760705eb89a09e2177551",
       "role": "unchanged curated baseline"
-    },
-    {
-      "path": "ANON_TERMS.txt",
-      "sha256": "9890c67c68491c41651890ab0cd1d3bca3201b76c71dce7adc53d3b4d5d07bb3",
-      "bytes": 44660,
-      "role": "SC-A6 history or release packaging/verification"
     },
     {
       "path": "CURATED_MANIFEST.json",
@@ -63,8 +57,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "77549e311a821b43abcb2919d2aa11f334b6182a552c8f953f900c9e35e394cc",
-      "bytes": 11964,
+      "sha256": "8ae70a57d4b1a3786ba3198d7a123f83dedfcd279edd9ff94341535a30d64e3e",
+      "bytes": 12004,
       "baseline_sha256": "7ee0211f9862e7890f58435a9bc62cec6015f589449069fbfc72cf848a6fba54",
       "role": "requested release documentation"
     },
@@ -74,12 +68,6 @@
       "bytes": 113505,
       "baseline_sha256": "fb4df20b05bacbc679a1d562d266ba7857e07a3e043d5ce99877613b0798225e",
       "role": "unchanged curated baseline"
-    },
-    {
-      "path": "RELEASE_REPORT.md",
-      "sha256": "55f5f7a91e9d2db67b039612706b3c8ac7ac7e1eefcab8efda3a91a7e7f386b1",
-      "bytes": 11058,
-      "role": "SC-A6 history or release packaging/verification"
     },
     {
       "path": "REPLICATION_MANIFEST.json",
@@ -3226,8 +3214,8 @@
     },
     {
       "path": "validation/ANONYMIZATION_REPORT.json",
-      "sha256": "9040923e3bee81d834f82937e254b60ba50078730b663e1aee282032dd6e9415",
-      "bytes": 28398,
+      "sha256": "fb698272ea3933f408faff5c010832d336ae243de4fab8683ed09cfd46b21bf2",
+      "bytes": 28458,
       "role": "SC-A6 history or release packaging/verification"
     },
     {
@@ -3399,9 +3387,15 @@
       "role": "unchanged curated baseline"
     },
     {
+      "path": "validation/RELEASE_ASSEMBLY_REPORT.md",
+      "sha256": "55f5f7a91e9d2db67b039612706b3c8ac7ac7e1eefcab8efda3a91a7e7f386b1",
+      "bytes": 11058,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
       "path": "validation/RELEASE_HISTORY_AUDIT.json",
-      "sha256": "569bb13e5fe1ca3cfdc5d0f2f0bfb38d75e76db47f618982c81d2576980c3e9f",
-      "bytes": 725912,
+      "sha256": "4a8d3882df1b564f8c17ac732ca789e21a025708507831554e340a9585e4e5bf",
+      "bytes": 726214,
       "role": "SC-A6 history or release packaging/verification"
     },
     {
