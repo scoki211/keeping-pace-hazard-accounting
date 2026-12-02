@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "source_checks": {
+    "source_files": 99,
+    "local_files": 7,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS"
+  },
+  "config_SHA256": "e8d7a3de3245f1b7616e386ce19d3cde15496ec956abdb23420ab9d335c0f6de",
+  "implementation_lock": "0c8faf72d85b89d35ef915ad240fa4723ec04133",
+  "paths": 84,
+  "path_rows": 33600,
+  "endpoint_rows": 84,
+  "decompositions": 72,
+  "decomposition_step_rows": 28800,
+  "contrasts": 36,
+  "stock_matches": 42,
+  "predictions": 72,
+  "SC_A2_bitwise_recovered_path_rows": 16800,
+  "max_native_F_error": 3.400058012914542e-16,
+  "max_prior_decomposition_error": 0.0,
+  "max_decomposition_closure_error": 1.3877787807814457e-17,
+  "max_contrast_closure_error": 2.7755575615628914e-17,
+  "imports_seconds": 0.4564479579858016,
+  "input_census_seconds": 0.4025370409945026,
+  "numerical_seconds": 1.0843243330018595,
+  "serialization_seconds": 0.5567208330030553,
+  "total_imports_through_reporting_seconds": 2.5546701670100447,
+  "peak_RSS_MiB": 201.625,
+  "extended_horizon_steps": 0,
+  "scientific_randomness": false
+}
+{
+  "status": "PASS",
+  "row_counts": {
+    "paths": 33600,
+    "endpoints": 84,
+    "decomposition": 72,
+    "decomposition_steps": 28800,
+    "contrasts": 36,
+    "stock_matches": 42,
+    "predictions": 72
+  },
+  "SC_A2_bitwise_recovered_path_rows": 16800,
+  "max_saved_allocation_closure_error": 1.3877787807814457e-17,
+  "source_checks": {
+    "source_files": 99,
+    "local_files": 7,
+    "SC_A1_manifest": "PASS",
+    "SC_A2_manifest": "PASS"
+  },
+  "persistent_intervention_directions": {
+    "decrease": 15,
+    "numerical_zero": 3,
+    "increase": 18
+  },
+  "scope": "Stored source conservation, timing, recovery, endpoint identities, attribution, contrast and support checks; no new trajectories"
+}

@@ -2,13 +2,6 @@
   "kind": "Current release inputs and evidence;self-excluding;Git,environment and disposable runs excluded",
   "files": [
     {
-      "path": ".DS_Store",
-      "sha256": "60b49e85a86d049dcdf43fca3f5947d7059f2bfd74a6f0da0153beec547a7ce2",
-      "bytes": 10244,
-      "baseline_sha256": "60b49e85a86d049dcdf43fca3f5947d7059f2bfd74a6f0da0153beec547a7ce2",
-      "role": "unchanged curated baseline"
-    },
-    {
       "path": ".gitignore",
       "sha256": "07303fce6d807c53a574fa45c93dfa5af9ea855bec05cd6d05eebd8e1224fd11",
       "bytes": 72,
@@ -1049,8 +1042,8 @@
     },
     {
       "path": "replication/curated_replay.py",
-      "sha256": "d372d4976444b10b5a0b42d8e5005d7e589ec108e4bf72ca3d9303be29847bb6",
-      "bytes": 16123,
+      "sha256": "1296475da5c87d99e8e0639f8b245d8115767b5b0c24641433e924d239b1396c",
+      "bytes": 16863,
       "role": "SC-A6 history or release packaging/verification"
     },
     {
@@ -3136,6 +3129,12 @@
       "role": "unchanged curated baseline"
     },
     {
+      "path": "tests/test_curated_replay_guard.py",
+      "sha256": "96070d774375bd67b4291bd30d933a4058e528e0f5668f90a3bc5e71b712acd2",
+      "bytes": 4220,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
       "path": "tests/test_figure3.py",
       "sha256": "0ad67e4902d2baf6fe3a31a77c4dc1f653fe594a94a2cd96481918e42efa60f2",
       "bytes": 7602,
@@ -3902,6 +3901,186 @@
       "bytes": 1099,
       "baseline_sha256": "67e502ba2184031d625b9a8c8d3a59a9eb6728264265434458b94d3721c9c29f",
       "role": "unchanged curated baseline"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/D2-profiles.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/F2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/G2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/H2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/I2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/J2.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/SC-A1.log",
+      "sha256": "4433996a836cec92089425bc0fad7c6083487e860aa72043a43156513a71a067",
+      "bytes": 976,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/SC-A2.log",
+      "sha256": "894d94f4233a88a9fe02f8dff1dbad95445f437eb8f8914897935d5eb0e7b885",
+      "bytes": 2114,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/SC-A3.log",
+      "sha256": "f9a39080d2a522706e2b05fd8ad66231bc601d8ba2cf4a41fd3aed2585e77baf",
+      "bytes": 1786,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/SC-A4.log",
+      "sha256": "be3ef9f783d04d56ab0f8b01e838d05963b24e981a5fd7e4bf324b462a049cdb",
+      "bytes": 2894,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/SC-A5.log",
+      "sha256": "a77bbda6785ffa4b11c69cb76733c115d40ca43fb9fd1dc090c7be01c58925c9",
+      "bytes": 3499,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/SC-A6.log",
+      "sha256": "cdeb2b2ac773a98c8f1d6f520a0153e6a2b1a6615bdbcbe774b538c3505053c9",
+      "bytes": 8078,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/VALIDATION.md",
+      "sha256": "677b7e29fc4ddd46111c537aca6ef2d81c281c53d000c70350579e2eeee5f761",
+      "bytes": 3303,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/commands.json",
+      "sha256": "12061b65a08f4940ed53d82bd47f8a6c1e9952ac07bd29300644cc66a3c4e099",
+      "bytes": 11942,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/comparison/comparison_results.json",
+      "sha256": "e2ce5328ccf76c43e054133fa7e1d2be8826dc86b1c7057e2901ab4000eab471",
+      "bytes": 45682,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure-paths.log",
+      "sha256": "8210a5baf1bfb3b8784561a2b688e54d6886cbeab84ecc4d43f1f8f9ad955601",
+      "bytes": 149,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure1.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure2.log",
+      "sha256": "488e3a3e9d621d88312eabbf7db7b5cbc7ecf47bb8d764ed52042f387ad2491f",
+      "bytes": 166,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure3.log",
+      "sha256": "9e0491385de760d6f913b44739707ba3acdbfa2055b2d45e486af86cec83f248",
+      "bytes": 2375,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure4.log",
+      "sha256": "b8b58bd76b665600b04b0d99d31fd8644ee3b1b30e97234251fcd154c0e07df5",
+      "bytes": 257,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure5.log",
+      "sha256": "82ce28c6645859043ed5c57b09773818774ac980249cf814e94c906f0b1d36fd",
+      "bytes": 1092,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/figure6.log",
+      "sha256": "2b229ff67d7928717e97de6b3695f77a21f1781dec5364dfabe2dd1eb066698b",
+      "bytes": 195,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/prechange_figure_test.log",
+      "sha256": "d1d717af9e439d0441038ee13c41b63c5aee6d73a861981ec25de00d774b674b",
+      "bytes": 2272,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/pytest.log",
+      "sha256": "b87c1067ebc4384ee34c12c5d3a47553fbbf207ea547b7e98cd7a0f792e161ec",
+      "bytes": 3880,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/pytest_policy_receipts.json",
+      "sha256": "7d9410093be5cbb4d34cc7e0855e78dff2eaf782d8bd98ec3b00e19aa839cc04",
+      "bytes": 22117,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/retained.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/sc_a6_csv_comparison.json",
+      "sha256": "62928c779a58250eef9b622b5dfa28a47c8bd0b4c25328c0a1efd381d9a1c7b1",
+      "bytes": 10202,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/section34.log",
+      "sha256": "6d97da77f8cb18919b40e8b8b974d0e439b43a9d4ac4fabfd772ea9f049cca37",
+      "bytes": 712,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/summary.json",
+      "sha256": "7d5997bc8dec2e99d131a32f094ddcb5174571626c54a849e7ee867e528afd63",
+      "bytes": 1052,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
+      "path": "validation/guard_update_2026_12_03/tables.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "role": "SC-A6 history or release packaging/verification"
     },
     {
       "path": "validation/isolation_probe.log",

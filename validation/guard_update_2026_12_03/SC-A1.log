@@ -1,0 +1,35 @@
+{
+  "config_sha256": "acd6da6b0d90f1a6000b4274c0ffdeb50e211df682364f10b18ac0ef8c383f4f",
+  "primary_cells": 144,
+  "control_cells": 12,
+  "checkpoint_rows": 312,
+  "original_Figure3_rows_recovered": 1200,
+  "scientific_RNG": false,
+  "source_and_local_hashes_verified": [
+    27,
+    11
+  ],
+  "elapsed_seconds": 2.4876118750253227,
+  "peak_RSS_MiB": 197.25,
+  "implementation_lock": "69258767e9f757235272009baae8715ec59051ac",
+  "retained_rows": 42,
+  "retained_path_rows": 16800,
+  "status": "PASS"
+}
+{
+  "status": "PASS",
+  "case_completeness": true,
+  "shared_initial_hazard": true,
+  "account_reconstruction": true,
+  "saved_path_checkpoint_RMST_consistency": true,
+  "exposure_integer_ceil": true,
+  "analytic_classification_independent_of_horizon": true,
+  "common_account_divergence_witness": true,
+  "control_theta1_exact_g_null": true,
+  "perfect_common_multiplicity_exact_null": true,
+  "retained_Figure3_endpoints": true,
+  "source_hashes": [
+    27,
+    11
+  ]
+}

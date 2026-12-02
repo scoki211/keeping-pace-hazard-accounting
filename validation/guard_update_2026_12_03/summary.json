@@ -1,0 +1,29 @@
+{
+  "status": "PASS_GUARD_AND_SCIENTIFIC_CHECKS_WITH_ACKNOWLEDGED_LEGACY_LAYOUT_FAILURE",
+  "guard_regression_tests_passed": 9,
+  "full_pytest": {
+    "passed": 271,
+    "failed": 1,
+    "skipped": 1,
+    "failure": "tests/test_figure3.py::test_svg_geometry_editable_text_and_full_paths",
+    "failure_preexisting": true,
+    "user_instruction": "Leave the non-material legacy Figure 3 clipping issue unchanged; published figures were finished in post."
+  },
+  "native_replay_routes": 22,
+  "native_route_exit_failures": 0,
+  "excluded_manuscript_export_route": "previously approved skip",
+  "baseline_csv_files": 63,
+  "baseline_csv_rows": 284087,
+  "sc_a6_csv_files": 34,
+  "sc_a6_csv_rows": 33608,
+  "total_scientific_csv_files": 97,
+  "maximum_csv_difference": 0,
+  "existing_result_specification_and_figure_files_unchanged": true,
+  "local_finder_files_preserved": true,
+  "tracked_finder_files": [],
+  "current_guarded_baseline_files": 439,
+  "protected_files_changed": [
+    "REPOSITORY_MANIFEST.json",
+    "replication/curated_replay.py"
+  ]
+}

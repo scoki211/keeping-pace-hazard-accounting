@@ -26,6 +26,10 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def is_finder_metadata(path):
+    return bool(path) and Path(path).name == '.DS_Store'
+
+
 def skip(path, context):
     row = dict(status='skipped: depends on excluded file '+path, path=path, context=context)
     if row not in SKIPS:
@@ -37,10 +41,14 @@ def filtered(value, context):
         out = []
         for row in value:
             target = row.get('path', row.get('destination_path')) if isinstance(row, dict) else None
-            if target in EXCLUDED:
+            if is_finder_metadata(target):
+                receipt = dict(status='skipped: ignored Finder metadata', path=target, context=context)
+                if receipt not in SKIPS:
+                    SKIPS.append(receipt)
+            elif target in EXCLUDED:
                 skip(target, context)
-            elif target in REDACTED or target == 'README.md' and (ROOT/'REPOSITORY_MANIFEST.json').exists():
-                receipt = dict(status='skipped: historical checksum differs after authorized documentation/redaction', path=target, context=context+'; current package hash checked separately')
+            elif target in REDACTED or target in {'README.md', '.gitignore'} and (ROOT/'REPOSITORY_MANIFEST.json').exists():
+                receipt = dict(status='skipped: historical checksum differs after authorized packaging/redaction', path=target, context=context+'; current package hash checked separately')
                 if receipt not in SKIPS:
                     SKIPS.append(receipt)
             else:
@@ -49,7 +57,11 @@ def filtered(value, context):
     if isinstance(value, dict):
         out = {}
         for key, val in value.items():
-            if key in EXCLUDED:
+            if is_finder_metadata(key):
+                receipt = dict(status='skipped: ignored Finder metadata', path=key, context=context)
+                if receipt not in SKIPS:
+                    SKIPS.append(receipt)
+            elif key in EXCLUDED:
                 skip(key, context)
             else:
                 out[key] = filtered(val, context)
@@ -99,16 +111,20 @@ def verify_baseline(root=ROOT):
     manifest = ROOT/'REPOSITORY_MANIFEST.json'
     if manifest.exists():
         active = {r['path']: r['sha256'] for r in JSON.loads(manifest.read_text())['files']}
-    allowed = {'README.md'}
+    allowed = {'README.md', '.gitignore'}
     anonymization = ROOT/'ANONYMIZATION.json'
     if anonymization.exists():
         allowed.update(JSON.loads(anonymization.read_text())['altered_files'])
+    checked = 0
     for row in rows:
+        if is_finder_metadata(row['path']):
+            continue
         path = root/row['path']
         expected = active.get(row['path'], row['sha256']) if row['path'] in allowed else row['sha256']
         if not path.is_file() or sha(path) != expected:
             raise AssertionError('Curated input hash mismatch: '+row['path'])
-    return len(rows)
+        checked += 1
+    return checked
 
 
 def snapshot(workspace):
@@ -272,14 +288,14 @@ def execute_figure(task, workspace, output):
         current = ROOT/'REPOSITORY_MANIFEST.json'
         if current.exists():
             active = {r['path']: r['sha256'] for r in JSON.loads(current.read_text())['files']}
-            rows = [dict(r, sha256=active.get(r['path'], r['sha256'])) if r['path'] == 'README.md' or r['path'] in REDACTED else r for r in rows]
+            rows = [dict(r, sha256=active.get(r['path'], r['sha256'])) if r['path'] in {'README.md', '.gitignore'} or r['path'] in REDACTED else r for r in rows]
         generated = {native.STEM+ext for ext in ['.svg', '.png']}
         generated |= {'figure5_v2_relative_changes.csv', 'figure5_v2_phase_values.csv', 'figure5_v2_validation.json', 'figure5_v2_preview.png'}
         def inventory_load(text, *args, **kwargs):
             value = loads(text, *args, **kwargs)
             if text == original:
                 skip('manuscript_figure_data/figure5_v2_verification.json', 'Original whole-working-tree checksum guard includes excluded files; curated release inputs are verified by the native checksum loop')
-                value = dict(value, protected_inputs=[dict(path=r['path'], sha256=r['sha256']) for r in rows if Path(r['path']).name not in generated])
+                value = dict(value, protected_inputs=[dict(path=r['path'], sha256=r['sha256']) for r in rows if not is_finder_metadata(r['path']) and Path(r['path']).name not in generated])
             return value
         native.json = SimpleNamespace(loads=inventory_load, dumps=JSON.dumps)
         for name in generated:
@@ -311,7 +327,7 @@ def main():
     before = verify_baseline()
     output.mkdir(parents=True, exist_ok=False)
     workspace = output/'workspace'
-    shutil.copytree(ROOT, workspace, ignore=shutil.ignore_patterns('.git', '.venv', 'runs', '__pycache__', '.pytest_cache'))
+    shutil.copytree(ROOT, workspace, ignore=shutil.ignore_patterns('.git', '.venv', 'runs', '__pycache__', '.pytest_cache', '.DS_Store'))
     env = {**os.environ, 'PYTHONDONTWRITEBYTECODE': '1', 'MPLCONFIGDIR': str(output/'matplotlib-cache'),
            'GIT_CONFIG_GLOBAL': os.devnull, 'GIT_CONFIG_NOSYSTEM': '1', 'PYTEST_DISABLE_PLUGIN_AUTOLOAD': '1'}
     env.pop('PYTHONPATH', None)

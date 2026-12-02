@@ -1,0 +1,8 @@
+Verified: 560 rows, six retained cells and one explicitly labelled qualification
+A_B_fully_retirable first_zero_R 13 Lambda 0.0012000600040001684 S 0.9988006597800497
+B_C_persistent_no_safety first_zero_R 12 Lambda 0.008000400026667786 S 0.992031517997919
+D_persistent_safety_growth first_zero_R 12 Lambda 0.0031468368717301114 S 0.9968581092298674
+A_unit_fully_retirable first_zero_R 13 Lambda 0.0012000600040001684 S 0.9988006597800497
+B_fast_fully_retirable first_zero_R 4 Lambda 0.0003000150010000421 S 0.9997000299990001
+C_unit_persistent first_zero_R 12 Lambda 0.008000400026667786 S 0.992031517997919
+qualification_fast_persistent_capacity_4 first_zero_R 4 Lambda 0.008000400026667786 S 0.992031517997919

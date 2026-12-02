@@ -1,0 +1,29 @@
+F
+=================================== FAILURES ===================================
+________________ test_svg_geometry_editable_text_and_full_paths ________________
+
+tmp_path = PosixPath('/private/var/folders/6l/vdpz79yx1xx7qlzb8n2lyp8h0000gp/T/pytest-of-scoki64p/pytest-1/test_svg_geometry_editable_tex0')
+plot_data = ([{'scenario_id': 'D_poly_0', 'scenario_label': 'Polynomial order 0', 'polynomial_order_p': '0', 'beta': '0.0138629436....}, {'profile_id': 'pause', 'profile_label': 'Pause', 'step': '6', 'steps_since_intervention_start': '-94', ...}, ...])
+
+    def test_svg_geometry_editable_text_and_full_paths(tmp_path, plot_data):
+        a, b = plot_data
+        fig = plotter.make_figure(a, b)
+        fig.canvas.draw()
+        renderer = fig.canvas.get_renderer()
+        for ax in fig.axes:
+            for artist in [ax.title, ax._left_title, ax.xaxis.label, ax.yaxis.label] + list(ax.texts):
+                bounds = artist.get_window_extent(renderer)
+                assert bounds.x0 >= 0 and bounds.y0 >= 0
+>               assert bounds.x1 <= fig.bbox.x1 and bounds.y1 <= fig.bbox.y1
+E               assert (np.float64(213.2) <= np.float64(720.0) and np.float64(476.17868381076386) <= np.float64(475.0))
+E                +  where np.float64(213.2) = Bbox([[61.2, 446.34784613715277], [213.2, 476.17868381076386]]).x1
+E                +  and   np.float64(720.0) = <matplotlib.transforms.TransformedBbox object at 0x109a05040>.x1
+E                +    where <matplotlib.transforms.TransformedBbox object at 0x109a05040> = <Figure size 720x475 with 3 Axes>.bbox
+E                +  and   np.float64(476.17868381076386) = Bbox([[61.2, 446.34784613715277], [213.2, 476.17868381076386]]).y1
+E                +  and   np.float64(475.0) = <matplotlib.transforms.TransformedBbox object at 0x109a05040>.y1
+E                +    where <matplotlib.transforms.TransformedBbox object at 0x109a05040> = <Figure size 720x475 with 3 Axes>.bbox
+
+/private/tmp/exrisk-guard-update.ByJp6T/prechange/tests/test_figure3.py:106: AssertionError
+=========================== short test summary info ============================
+FAILED ../../../../private/tmp/exrisk-guard-update.ByJp6T/prechange/tests/test_figure3.py::test_svg_geometry_editable_text_and_full_paths
+1 failed in 15.99s
