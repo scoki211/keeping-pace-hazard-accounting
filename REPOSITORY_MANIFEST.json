@@ -42,6 +42,12 @@
       "role": "unchanged curated baseline"
     },
     {
+      "path": "LICENSE",
+      "sha256": "69c94169e68080ce4bca5b0e770689415805997c8af0805d21a3f19b7866653f",
+      "bytes": 1070,
+      "role": "SC-A6 history or release packaging/verification"
+    },
+    {
       "path": "METHODS_SPEC_EXTRACTION.md",
       "sha256": "9d0f103bcd617a66e3efe73484548ba1fce5c9b6af3f26089a7f9a6e31671fad",
       "bytes": 63005,
@@ -50,8 +56,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "8ae70a57d4b1a3786ba3198d7a123f83dedfcd279edd9ff94341535a30d64e3e",
-      "bytes": 12004,
+      "sha256": "39444d90db81c2ecc67706e05e65fe35a73c82bb4bc68dc25da7a0066f4b8b93",
+      "bytes": 15849,
       "baseline_sha256": "7ee0211f9862e7890f58435a9bc62cec6015f589449069fbfc72cf848a6fba54",
       "role": "requested release documentation"
     },
